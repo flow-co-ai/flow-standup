@@ -20,6 +20,12 @@ from dotenv import load_dotenv
 load_dotenv()
 
 PLAYBOOKS_DIR = Path("playbooks")
+
+# Clients set active:false in clients.json (churned). Their playbooks aren't synced.
+try:
+    INACTIVE = {e["slug"] for e in json.loads(Path("clients.json").read_text()) if e.get("active") is False}
+except Exception:
+    INACTIVE = set()
 UNMATCHED_DIR = PLAYBOOKS_DIR / "_unmatched"
 
 # Steel sub-slugs all map to the single canonical timeline slug.
@@ -233,6 +239,10 @@ def sync_playbooks() -> None:
                 slug = _apply_alias(slug)
                 out_path = PLAYBOOKS_DIR / f"{slug}.md"
                 is_unmatched = False
+
+        # Churned clients (active:false in clients.json) get no playbook file.
+        if not is_unmatched and out_path.stem in INACTIVE:
+            continue
 
         # Idempotency: skip if modifiedTime unchanged.
         existing_mt = _read_modified_time(out_path)

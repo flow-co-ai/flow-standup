@@ -51,7 +51,6 @@ const CLIENTS = {
   "Quality HVAC": { slugs: ["hvac"], aliases: ["Quality HVAC by Fibid", "Quality HVAC by FIbid", "HVAC", "Fibid"] },
   "Justice Consumer Law": { slugs: ["jcl"], aliases: ["JCL"] },
   "Liferun": { slugs: ["liferun"] },
-  "MedStation": { slugs: ["medstation"] },
   "Maadi Law": { slugs: ["maadi-law"], aliases: ["Maadi Law, LLC", "Maadi"] },
   "Steel Round Bars": {
     slugs: ["steel-forte", "steel-advance", "steel-ohare"],

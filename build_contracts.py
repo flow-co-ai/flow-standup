@@ -96,12 +96,24 @@ def _budget(raw) -> dict:
     return out
 
 
+def _inactive_slugs() -> set:
+    """Slugs set active:false in clients.json. Churned clients get no scope block."""
+    try:
+        return {e["slug"] for e in json.loads(Path("clients.json").read_text()) if e.get("active") is False}
+    except Exception:
+        return set()
+
+
 def build() -> int:
     clients, problems = {}, 0
+    inactive = _inactive_slugs()
     for path in sorted(CONTRACTS_DIR.glob("*.json")):
         if path.name.startswith("_"):
             continue
         slug = path.stem
+        if slug in inactive:
+            print(f"  skip {slug}: inactive in clients.json")
+            continue
         try:
             c = json.loads(path.read_text())
             name = (c.get("name") or "").strip()
