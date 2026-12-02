@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:33:21.632247+00:00",
+  "generated_at": "2026-12-02T10:29:46.146052+00:00",
   "by_client": {
     "Senior Insurance": [
       {
@@ -8,27 +8,27 @@
         "board": "CRM",
         "status": "In Progress",
         "monday_url": "https://flowcompany.monday.com/boards/18418241405/pulses/13186008077",
-        "updated_at": "2026-11-20T17:20:08.000Z",
+        "updated_at": "2026-12-01T15:40:33.000Z",
         "recent_updates": [
+          {
+            "author": "Ahmed Memon",
+            "date": "2026-12-01",
+            "text": "@Nacer Amrouch ﻿﻿Brother, I checked the backlog. 57 opportunities can use the source already saved on their contacts. Can you approve filling those 57? I’ll temporarily turn on the tested Source Repair workflow, verify the updates, then turn it off again. Owner, stage, status and value will stay unchanged, and no customer messages will be sent. I’ll leave the 249 without a contact source, two unclear source records and three QA opportunities untouched. The main intake workflow stays off until the native Meta test passes.﻿"
+          },
+          {
+            "author": "Ahmed Memon",
+            "date": "2026-12-01",
+            "text": "@Nacer Amrouch ﻿﻿Brother, both opportunity drafts are checked and still off. I verified six SSM Meta forms are mapped and enabled, but Sabri's high intent form and Generated form 08/14/2026 are unmapped. Can the @Ads Team ﻿ ﻿﻿ confirm which Facebook/Instagram instant forms are live, and who can help send one native Meta test lead once our messaging-blocked QA contact is ready? Ad tracking is unchanged.﻿"
+          },
           {
             "author": "Ahmed Memon",
             "date": "2026-11-20",
             "text": "@Nacer Amrouch ﻿﻿, progress on Auto-create opportunities: • Fixed all four appointment Create Opportunity actions to copy Contact Source and prevent duplicate creation. The existing appointment workflow remains live. • Rebuilt “Senior Insurance | Auto Create Opportunities | Inbound Intake”. It preserves existing attribution, waits for source handlers, finds an existing Sales opportunity first and creates New Lead only when absent. Missing-source fallbacks use the actual call/form entry channel; they do not guess paid attribution. Saved as Draft/off. • Prepared “Senior Insurance | Opportunity Source Repair | NO OUTBOUND | QA FIRST”. It fills only blank Sales opportunity sources when the contact already has a source. A separate per-opportunity request supports historical backfill without cha"
-          },
-          {
-            "author": "Nacer Amrouch",
-            "date": "2026-11-16",
-            "text": "Salam, New on 11/12 (ops review with Naz): opportunities are now being created, but several have no source , and some Meta leads that track correctly in Meta do not show as opportunities with a source in GHL. Find which creation paths (inbound call, website form, Meta form, Instagram) produce an opportunity without a source, and fix each so the source is written at creation. Backfill the source on existing opportunities where the contact already carries one. Done = no new opportunity lands in the pipeline without a source over a week of live leads. @Ahmed Memon @Ali Shaheer"
-          },
-          {
-            "author": "Sohib Boundaoui",
-            "date": "2026-10-01",
-            "text": "Every new inbound call and every form submission (website, Meta, Instagram) creates an opportunity in New lead automatically. Today these are created by hand, and leads that don't answer never reach the pipeline. Calls from unknown numbers create a contact with the phone number only — the team updates the name on the call."
           }
         ],
         "people": "Ahmed Memon, Ali Shaheer",
         "created_at": "2026-10-01",
-        "last_activity": "2026-11-23",
+        "last_activity": "2026-12-01",
         "due": null,
         "subitems": []
       },
@@ -378,6 +378,26 @@
         "subitems": []
       },
       {
+        "monday_item_id": "13688934243",
+        "name": "Increase Meta Budget to $200 a day",
+        "board": "Ads",
+        "status": "Start",
+        "monday_url": "https://flowcompany.monday.com/boards/18405754310/pulses/13688934243",
+        "updated_at": "2026-12-01T18:41:50.000Z",
+        "recent_updates": [
+          {
+            "author": "Nacer Amrouch",
+            "date": "2026-12-01",
+            "text": "@Ads Team ﻿ ﻿Please increase Meta to $200 taking away Google Ads for now. ﻿"
+          }
+        ],
+        "people": "Ads Team",
+        "created_at": "2026-12-01",
+        "last_activity": "2026-12-01",
+        "due": null,
+        "subitems": []
+      },
+      {
         "monday_item_id": "13185930393",
         "name": "Start GBP SEO",
         "board": "Web + SEO",
@@ -588,10 +608,15 @@
         "monday_item_id": "13560767339",
         "name": "Attended Stage",
         "board": "CRM",
-        "status": "Start",
+        "status": "Done",
         "monday_url": "https://flowcompany.monday.com/boards/18418241405/pulses/13560767339",
-        "updated_at": "2026-11-25T15:23:49.000Z",
+        "updated_at": "2026-12-01T13:02:20.000Z",
         "recent_updates": [
+          {
+            "author": "Ahmed Memon",
+            "date": "2026-12-01",
+            "text": "The real appointment-trigger test passed and the fix is now live. Completed NextGen visits marked Showed now move the existing open Patient Acquisition opportunity from Booked to Attended. The original 10 records are corrected, plus one verified November 30 visit that came in after the earlier review. The test-named record remains excluded. All 11 updates completed successfully. Sources, owners, statuses and tracking rules were preserved. No patient messages or review requests were sent. The QA appointment is cancelled and the QA copy is off."
+          },
           {
             "author": "Ahmed Memon",
             "date": "2026-11-25",
@@ -601,16 +626,11 @@
             "author": "Ahmed Memon",
             "date": "2026-11-21",
             "text": "Task reconciliation — 21 Nov 2026 The reported Booked → Attended discrepancy is still open: the task reports only one Attended opportunity despite multiple completed appointments. Earlier appointment identity/sync and Google review fixes do not prove this stage-count issue is resolved. Pending: trace completed NextGen visits through the incoming appointment/checkout status, identify the exact GHL stage-update trigger and opportunity matching, then fix and verify it with approved QA. Backfill only verified completed visits after duplicate checks; preserve owners and unrelated opportunities. Do this before cloning Weston to Sunny Isles/other clinics. No appointments, opportunities or workflows were changed and no tests were run during this update."
-          },
-          {
-            "author": "Nacer Amrouch",
-            "date": "2026-11-16",
-            "text": "Salam, The Weston Opportunities dashboard showed only one opportunity in Attended , although multiple appointments were completed. Find why completed appointments are not moving opportunities from Booked to Attended: the workflow trigger, the appointment status it listens for, and where that status comes from. Fix the automation, then move already completed appointments to Attended so the count is accurate. Fix before the Sunny Isles build clones Weston. @Ahmed Memon @Ali Shaheer ﻿﻿"
           }
         ],
         "people": "Ahmed Memon, Ali Shaheer",
         "created_at": "2026-11-16",
-        "last_activity": "2026-11-30",
+        "last_activity": "2026-12-01",
         "due": null,
         "subitems": []
       },
@@ -846,10 +866,15 @@
         "monday_item_id": "13383782871",
         "name": "Google review auto-replies stopped",
         "board": "CRM",
-        "status": "Waiting",
+        "status": "Done",
         "monday_url": "https://flowcompany.monday.com/boards/18418241405/pulses/13383782871",
-        "updated_at": "2026-11-25T14:12:36.000Z",
+        "updated_at": "2026-12-01T12:20:26.000Z",
         "recent_updates": [
+          {
+            "author": "Ahmed Memon",
+            "date": "2026-12-01",
+            "text": "Replied to all 8 older reviews: 7 on Google and 1 on Facebook. I checked all 214 reviews in GHL and none are left unanswered. Auto-replies are on with a 5-minute wait, and the latest review received its automatic reply. I also confirmed this in the Maadi WhatsApp group. This task is complete."
+          },
           {
             "author": "Ahmed Memon",
             "date": "2026-11-25",
@@ -859,16 +884,11 @@
             "author": "Ahmed Memon",
             "date": "2026-11-25",
             "text": "@Nacer Amrouch ﻿﻿Brother, Drew’s approved reply is now live on Google Maps. Auto-replies are on with a five-minute wait, and all five newer Google reviews have AI replies. GHL doesn’t show why Drew was originally skipped. Eight older reviews remain unanswered; I haven’t changed settings or bulk-replied. Marking this reported issue Done.﻿"
-          },
-          {
-            "author": "Ahmed Memon",
-            "date": "2026-11-24",
-            "text": "@Nacer Amrouch ﻿, auto-replies are on and all five newer Google reviews have AI replies. Drew H﻿aase’s October 20 review is still unanswered; GHL doesn’t show why it was skipped. Can we post this reply to close that gap? “Thank you, Drew, for taking the time to leave such kind feedback. Your recommendation means a great deal to the Maadi Law team.” Nothing has been posted to Google and no settings were changed.﻿"
           }
         ],
         "people": "Ahmed Memon",
         "created_at": "2026-10-26",
-        "last_activity": "2026-11-30",
+        "last_activity": "2026-12-01",
         "due": null,
         "subitems": []
       },
@@ -878,27 +898,27 @@
         "board": "CRM",
         "status": "Waiting",
         "monday_url": "https://flowcompany.monday.com/boards/18418241405/pulses/13432464593",
-        "updated_at": "2026-11-25T14:04:58.000Z",
+        "updated_at": "2026-12-01T14:29:36.000Z",
         "recent_updates": [
+          {
+            "author": "Ahmed Memon",
+            "date": "2026-12-01",
+            "text": "@Nacer Amrouch ﻿﻿ Brother, can you share the correct Maadi Make login and a working Inbound E﻿ngine login/link, or let me know who manages them? I checked the available Make workspaces but could not find Maadi’s Clio connection, and Inbound Engine’s link from Clio opens a parked domain. Both are still connected in Clio; Zapier is unchanged."
+          },
+          {
+            "author": "Ahmed Memon",
+            "date": "2026-12-01",
+            "text": "Brother, I found both under Clio Manage → App integrations → My Integrations. They are not in Maadi’s GHL installed apps. Make was connected on April 20, 2025, and Inbound Engine on July 30, 2026. Clio confirms they have access, but it does not show whether they are running anything. Make needs a login, and Inbound Engine’s saved app link will not open. I have left both connected until we can confirm they are unused. Zapier is unchanged."
+          },
           {
             "author": "Ahmed Memon",
             "date": "2026-11-25",
             "text": "@Nacer Amrouch ﻿﻿Brother, to finish this audit, we still need to check Make and Inbound Engine for conflicts. I couldn’t find their login details in Monday or WhatsApp. Can you share access or let me know who manages them? I’ll also verify a scheduled hourly Clio sync run and confirm the older contact-merge request is complete. Keeping this task Waiting until those checks are done.﻿"
-          },
-          {
-            "author": "Ahmed Memon",
-            "date": "2026-11-25",
-            "text": "The Base Intake form fixes are complete. The business name and Privacy Policy link are corrected, and the Terms link now points to https://maadilaw.com/terms/. Both links open correctly in the saved public preview. The earlier intake QA passed; no new form submission or customer messages were sent today."
-          },
-          {
-            "author": "Ahmed Memon",
-            "date": "2026-11-24",
-            "text": "@Muhammad Hashir Faiz ﻿ @Nacer Amrouch ﻿ ﻿﻿﻿﻿, the intake test passed. I’ve fixed the business name and Privacy Policy link on Maadi’s Base Intake form. The Terms of Service link still points to example.com. Please share the correct Terms link; https://maadilaw.com/terms/ is returning 404."
           }
         ],
         "people": "Ahmed Memon, Ali Shaheer",
         "created_at": "2026-10-31",
-        "last_activity": "2026-11-30",
+        "last_activity": "2026-12-01",
         "due": null,
         "subitems": []
       },
@@ -1415,7 +1435,7 @@
         ],
         "people": "Ads Team",
         "created_at": "2026-05-05",
-        "last_activity": "2026-11-30",
+        "last_activity": "2026-12-01",
         "due": null,
         "subitems": []
       },
@@ -1475,7 +1495,7 @@
         ],
         "people": "Ads Team",
         "created_at": "2026-05-05",
-        "last_activity": "2026-11-30",
+        "last_activity": "2026-12-01",
         "due": null,
         "subitems": []
       },
@@ -2100,8 +2120,13 @@
         "board": "Ads",
         "status": "Ongoing",
         "monday_url": "https://flowcompany.monday.com/boards/18405754310/pulses/12582754130",
-        "updated_at": "2026-10-30T21:12:45.000Z",
+        "updated_at": "2026-12-01T21:19:23.000Z",
         "recent_updates": [
+          {
+            "author": "Sohib Boundaoui",
+            "date": "2026-12-01",
+            "text": "﻿ @Ads Team ﻿ ﻿ Health Awareness Edited.mp4 ﻿ ﻿Please add this video to the new medical campaign"
+          },
           {
             "author": "Ads Team",
             "date": "2026-10-30",
@@ -2111,16 +2136,11 @@
             "author": "Ads Team",
             "date": "2026-10-29",
             "text": "@Sohib Boundaoui ﻿I ﻿also want flag again some inconsistency in tracking again. We are optimizing for lead event in the campaign but the the Leads event being triggered after someone submits the personal details and before the calendly booking. after the calendly book the \"Schedule\" event it being triggered but we are not using it in campaign. now the easiest fix will be to recreate the campaign and optimize for schedule event or you will need to fix the tracking so the Lead event triggers only after the calendly booking. ﻿ ﻿These changes are done on website on Meta side by me so please confirm if you want to keep it this way or should I ﻿change the campaign to optimize for ﻿\"Schedule\" events. ﻿"
-          },
-          {
-            "author": "Ads Team",
-            "date": "2026-10-29",
-            "text": "@Sohib Boundaoui ﻿ ﻿New video received 1 lead on Oct 26 did they also schedule the meeting? ﻿ ﻿The new video with detailed targeting did not receive any lead so far so today i have refreshed the interests in the ads set. ﻿"
           }
         ],
         "people": "Ads Team",
         "created_at": "2026-07-20",
-        "last_activity": "2026-10-30",
+        "last_activity": "2026-12-01",
         "due": null,
         "subitems": []
       },
@@ -2277,8 +2297,13 @@
         "board": "Ads",
         "status": "Ongoing",
         "monday_url": "https://flowcompany.monday.com/boards/18405754310/pulses/13633182952",
-        "updated_at": "2026-11-24T23:15:57.000Z",
+        "updated_at": "2026-12-01T21:15:35.000Z",
         "recent_updates": [
+          {
+            "author": "Ads Team",
+            "date": "2026-12-01",
+            "text": "@Nacer Amrouch ﻿ Following today's meeting, here is where I recommend increasing and decreasing the Al Manakeesh Google Ads budgets, based on results from since the campaigns went live. The Specialty campaigns are our strongest. They brought 26 of the 27 online orders and 136 of the 164 phone calls, at $1.84 per result, against $2.18 for Cafe and $3.54 for Breakfast. Online order tracking only started on 20 November, so the order numbers are partial. They are also running out of budget early. On average, they are missing 68% to 90% of the searches they could show for, because the daily budget runs out. Cafe and Breakfast mostly are not. Increase (daily budget): - Orland Park Specialty: $4.93 to $12.33 (most online orders so far) - Canton Specialty: $4.93 to $12.33 - Columbus Specialty: $4."
+          },
           {
             "author": "Nacer Amrouch",
             "date": "2026-11-24",
@@ -2287,7 +2312,7 @@
         ],
         "people": "Ads Team",
         "created_at": "2026-11-24",
-        "last_activity": "2026-11-24",
+        "last_activity": "2026-12-01",
         "due": null,
         "subitems": []
       },
@@ -2619,7 +2644,7 @@
       },
       {
         "monday_item_id": "13566414536",
-        "name": "Billydoe — Sell-by-weight app (WeighPay)",
+        "name": "Sell-by-weight app (WeighPay)",
         "board": "Web + SEO",
         "status": "Waiting",
         "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13566414536",
@@ -2639,7 +2664,7 @@
       },
       {
         "monday_item_id": "13566414516",
-        "name": "Billydoe — Mailchimp welcome email",
+        "name": "Mailchimp welcome email",
         "board": "Web + SEO",
         "status": "Waiting",
         "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13566414516",
@@ -2659,7 +2684,7 @@
       },
       {
         "monday_item_id": "13566449530",
-        "name": "Billydoe — Move domain off GoDaddy",
+        "name": "Move domain off GoDaddy",
         "board": "Web + SEO",
         "status": "Start",
         "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13566449530",
@@ -2679,7 +2704,7 @@
       },
       {
         "monday_item_id": "13566458718",
-        "name": "Billydoe — Google review campaign (Shopify)",
+        "name": "Google review campaign (Shopify)",
         "board": "Web + SEO",
         "status": "Start",
         "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13566458718",
@@ -2704,7 +2729,7 @@
       },
       {
         "monday_item_id": "13566482808",
-        "name": "Billydoe — 10% off first-order pop-up",
+        "name": "10% off first-order pop-up",
         "board": "Web + SEO",
         "status": "Start",
         "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13566482808",
@@ -2729,7 +2754,7 @@
       },
       {
         "monday_item_id": "13591736933",
-        "name": "Billydoe: GBP audit and optimization plan",
+        "name": "GBP audit and optimization plan",
         "board": "Web + SEO",
         "status": "Waiting",
         "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13591736933",
