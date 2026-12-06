@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:13:33.643125+00:00",
+  "updatedAt": "2026-12-06T22:21:42.209303+00:00",
   "items": [
     {
       "id": "qualityhvac-burr-ridge-gbp-move",
@@ -343,6 +343,55 @@
       "verifiedAt": "2026-12-05T22:13:27.623546+00:00",
       "completionEvidence": null,
       "createdAt": "2026-12-05T22:13:33.643125+00:00"
+    },
+    {
+      "id": "seniorinsurance-arabic-hotline-final-call-text",
+      "title": "Arabic Hotline Texts",
+      "note": "Client question 12/5; deadline is the 12/7 9:30 AM touch. Also FYI: Naz told the client 12/5 the Monday afternoon text would be cancelled, but his later Monday plan on this item keeps a ~4 PM touch on 12/7. Worth reconciling when firing.",
+      "status": "ready",
+      "board": "CRM",
+      "group": "Senior Insurance",
+      "potentialClient": null,
+      "source": "whatsapp",
+      "sourceLabel": "WhatsApp: Senior Insurance, 12/5",
+      "payload": {
+        "mode": "update_only",
+        "existingItemId": "13723680921",
+        "itemName": "Arabic Hotline Texts",
+        "updateBody": "<p>Salam,</p><ul><li>Client asked on WhatsApp (12/5): contacts who have <strong>ever called the Arabic hotline (708-840-8401)</strong> should get the Final Call text in Arabic, sent from that hotline number, instead of the English text from the main office line.</li><li><strong>Check</strong> whether GHL call history lets us build that segment (inbound calls to 708-840-8401) and how many contacts on the send list it covers. Post the count here.</li><li>If it works: <strong>exclude</strong> that segment from the English touches and send them an Arabic version of the same text from 708-840-8401, with STOP opt out wording and the same reply/call stop logic.</li><li><strong>Constraint:</strong> Open Enrollment closes <strong>Mon 12/7</strong>, so this only matters if it can be ready before the 9:30 AM touch. Send the Arabic test to Naz for approval before it goes live; nobody gets both languages.</li></ul><p><a class=\"mention\" data-mention-id=\"108080159\" data-mention-type=\"User\">@Ahmed Memon</a> <a class=\"mention\" data-mention-id=\"108080161\" data-mention-type=\"User\">@Ali Shaheer</a></p>",
+        "blocked": false,
+        "needsNaz": false
+      },
+      "nullReason": null,
+      "priority": 2,
+      "verifiedAt": "2026-12-06T22:21:37.019746+00:00",
+      "completionEvidence": null,
+      "createdAt": "2026-12-06T22:21:42.209303+00:00"
+    },
+    {
+      "id": "seniorinsurance-conversations-auto-read-ai-receptionist",
+      "title": "Inbox Auto Read",
+      "note": "Audited all 4 boards: no Senior Insurance item covers read status or AI receptionist routing. Naz framed AI receptionist calls as overflow to the client; this checks whether that is the real cause.",
+      "status": "ready",
+      "board": "CRM",
+      "group": "Senior Insurance",
+      "potentialClient": null,
+      "source": "whatsapp",
+      "sourceLabel": "WhatsApp: Senior Insurance + GHL Dev, 12/5",
+      "payload": {
+        "mode": "create_item",
+        "boardId": "18418241405",
+        "groupId": "group_mm7qby8z",
+        "itemName": "Inbox Auto Read",
+        "updateBody": "<p>Salam,</p><ul><li>During the Final Call blast on 12/5 the Senior Insurance team reported that <strong>incoming conversations are being marked read automatically</strong> without anyone opening them, and that <strong>many calls go straight to the AI receptionist</strong>. Naz asked for this to be checked on WhatsApp the same evening; it is not in the campaign plan on the Final Call item.</li><li><strong>Find</strong> what is marking conversations read (workflow action, AI agent/bot, integration, or user setting) and turn it off so unread counts are trustworthy again.</li><li><strong>Check</strong> the call routing on the main office line (1-219-257-0074): confirm the AI receptionist only picks up on real overflow or after hours, not before the team phones ring. Post the current ring/timeout settings here.</li><li>Post the cause and the fix for each here. <strong>Do not change</strong> the Final Call campaign sends while doing this.</li></ul><p><a class=\"mention\" data-mention-id=\"108080159\" data-mention-type=\"User\">@Ahmed Memon</a> <a class=\"mention\" data-mention-id=\"108080161\" data-mention-type=\"User\">@Ali Shaheer</a></p>",
+        "blocked": false,
+        "needsNaz": false
+      },
+      "nullReason": null,
+      "priority": 2,
+      "verifiedAt": "2026-12-06T22:21:37.020383+00:00",
+      "completionEvidence": null,
+      "createdAt": "2026-12-06T22:21:42.209303+00:00"
     }
   ]
 }
