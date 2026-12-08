@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:40:29.964Z",
+  "generated_at": "2026-12-08T23:23:05.112Z",
   "date": "2026-12-08",
   "slug": "steel-ohare",
   "name": "O'Hare Precision Metals",
@@ -22,29 +22,29 @@
           "clicks": 0
         },
         "gbp": {
-          "actions": 168,
+          "actions": 175,
           "calls": 3,
-          "directions": 115,
+          "directions": 122,
           "web_clicks": 50,
           "by_profile": [
             {
               "account_id": "locations/8971866041567639876",
               "label": "O'Hare Precision Metals, LLC",
               "calls": 3,
-              "directions": 53,
+              "directions": 59,
               "web_clicks": 44,
-              "impressions": 472,
-              "days_with_impressions": 26,
-              "call_rate": 0.0064
+              "impressions": 478,
+              "days_with_impressions": 27,
+              "call_rate": 0.0063
             },
             {
               "account_id": "locations/5934730863857931795",
               "label": "Precision Ground Bars",
               "calls": 0,
-              "directions": 21,
+              "directions": 22,
               "web_clicks": 6,
-              "impressions": 194,
-              "days_with_impressions": 26,
+              "impressions": 198,
+              "days_with_impressions": 27,
               "call_rate": 0
             },
             {
@@ -62,18 +62,18 @@
       }
     },
     "organic": {
-      "gbp_actions": 168,
+      "gbp_actions": 175,
       "ig_reach": 0
     },
     "top_campaign": null,
     "analytics": {
-      "sessions": 816,
-      "users": 710,
+      "sessions": 824,
+      "users": 717,
       "conversions": 2
     },
     "search": {
       "clicks": 103,
-      "impressions": 27312
+      "impressions": 28216
     },
     "latest_day": {
       "date": "2026-12-07",
@@ -91,7 +91,7 @@
       "ig_reach": 0,
       "sc_clicks": 0,
       "sc_impressions": 0,
-      "ga4_sessions": 18,
+      "ga4_sessions": 26,
       "purchases": 0,
       "revenue": 0,
       "ctc_call_confirm": 0,
@@ -130,9 +130,9 @@
       "cpl_7d_pct": null,
       "meta_leads_7d_pct": null,
       "google_spend_7d_pct": null,
-      "gbp_7d_pct": 22.22,
+      "gbp_7d_pct": 48.15,
       "sc_7d_pct": 21.43,
-      "ga4_7d_pct": -16.59,
+      "ga4_7d_pct": -13,
       "ig_7d_pct": null,
       "spend_per_day_7d": 0
     },
@@ -318,7 +318,7 @@
         3,
         13,
         0,
-        0,
+        7,
         0
       ],
       "ig_reach": [
@@ -409,7 +409,7 @@
         33,
         16,
         9,
-        18
+        26
       ],
       "purchases": [
         0,
@@ -611,69 +611,68 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-08T01:58:16.720Z",
+    "generated_at": "2026-12-08T23:46:40.626Z",
     "cadence": "flag_triggered",
     "stale": false,
-    "verdict": "No paid spend active; organic GBP calls near zero despite impressions.",
+    "verdict": "No paid spend active; GBP call gap is the live revenue risk.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No paid channel is active, so CPL is undefined and lead volume is 0.",
+        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google Ads — so CPL and ROAS are undefined; no paid lead engine is running.",
         "confidence": "confirmed",
-        "channel": "meta+google"
+        "channel": "paid"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "GBP flag: Precision Ground Bars and Precision Ground Metals show 0 calls over 28 days despite 194 and 102 impressions respectively — call_rate is 0.00 on both profiles.",
+        "text": "Precision Ground Bars and Precision Ground Metals show 0 calls despite 198 and 102 impressions respectively over 27–26 days; call_rate is 0.00 on both profiles.",
         "confidence": "confirmed",
-        "channel": "gbp"
+        "channel": "GBP"
       },
       {
         "id": "F3",
         "priority": 3,
-        "text": "GA4 sessions fell 16.59% week-over-week. Last 3 days (Dec 5–7) averaged 14 sessions vs prior 3 days (Dec 2–4) averaging 37 — a confirmed 3-day downtrend with no paid driver to explain recovery.",
-        "confidence": "confirmed",
-        "channel": "ga4"
+        "text": "GBP actions spiked +48% 7d vs prior 7d, but the 3-day signal (Dec 5–7: 0, 7, 0 = avg 2.3) is well below the prior 3 days (Dec 2–4: 5, 3, 13 = avg 7.0) — momentum has stalled after the surge.",
+        "confidence": "probable",
+        "channel": "GBP"
       },
       {
         "id": "F4",
         "priority": 3,
-        "text": "GBP actions dropped to 0 on Dec 5–7 across all profiles combined, after averaging ~6/day for the prior 3 days — a 3-day signal worth watching.",
-        "confidence": "probable",
-        "channel": "gbp"
+        "text": "Search clicks rose +21% 7d but the last 3 days (Dec 5–7: 2, 0, 0) vs prior 3 (Dec 2–4: 6, 1, 4) show a 3-day collapse to near zero — weekend effect or indexing drop worth watching.",
+        "confidence": "hypothesis",
+        "channel": "organic"
       },
       {
         "id": "F5",
         "priority": 4,
-        "text": "Search clicks (sc_clicks) also hit 0 on Dec 6–7, down from a prior-3-day average of ~3/day — consistent with the broader organic visibility dip.",
+        "text": "GA4 sessions fell -13% 7d; last 3 days avg 17 vs prior 3-day avg 35 — consistent with the search-click drop and no paid traffic to compensate.",
         "confidence": "probable",
-        "channel": "search"
+        "channel": "GA4"
       }
     ],
     "suggestions": [
       {
         "id": "S1",
         "type": "fix",
-        "text": "Audit GBP call button and phone number on Precision Ground Bars and Precision Ground Metals — 0 calls on 296 combined impressions is a likely listing defect.",
+        "text": "Audit call button and phone number on Precision Ground Bars and Precision Ground Metals GBP profiles — 0 calls across 300 combined impressions is broken UX.",
         "cites": [
           "F2"
         ],
-        "monday_item_name": "Fix GBP call defect 2 profiles",
-        "monday_update": "Both Precision Ground Bars and Precision Ground Metals recorded 0 calls across 28 days despite 194 and 102 impressions respectively (call_rate = 0.00). Check that the primary phone number is populated, the call button is enabled, and there is no suppressed listing issue on each profile. Success = at least 1 tracked call per profile within the next 14 days. Re-check by 2026-12-22."
+        "monday_item_name": "Fix GBP call buttons PGB/PGM",
+        "monday_update": "Both Precision Ground Bars and Precision Ground Metals recorded 0 calls despite 198 and 102 impressions respectively over the last 27–26 days (call_rate = 0.00). Check that the phone number field is populated and correctly formatted on each profile, and verify the call button renders on mobile. Success is confirmed when at least one call is logged within 7 days of the fix. Re-check by 2026-12-15."
       },
       {
         "id": "S2",
         "type": "watch",
-        "text": "Watch GA4 sessions and GBP actions through Dec 11 — 3-day zero on both may indicate a broader organic visibility issue before any paid action is taken.",
+        "text": "Watch search clicks daily: 3-day avg collapsed to 0.7 (Dec 5–7) from 3.7 (Dec 2–4); re-check 2026-12-11 before any action.",
         "cites": [
-          "F3",
           "F4",
           "F5"
         ],
-        "monday_item_name": "Watch organic visibility Dec 11",
-        "monday_update": "GA4 sessions averaged 14/day Dec 5–7 vs 37/day the prior 3 days (−62%), GBP actions hit 0 Dec 5–7, and search clicks hit 0 Dec 6–7. No paid spend is active to mask or buffer this drop. Monitor through Dec 11; if the downtrend continues across all three signals, escalate to an SEO/GBP audit. No paid action warranted until a paid channel is reactivated."
+        "monday_item_name": "Watch SC drop Dec 11 check",
+        "monday_update": "Search clicks averaged 3.7/day Dec 2–4 and fell to 0.7/day Dec 5–7, with two consecutive zero-click days on Dec 6–7. This may be a weekend pattern or an indexing issue — do not act until a full weekday reading is available. If clicks remain below 2/day through Dec 11, escalate to an SEO content and indexing audit. Re-check 2026-12-11."
       }
     ],
     "next_check": "2026-12-11"
