@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:54:36.781Z",
+  "updatedAt": "2026-12-09T03:55:31.556Z",
   "items": [
     {
       "id": "qualityhvac-burr-ridge-gbp-move",
@@ -160,8 +160,8 @@
     },
     {
       "id": "qualityhvac-website-form-hcp-routing",
-      "title": "Web Form Routing",
-      "note": "Priority 2: website leads are invisible in the system the client now runs on. §19: all four boards audited; Web+SEO 13649565123 only passes UTMs into GHL and Ads 13561643990 is attribution, neither routes forms into Housecall Pro, so create_item on CRM. §19b: no pending match.",
+      "title": "Web Form HCP Routing",
+      "note": "Salam, / Context: Quality HVAC has migrated to Housecall Pro as their primary system, but website form submissions are not currently routing into HCP -- leads from the site are invisible to the team. / Deliverable: Wire all website contact / booking forms to push new submissions into Housecall Pro. Map the relevant fields (name, phone, email, job type / service) to the correct HCP fields so leads land correctly without manual entry. / Constraint: UTM / click-ID passthrough into GHL is already handled on the Fibid site (item 13649565123) -- do not break that existing integration while rerouting form destinations. Confirm whether forms need to hit GHL AND HCP in parallel, or HCP only. / Done: A test submission from the live site appears as a new job / lead inside Housecall Pro with correct contact details. / @Muhammad Hashir Faiz @Zayan Faiz / Assigned to: Muhammad Hashir Faiz, Zayan Faiz",
       "status": "ready",
       "board": "CRM",
       "group": "Quality HVAC",
@@ -170,18 +170,36 @@
       "sourceLabel": "Meeting with Quality HVAC, 12/8 + Meeting: Flow Sync, 12/7",
       "payload": {
         "mode": "create_item",
-        "boardId": "18418241405",
-        "groupId": "group_mm231wbb",
-        "itemName": "Web Form Routing",
-        "updateBody": "<p>Salam,</p><ul><li>12/8 Quality HVAC review (Nate, Aiman, Naz, Sohib): Housecall Pro is now the main system for calls and leads, but <strong>website form submissions still do not reach it</strong>. Sohib raised the same gap on the 12/7 internal sync.</li><li><strong>Route every fibid.com and qualityhvac365.com form submission into Housecall Pro</strong> as a new lead/customer, keeping name, phone, email, service address and the message text.</li><li><strong>Tag the source</strong> so Housecall Pro shows these as website leads, separate from calls, and carry the UTMs/click IDs Hashir is adding on the Web+SEO item \"Fibid site: pass click IDs + UTMs into GHL\" once that is live.</li><li>Confirm speed to lead still fires: the office gets notified and the lead gets the first text within minutes.</li><li>Send one test lead from each site and post the Housecall Pro record here.</li><li>Constraint: <strong>do not duplicate</strong> leads that already exist in Housecall Pro; match on phone first.</li></ul><p><a class=\"mention\" data-mention-id=\"108080159\" data-mention-type=\"User\">@Ahmed Memon</a> <a class=\"mention\" data-mention-id=\"108080161\" data-mention-type=\"User\">@Ali Shaheer</a></p>",
+        "itemName": "Web Form HCP Routing",
+        "boardId": "18099807701",
         "blocked": false,
-        "needsNaz": false
+        "needsNaz": false,
+        "columnValues": {
+          "color_mkwb1trm": {
+            "label": "Start"
+          },
+          "multiple_person_mkwb5f2e": {
+            "personsAndTeams": [
+              {
+                "id": 69741994,
+                "kind": "person"
+              },
+              {
+                "id": 101662542,
+                "kind": "person"
+              }
+            ]
+          }
+        },
+        "updateBody": "<p>Salam,</p><ul><li><strong>Context:</strong> Quality HVAC has migrated to Housecall Pro as their primary system, but website form submissions are not currently routing into HCP -- leads from the site are invisible to the team.</li><li><strong>Deliverable:</strong> <strong>Wire all website contact/booking forms to push new submissions into Housecall Pro.</strong> Map the relevant fields (name, phone, email, job type/service) to the correct HCP fields so leads land correctly without manual entry.</li><li><strong>Constraint:</strong> UTM/click-ID passthrough into GHL is already handled on the Fibid site (item 13649565123) -- <strong>do not break that existing integration</strong> while rerouting form destinations. Confirm whether forms need to hit GHL AND HCP in parallel, or HCP only.</li><li><strong>Done:</strong> A test submission from the live site appears as a new job/lead inside Housecall Pro with correct contact details.</li></ul><p><a class=\"mention\" data-mention-id=\"69741994\" data-mention-type=\"User\">@Muhammad Hashir Faiz</a> <a class=\"mention\" data-mention-id=\"101662542\" data-mention-type=\"User\">@Zayan Faiz</a></p>",
+        "groupId": "group_mm231wbb"
       },
       "nullReason": null,
       "priority": 2,
       "verifiedAt": "2026-12-09T01:13:35.969123+00:00",
       "completionEvidence": null,
-      "createdAt": "2026-12-09T01:13:46.188200+00:00"
+      "createdAt": "2026-12-09T01:13:46.188200+00:00",
+      "updatedAt": "2026-12-09T03:55:31.555Z"
     },
     {
       "id": "qualityhvac-city-review-replies",
