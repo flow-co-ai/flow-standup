@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:12:01.089Z",
+  "updatedAt": "2026-12-09T01:13:46.188200+00:00",
   "items": [
     {
       "id": "qualityhvac-burr-ridge-gbp-move",
@@ -82,27 +82,27 @@
     },
     {
       "id": "maadilaw-gclid-conversion-test",
-      "title": "GCLID Test",
-      "note": "Priority 2: Google Ads has had no tracked conversions, and this is the fix to that signal. Section 19 audit: Maadi Law groups on all four boards, subitems included; Google (Ads, 12471102491) is the live campaign item, nothing tracks the GCLID break, so update_only on it. Section 19b: no pending queue match. Second question: the 10/26 messages report both the break and Hashir's fix (\"Its taken care of brother\"), so this card is scoped to the residue only, the Ads team test Naz asked for. 10/29 re-audit (Section 19): Monday item 13405840170 \"Google Ads conversion tracking fix\" (Ads, Maadi Law, created 10/28) now carries this work and more: confirm auto tagging, run the click to GHL test and post results, plus Hashir's hidden click ID fields and Ahmed's workflow fix. Firing this card would duplicate it, so status exists. Payload kept so the card is recoverable if that item is removed. Second question: no message says the test has run, so not done.",
-      "status": "exists",
+      "title": "Google Tracking Check",
+      "note": "\u00a719b axis 1 merge (same item 12471102491): the 12/7 paid media review asked for Google landing page destinations and source tracking to be fixed and validated, which folds in the still unconfirmed 10/26 GCLID test. Was 'exists'; re-opened as ready because the 12/7 scope is not on Monday. Priority 2: budget decisions rely on this attribution.",
+      "status": "ready",
       "board": "Ads",
       "group": "Maadi Law",
       "potentialClient": null,
       "source": "whatsapp",
-      "sourceLabel": "WhatsApp: Paid Ads + Web & SEO, 10/26 + WhatsApp: Paid Ads, 10/28",
+      "sourceLabel": "WhatsApp: Paid Ads + Web & SEO, 10/26 + WhatsApp: Paid Ads, 10/28 + Meeting: Paid media budget review, 12/7",
       "payload": {
         "mode": "update_only",
         "existingItemId": "12471102491",
-        "itemName": "GCLID Test",
-        "updateBody": "<p>Salam,</p><ul><li>New on 10/26: the Ads team flagged that Maadi Law Google Ads conversions were breaking because the <strong>GCLID was not passing through</strong> from the ad click. Hashir fixed it the same day and Naz confirmed the GCLID should now populate.</li><li><strong>Test it end to end</strong>: click a live Maadi Law ad, submit the lead form, and confirm the GCLID lands on the contact in GHL and the conversion registers in Google Ads.</li><li><strong>Post the result</strong> here and in the Paid Ads chat. If it still fails, send Hashir the exact step where the GCLID drops.</li><li>This is the conversion signal the campaign has been missing (no tracked conversions through 10/23), so <strong>test before any further bid changes</strong>.</li></ul>",
+        "itemName": "Google Tracking Check",
+        "updateBody": "<p>Salam,</p><ul><li>12/7 paid media review: before the next review, <strong>check every Google Ads final URL</strong> for Maadi Law and fix any that route to the wrong landing page.</li><li><strong>Test tracking end to end</strong> on the corrected pages: click a live ad, submit the form, and confirm the GCLID and source land on the GHL contact and the conversion registers in Google Ads. This is the GCLID test open since 10/26.</li><li>Compare Google, website and organic sources in GHL for the last 30 days and flag anything mislabeled. Ahmed's Internal Form Source fix (CRM) touches the same field, so note any overlap there.</li><li>Post findings here before the budget is moved again.</li></ul><p><a class=\"mention\" data-mention-id=\"102221064\" data-mention-type=\"User\">@Khurram Jamil</a> <a class=\"mention\" data-mention-id=\"102221061\" data-mention-type=\"User\">@Ads Team</a></p>",
         "blocked": false,
         "needsNaz": false
       },
       "nullReason": null,
       "priority": 2,
-      "verifiedAt": "2026-12-03T17:08:55.887346+00:00",
+      "verifiedAt": "2026-12-09T01:13:35.970318+00:00",
       "completionEvidence": null,
-      "updatedAt": "2026-10-29T20:11:00.087934+00:00",
+      "updatedAt": "2026-12-09T01:13:35.970320+00:00",
       "createdAt": "2026-10-27T19:55:32.521517+00:00"
     },
     {
@@ -401,6 +401,128 @@
       "mondayItemId": "13735901034",
       "sendWarning": null,
       "updatedAt": "2026-12-07T21:11:44.249Z"
+    },
+    {
+      "id": "qualityhvac-website-form-hcp-routing",
+      "title": "Web Form Routing",
+      "note": "Priority 2: website leads are invisible in the system the client now runs on. \u00a719: all four boards audited; Web+SEO 13649565123 only passes UTMs into GHL and Ads 13561643990 is attribution, neither routes forms into Housecall Pro, so create_item on CRM. \u00a719b: no pending match.",
+      "status": "ready",
+      "board": "CRM",
+      "group": "Quality HVAC",
+      "potentialClient": null,
+      "source": "fireflies",
+      "sourceLabel": "Meeting with Quality HVAC, 12/8 + Meeting: Flow Sync, 12/7",
+      "payload": {
+        "mode": "create_item",
+        "boardId": "18418241405",
+        "groupId": "group_mm231wbb",
+        "itemName": "Web Form Routing",
+        "updateBody": "<p>Salam,</p><ul><li>12/8 Quality HVAC review (Nate, Aiman, Naz, Sohib): Housecall Pro is now the main system for calls and leads, but <strong>website form submissions still do not reach it</strong>. Sohib raised the same gap on the 12/7 internal sync.</li><li><strong>Route every fibid.com and qualityhvac365.com form submission into Housecall Pro</strong> as a new lead/customer, keeping name, phone, email, service address and the message text.</li><li><strong>Tag the source</strong> so Housecall Pro shows these as website leads, separate from calls, and carry the UTMs/click IDs Hashir is adding on the Web+SEO item \"Fibid site: pass click IDs + UTMs into GHL\" once that is live.</li><li>Confirm speed to lead still fires: the office gets notified and the lead gets the first text within minutes.</li><li>Send one test lead from each site and post the Housecall Pro record here.</li><li>Constraint: <strong>do not duplicate</strong> leads that already exist in Housecall Pro; match on phone first.</li></ul><p><a class=\"mention\" data-mention-id=\"108080159\" data-mention-type=\"User\">@Ahmed Memon</a> <a class=\"mention\" data-mention-id=\"108080161\" data-mention-type=\"User\">@Ali Shaheer</a></p>",
+        "blocked": false,
+        "needsNaz": false
+      },
+      "nullReason": null,
+      "priority": 2,
+      "verifiedAt": "2026-12-09T01:13:35.969123+00:00",
+      "completionEvidence": null,
+      "createdAt": "2026-12-09T01:13:46.188200+00:00"
+    },
+    {
+      "id": "qualityhvac-city-review-replies",
+      "title": "Review Replies",
+      "note": "Priority 3. \u00a719: CRM 13632086173 covers review REQUESTS only; no item on any board covers replies, so create_item on CRM (GHL automation, CRM Team named on the call). Kept separate from the 60107 fix (different workflow). \u00a719b: no pending match.",
+      "status": "ready",
+      "board": "CRM",
+      "group": "Quality HVAC",
+      "potentialClient": null,
+      "source": "fireflies",
+      "sourceLabel": "Meeting with Quality HVAC, 12/8",
+      "payload": {
+        "mode": "create_item",
+        "boardId": "18418241405",
+        "groupId": "group_mm231wbb",
+        "itemName": "Review Replies",
+        "updateBody": "<p>Salam,</p><ul><li>12/8 Quality HVAC review: the automated review requests are bringing in new Google reviews, and the team agreed the <strong>replies</strong> should be automated too, written per city to support local SEO.</li><li><strong>Build a review reply automation</strong> in GHL for all three profiles (Crestwood, Homer Glen, Burr Ridge) that replies to every new review and names the city the job was in, using the same ZIP to profile mapping as the review request flow.</li><li><strong>Exclude the designated towns</strong>: Aiman is providing the list of towns that must never be named in a reply. Do not switch replies on before Hashir has that list.</li><li>Keep replies short and varied; never repeat the same sentence across reviews. Negative reviews (3 stars or below) go to Naz for a manual reply, not the automation.</li><li>Confirm all three profiles are connected in GHL Reputation before building; post the first three live replies here.</li></ul><p><a class=\"mention\" data-mention-id=\"108080159\" data-mention-type=\"User\">@Ahmed Memon</a> <a class=\"mention\" data-mention-id=\"108080161\" data-mention-type=\"User\">@Ali Shaheer</a></p>",
+        "blocked": false,
+        "needsNaz": false
+      },
+      "nullReason": null,
+      "priority": 3,
+      "verifiedAt": "2026-12-09T01:13:35.969424+00:00",
+      "completionEvidence": null,
+      "createdAt": "2026-12-09T01:13:46.188200+00:00"
+    },
+    {
+      "id": "qualityhvac-review-zip-60107",
+      "title": "Review ZIP Fix",
+      "note": "Priority 3. \u00a719: CRM 13632086173 'Review requests routed by ZIP' is the live item, so update_only. \u00a719b: no pending match.",
+      "status": "ready",
+      "board": "CRM",
+      "group": "Quality HVAC",
+      "potentialClient": null,
+      "source": "fireflies",
+      "sourceLabel": "Meeting with Quality HVAC, 12/8",
+      "payload": {
+        "mode": "update_only",
+        "existingItemId": "13632086173",
+        "itemName": "Review ZIP Fix",
+        "updateBody": "<p>Salam,</p><ul><li>New on 12/8: the review flow is working and bringing in reviews, but ZIP <strong>60107</strong> is missing from the lookup table, so those jobs fall back to Crestwood.</li><li><strong>Add 60107</strong> to the Formatter lookup with the right profile, and check the last two weeks of completed jobs for any other ZIP that hit the Crestwood fallback.</li><li>If a ZIP's profile is unclear, list it here for Naz to confirm with Aiman rather than guessing.</li></ul><p><a class=\"mention\" data-mention-id=\"108080159\" data-mention-type=\"User\">@Ahmed Memon</a> <a class=\"mention\" data-mention-id=\"108080161\" data-mention-type=\"User\">@Ali Shaheer</a></p>",
+        "blocked": false,
+        "needsNaz": false
+      },
+      "nullReason": null,
+      "priority": 3,
+      "verifiedAt": "2026-12-09T01:13:35.969694+00:00",
+      "completionEvidence": null,
+      "createdAt": "2026-12-09T01:13:46.188200+00:00"
+    },
+    {
+      "id": "qualityhvac-meta-hcp-call-gap",
+      "title": "Meta Call Gap",
+      "note": "Priority 3. \u00a719: CRM 13383782870 'New Meta tracking number' owns the Meta call line and its verification, so update_only. \u00a719b: no pending match.",
+      "status": "ready",
+      "board": "CRM",
+      "group": "Quality HVAC",
+      "potentialClient": null,
+      "source": "fireflies",
+      "sourceLabel": "Meeting with Quality HVAC, 12/8",
+      "payload": {
+        "mode": "update_only",
+        "existingItemId": "13383782870",
+        "itemName": "Meta Call Gap",
+        "updateBody": "<p>Salam,</p><ul><li>New on 12/8: Meta reported <strong>8 calls</strong> for the period while Housecall Pro recorded <strong>4</strong>. Housecall Pro now tracks calls across Google, Meta and LSA, so the two should reconcile.</li><li><strong>Pull the call log for 708-847-0570</strong> in GHL and Housecall Pro for the same dates and match each Meta reported call: answered, missed, under 60 seconds, or never reached the number.</li><li>Post the call by call result here and tell the Ads team if Meta is counting button taps that never connect, so reporting uses the Housecall Pro number.</li></ul><p><a class=\"mention\" data-mention-id=\"108080159\" data-mention-type=\"User\">@Ahmed Memon</a> <a class=\"mention\" data-mention-id=\"108080161\" data-mention-type=\"User\">@Ali Shaheer</a></p>",
+        "blocked": false,
+        "needsNaz": false
+      },
+      "nullReason": null,
+      "priority": 3,
+      "verifiedAt": "2026-12-09T01:13:35.969922+00:00",
+      "completionEvidence": null,
+      "createdAt": "2026-12-09T01:13:46.188200+00:00"
+    },
+    {
+      "id": "seniorinsurance-sold-contacts-aep-text",
+      "title": "Sold Contact Exclusion",
+      "note": "Priority 2: wrong messages to customers who already bought. \u00a719: CRM 13723680921 'Final Call Email + SMS Blast' is the live campaign item, so update_only. \u00a719b: no pending match (the ignored Arabic hotline card targeted the same item once; one ignore is not a pattern).",
+      "status": "ready",
+      "board": "CRM",
+      "group": "Senior Insurance",
+      "potentialClient": null,
+      "source": "whatsapp",
+      "sourceLabel": "WhatsApp: Senior Insurance, 12/7",
+      "payload": {
+        "mode": "update_only",
+        "existingItemId": "13723680921",
+        "itemName": "Sold Contact Exclusion",
+        "updateBody": "<p>Salam,</p><ul><li>New on 12/7 (WhatsApp): Sabri reports Nedah saw contacts in the <strong>Sold</strong> stage receive an AEP text that day. Naz asked Sabri for the contact names.</li><li><strong>Check the AEP workflow history</strong> for 12/6 and 12/7 sends to anyone whose opportunity was already Sold, and find why the exit branch did not catch them.</li><li><strong>Add a Sold stage exclusion</strong> to the AEP workflows and any future campaign template so Sold contacts are never enrolled. Post the count affected here.</li></ul><p><a class=\"mention\" data-mention-id=\"108080159\" data-mention-type=\"User\">@Ahmed Memon</a> <a class=\"mention\" data-mention-id=\"108080161\" data-mention-type=\"User\">@Ali Shaheer</a></p>",
+        "blocked": false,
+        "needsNaz": false
+      },
+      "nullReason": null,
+      "priority": 2,
+      "verifiedAt": "2026-12-09T01:13:35.970275+00:00",
+      "completionEvidence": null,
+      "createdAt": "2026-12-09T01:13:46.188200+00:00"
     }
   ]
 }
