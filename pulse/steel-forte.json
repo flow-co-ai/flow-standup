@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:46:49.970Z",
+  "generated_at": "2026-12-16T20:56:15.131Z",
   "date": "2026-12-16",
   "slug": "steel-forte",
   "name": "Forte Precision Metals",
@@ -22,27 +22,27 @@
           "clicks": 0
         },
         "gbp": {
-          "actions": 89,
+          "actions": 95,
           "calls": 6,
-          "directions": 51,
-          "web_clicks": 32,
+          "directions": 56,
+          "web_clicks": 33,
           "by_profile": [
             {
               "account_id": "locations/4223761406084917553",
               "label": "Forte Precision Metals, Inc.",
               "calls": 6,
-              "directions": 51,
-              "web_clicks": 32,
-              "impressions": 483,
+              "directions": 56,
+              "web_clicks": 33,
+              "impressions": 500,
               "days_with_impressions": 26,
-              "call_rate": 0.0124
+              "call_rate": 0.012
             }
           ]
         }
       }
     },
     "organic": {
-      "gbp_actions": 89,
+      "gbp_actions": 95,
       "ig_reach": 0
     },
     "top_campaign": null,
@@ -96,7 +96,7 @@
       "cpl_7d_pct": null,
       "meta_leads_7d_pct": null,
       "google_spend_7d_pct": null,
-      "gbp_7d_pct": -40,
+      "gbp_7d_pct": -20,
       "sc_7d_pct": null,
       "ga4_7d_pct": -100,
       "ig_7d_pct": null,
@@ -280,8 +280,8 @@
         7,
         7,
         0,
-        3,
-        0,
+        4,
+        5,
         0
       ],
       "ig_reach": [
@@ -574,37 +574,37 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-16T06:08:14.966Z",
+    "generated_at": "2026-12-16T21:19:14.875Z",
     "cadence": "scheduled_3d",
     "stale": false,
-    "verdict": "No paid spend active; GBP organic is the only signal.",
+    "verdict": "No paid spend active; GBP organic is the only live signal.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No paid channel is active; CPL is undefined.",
+        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No CPL is computable; paid channel is entirely dark.",
         "confidence": "confirmed",
         "channel": "meta+google"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "GBP actions dropped 40% week-over-week (last 3 days: 0+3+0 = 3 vs prior 3 days: 7+7+1 = 15). Likely seasonal/weekend pattern but magnitude warrants watching.",
-        "confidence": "probable",
+        "text": "GBP actions fell 20% week-on-week; last 3 days (Dec 13–15) totalled 9 actions vs 13 in the prior 3 (Dec 10–12), confirming a short-term dip.",
+        "confidence": "confirmed",
         "channel": "gbp"
       },
       {
         "id": "F3",
         "priority": 3,
-        "text": "GA4 sessions at effectively zero — 3 total sessions in 28 days, delta -100% last 7d. With no paid traffic this is expected but confirms no organic web pull either.",
+        "text": "GA4 sessions dropped 100% in the last 7 days — only 3 sessions recorded in the entire 28-day window, making web traffic effectively absent.",
         "confidence": "confirmed",
         "channel": "ga4"
       },
       {
         "id": "F4",
         "priority": 4,
-        "text": "GBP call rate is 1.24% (6 calls / 483 impressions over 28 days) — low absolute volume but the only active conversion signal in the account.",
-        "confidence": "confirmed",
+        "text": "GBP call rate is 0.012 (6 calls from 500 impressions over 26 days) — organic discovery exists but is converting to calls at a very low rate.",
+        "confidence": "probable",
         "channel": "gbp"
       }
     ],
@@ -612,12 +612,13 @@
       {
         "id": "S1",
         "type": "watch",
-        "text": "Watch GBP actions daily; if 3-day total stays below 5 past 2026-12-19, escalate to Sohib.",
+        "text": "No paid campaigns to act on. Monitor GBP actions daily; re-check if actions fall below 3/day for 3 consecutive days.",
         "cites": [
+          "F1",
           "F2"
         ],
-        "monday_item_name": "Watch GBP Action Drop",
-        "monday_update": "GBP actions fell sharply in the last 3 days (3 total vs 15 in the prior 3-day window, a 40% 7d decline). No paid campaigns are running to compensate. Monitor daily GBP action totals through 2026-12-19; if the 3-day sum remains below 5, flag to Sohib for a GBP profile audit. Success check: 3-day GBP actions recover to 10+ by 2026-12-19."
+        "monday_item_name": "Watch Forte GBP Actions",
+        "monday_update": "Paid spend is confirmed at $0 across the full 28-day window — there are no Meta or Google campaigns to scale, shift, or pause. GBP is the only active signal, delivering 95 actions in 28 days with a 7-day decline of 20%. Watch for 3 consecutive days below 3 GBP actions as the trigger for a deeper review. Re-check on 2026-12-19."
       }
     ],
     "next_check": "2026-12-19"

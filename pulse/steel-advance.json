@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:46:51.380Z",
+  "generated_at": "2026-12-16T20:56:16.348Z",
   "date": "2026-12-16",
   "slug": "steel-advance",
   "name": "Advance Grinding Services",
@@ -33,9 +33,9 @@
               "calls": 3,
               "directions": 49,
               "web_clicks": 22,
-              "impressions": 287,
-              "days_with_impressions": 26,
-              "call_rate": 0.0105
+              "impressions": 293,
+              "days_with_impressions": 27,
+              "call_rate": 0.0102
             }
           ]
         }
@@ -574,67 +574,67 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-16T06:08:34.659Z",
+    "generated_at": "2026-12-16T21:19:35.258Z",
     "cadence": "scheduled_3d",
     "stale": false,
-    "verdict": "No paid spend active; organic signals softening — SOW drives value.",
+    "verdict": "No paid activity; organic signals softening — SOW work is the lever.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No CPL exists because no campaigns are running.",
+        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No CPL to evaluate; paid channel is entirely dark.",
         "confidence": "confirmed",
-        "channel": "paid"
+        "channel": "meta+google"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "GBP actions dropped 37.5% last 7d; last 3 days (Dec 13–15) show 0, 0, 0 vs prior 3-day avg of ~1.3 — a confirmed 3-day zero signal.",
+        "text": "GBP actions fell 37.5% week-on-week; last 3 days (Dec 13–15) show 0, 0, 0 actions vs prior 3 days (Dec 10–12) averaging 4.7 — a confirmed 3-day decline.",
         "confidence": "confirmed",
-        "channel": "GBP"
+        "channel": "gbp"
       },
       {
         "id": "F3",
         "priority": 2,
-        "text": "Search clicks fell 20% week-on-week; last 3 days (Dec 13–15) totalled 7 vs prior 3 days (Dec 10–12) totalling 12 — a softening organic search trend.",
+        "text": "Search clicks down 20% week-on-week; last 3 days (Dec 13–15): 2, 5, 0 vs prior 3 (Dec 10–12): 5, 4, 0 — flat at a low level, consistent with seasonal or indexing softness.",
         "confidence": "probable",
-        "channel": "SEO"
+        "channel": "seo"
       },
       {
         "id": "F4",
         "priority": 3,
-        "text": "GA4 sessions down 13.57% 7d vs prior 7d; last 3 days avg 16.3 sessions vs prior 3-day avg of 21.3 — directional decline, no paid source to blame.",
-        "confidence": "probable",
-        "channel": "GA4"
+        "text": "GA4 sessions down 13.57% week-on-week; last 3 days average 16.3 sessions vs prior 3-day average of 15.7 — directional only, not a confirmed drop.",
+        "confidence": "hypothesis",
+        "channel": "ga4"
       },
       {
         "id": "F5",
-        "priority": 4,
-        "text": "GBP call rate is 1.05% (3 calls / 287 impressions over 28 days) — low absolute call volume but no paid amplification exists to improve it.",
+        "priority": 2,
+        "text": "SOW milestone overdue: 342 stub accounts unreconciled and 447-group merge workbook not yet executed — Sales-i sync keys on Customer ID, so these accounts receive no data until fixed.",
         "confidence": "confirmed",
-        "channel": "GBP"
+        "channel": "SOW"
       }
     ],
     "suggestions": [
       {
         "id": "S1",
         "type": "watch",
-        "text": "Watch GBP actions: 3-day zero streak ending Dec 15 — confirm recovery or flag profile issue by Dec 19.",
+        "text": "Monitor GBP actions daily; if 3-day total stays at 0 past Dec 19, escalate profile health check.",
         "cites": [
           "F2"
         ],
-        "monday_item_name": "Watch GBP Action Zero Streak",
-        "monday_update": "GBP actions hit 0 on each of Dec 13, 14, and 15 — a confirmed 3-day zero signal against a 28-day total of 74 actions. No paid spend exists to explain the drop, so the cause is organic (profile visibility, seasonal query drop, or a listing issue). Check the GBP profile for suppression flags, suspended status, or a category change. If actions remain at zero on Dec 19, escalate to a GBP audit before the holiday period closes out December impressions."
+        "monday_item_name": "Watch GBP Action Drop",
+        "monday_update": "GBP actions hit 0 for 3 consecutive days (Dec 13–15) after averaging 4.7/day the prior 3 days — a 37.5% weekly decline. No paid amplification is live to compensate. If the Dec 13–19 7-day total remains at or near 0, flag the GBP profile for a manual health check (suspension risk, category change, or photo/post staleness). Re-check on Dec 19."
       },
       {
         "id": "S2",
-        "type": "watch",
-        "text": "Watch search clicks: 7-day drop of 20% and 3-day total of 7 vs 12 — recheck Dec 19 for sustained decline.",
+        "type": "fix",
+        "text": "Execute 447-group CRM merge workbook in audited batches to unblock Sales-i sync for 342 stub accounts.",
         "cites": [
-          "F3"
+          "F5"
         ],
-        "monday_item_name": "Watch SEO Click Decline",
-        "monday_update": "Search clicks fell 20% in the most recent 7-day window, and the last 3 days (Dec 13–15) produced only 7 clicks versus 12 in the prior 3 days. This aligns with the GBP softening and a likely seasonal dip for industrial search terms. No action is warranted yet — one week of decline in mid-December is plausibly seasonal noise. Re-check on Dec 19; if the 3-day click total remains below 8, flag for an SEO content or technical review."
+        "monday_item_name": "Execute CRM Merge Workbook",
+        "monday_update": "The approved 447-group merge workbook remains unexecuted, leaving 342 stub accounts without Sales-i sync keys. Ahmed should run audited batches with rollback files posted to the Monday CRM board as confirmed in the SOW. Success is confirmed when stub account count in Sugar drops to 0 and Sales-i fields (si_last_purchase_date_c etc.) populate on previously blocked accounts. Target completion: Dec 23 to avoid year-end data gaps."
       }
     ],
     "next_check": "2026-12-19"
