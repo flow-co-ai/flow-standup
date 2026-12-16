@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T09:52:38.710Z",
-  "date": "2026-12-15",
+  "generated_at": "2026-12-16T05:46:49.970Z",
+  "date": "2026-12-16",
   "slug": "steel-forte",
   "name": "Forte Precision Metals",
   "type": "leadgen",
@@ -22,41 +22,41 @@
           "clicks": 0
         },
         "gbp": {
-          "actions": 72,
+          "actions": 89,
           "calls": 6,
-          "directions": 33,
-          "web_clicks": 33,
+          "directions": 51,
+          "web_clicks": 32,
           "by_profile": [
             {
               "account_id": "locations/4223761406084917553",
               "label": "Forte Precision Metals, Inc.",
               "calls": 6,
-              "directions": 33,
-              "web_clicks": 33,
-              "impressions": 480,
-              "days_with_impressions": 25,
-              "call_rate": 0.0125
+              "directions": 51,
+              "web_clicks": 32,
+              "impressions": 483,
+              "days_with_impressions": 26,
+              "call_rate": 0.0124
             }
           ]
         }
       }
     },
     "organic": {
-      "gbp_actions": 72,
+      "gbp_actions": 89,
       "ig_reach": 0
     },
     "top_campaign": null,
     "analytics": {
-      "sessions": 4,
-      "users": 3,
-      "conversions": 4
+      "sessions": 3,
+      "users": 2,
+      "conversions": 3
     },
     "search": {
       "clicks": 0,
       "impressions": 9
     },
     "latest_day": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "spend": 0,
       "leads": 0,
       "meta_spend": 0,
@@ -96,7 +96,7 @@
       "cpl_7d_pct": null,
       "meta_leads_7d_pct": null,
       "google_spend_7d_pct": null,
-      "gbp_7d_pct": -82.35,
+      "gbp_7d_pct": -40,
       "sc_7d_pct": null,
       "ga4_7d_pct": -100,
       "ig_7d_pct": null,
@@ -105,7 +105,6 @@
     "flags": [],
     "series": {
       "dates": [
-        "2026-11-17",
         "2026-11-18",
         "2026-11-19",
         "2026-11-20",
@@ -132,7 +131,8 @@
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ],
       "spend": [
         0,
@@ -255,7 +255,6 @@
         0
       ],
       "gbp_actions": [
-        1,
         6,
         5,
         3,
@@ -276,11 +275,12 @@
         4,
         1,
         5,
+        6,
         1,
+        7,
+        7,
         0,
-        2,
         3,
-        0,
         0,
         0
       ],
@@ -345,7 +345,6 @@
         0
       ],
       "ga4_sessions": [
-        1,
         0,
         0,
         0,
@@ -361,6 +360,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -574,37 +574,37 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-13T04:30:42.185Z",
+    "generated_at": "2026-12-16T06:08:14.966Z",
     "cadence": "scheduled_3d",
-    "stale": true,
-    "verdict": "No paid spend active; GBP is the only live signal.",
+    "stale": false,
+    "verdict": "No paid spend active; GBP organic is the only signal.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No leads, no CPL to judge. Paid channel is fully dark.",
+        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No paid channel is active; CPL is undefined.",
         "confidence": "confirmed",
         "channel": "meta+google"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "GBP actions dropped 78% last 7 days vs prior 7; last 3 days (Dec 10–12) show 0 actions each, vs avg ~3/day prior 3 days.",
-        "confidence": "confirmed",
+        "text": "GBP actions dropped 40% week-over-week (last 3 days: 0+3+0 = 3 vs prior 3 days: 7+7+1 = 15). Likely seasonal/weekend pattern but magnitude warrants watching.",
+        "confidence": "probable",
         "channel": "gbp"
       },
       {
         "id": "F3",
         "priority": 3,
-        "text": "GA4 sessions down 100% last 7 days (0 sessions); only 4 sessions recorded across full 28-day window, 3 unique users.",
+        "text": "GA4 sessions at effectively zero — 3 total sessions in 28 days, delta -100% last 7d. With no paid traffic this is expected but confirms no organic web pull either.",
         "confidence": "confirmed",
         "channel": "ga4"
       },
       {
         "id": "F4",
         "priority": 4,
-        "text": "GBP call rate is 1.29% on 465 impressions (6 calls, 28 days). Volume too low to benchmark but impressions are present — profile is live.",
-        "confidence": "probable",
+        "text": "GBP call rate is 1.24% (6 calls / 483 impressions over 28 days) — low absolute volume but the only active conversion signal in the account.",
+        "confidence": "confirmed",
         "channel": "gbp"
       }
     ],
@@ -612,15 +612,14 @@
       {
         "id": "S1",
         "type": "watch",
-        "text": "No paid budget to act on. Watch GBP actions daily; re-check if 3-day total exceeds 6 actions before Dec 16.",
+        "text": "Watch GBP actions daily; if 3-day total stays below 5 past 2026-12-19, escalate to Sohib.",
         "cites": [
-          "F1",
           "F2"
         ],
-        "monday_item_name": "Watch GBP Recovery Dec 16",
-        "monday_update": "Paid spend is $0 across all channels for the full 28-day window — there is no budget to shift, scale, or kill. GBP actions fell 78% last 7 days and hit 0 for three consecutive days (Dec 10–12), which is the only live signal worth monitoring. Success check: if the 3-day GBP action total (Dec 13–15) recovers above 6, escalate to Sohib to confirm the GBP profile is healthy and no listing issue has occurred. Re-check Dec 16, 2026."
+        "monday_item_name": "Watch GBP Action Drop",
+        "monday_update": "GBP actions fell sharply in the last 3 days (3 total vs 15 in the prior 3-day window, a 40% 7d decline). No paid campaigns are running to compensate. Monitor daily GBP action totals through 2026-12-19; if the 3-day sum remains below 5, flag to Sohib for a GBP profile audit. Success check: 3-day GBP actions recover to 10+ by 2026-12-19."
       }
     ],
-    "next_check": "2026-12-16"
+    "next_check": "2026-12-19"
   }
 }
