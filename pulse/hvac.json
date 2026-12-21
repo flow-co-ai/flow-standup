@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:58:40.437Z",
+  "generated_at": "2026-12-21T20:56:49.195Z",
   "date": "2026-12-21",
   "slug": "hvac",
   "name": "Quality HVAC by Fibid",
@@ -26,10 +26,10 @@
           "leads": 8
         },
         "gbp": {
-          "actions": 176,
-          "calls": 25,
-          "directions": 111,
-          "web_clicks": 40,
+          "actions": 244,
+          "calls": 35,
+          "directions": 154,
+          "web_clicks": 55,
           "by_profile": [
             {
               "account_id": "locations/6129595594309014752",
@@ -50,13 +50,23 @@
               "impressions": 223,
               "days_with_impressions": 27,
               "call_rate": 0.009
+            },
+            {
+              "account_id": "locations/935628167137586436",
+              "label": "Fibid Heating & Air, Burr Ridge",
+              "calls": 10,
+              "directions": 43,
+              "web_clicks": 15,
+              "impressions": 168,
+              "days_with_impressions": 25,
+              "call_rate": 0.0595
             }
           ]
         }
       }
     },
     "organic": {
-      "gbp_actions": 176,
+      "gbp_actions": 244,
       "ig_reach": 9220
     },
     "top_campaign": {
@@ -64,8 +74,8 @@
       "spend": 1071.96
     },
     "analytics": {
-      "sessions": 622,
-      "users": 578,
+      "sessions": 876,
+      "users": 817,
       "conversions": 0
     },
     "search": {
@@ -103,7 +113,8 @@
       "ctc_60s_connect": 0,
       "gbp_profiles": {
         "locations/6129595594309014752": 0,
-        "locations/9013300148944922826": 0
+        "locations/9013300148944922826": 0,
+        "locations/935628167137586436": 0
       },
       "gbp_by_profile": {
         "locations/6129595594309014752": {
@@ -117,6 +128,12 @@
           "directions": 0,
           "web_clicks": 0,
           "impressions": 0
+        },
+        "locations/935628167137586436": {
+          "calls": 0,
+          "directions": 0,
+          "web_clicks": 0,
+          "impressions": 0
         }
       }
     },
@@ -126,9 +143,9 @@
       "cpl_7d_pct": 119.24,
       "meta_leads_7d_pct": -33.33,
       "google_spend_7d_pct": 118.49,
-      "gbp_7d_pct": -14.71,
+      "gbp_7d_pct": -32.08,
       "sc_7d_pct": 0,
-      "ga4_7d_pct": -10.32,
+      "ga4_7d_pct": -19.65,
       "ig_7d_pct": -77.44,
       "spend_per_day_7d": 108.04
     },
@@ -136,6 +153,7 @@
       "zero_spend_day",
       "channel_dark:meta",
       "channel_dark:google",
+      "gbp_low_call_rate:Quality HVAC Solutions",
       "gbp_low_call_rate:Quality HVAC by Fibid"
     ],
     "series": {
@@ -290,33 +308,33 @@
         0
       ],
       "gbp_actions": [
-        9,
         13,
-        7,
-        5,
-        5,
-        5,
-        3,
-        24,
+        17,
+        10,
+        10,
+        11,
+        6,
+        6,
+        31,
+        8,
+        11,
+        9,
+        10,
+        2,
+        11,
+        8,
         7,
         10,
-        7,
-        8,
         2,
-        8,
-        5,
-        2,
-        2,
-        2,
-        16,
+        19,
         6,
         1,
-        12,
-        1,
-        7,
+        15,
+        2,
+        9,
         0,
         4,
-        5,
+        6,
         0
       ],
       "ig_reach": [
@@ -380,22 +398,22 @@
         0
       ],
       "ga4_sessions": [
-        121,
-        31,
+        144,
+        64,
+        48,
+        39,
+        23,
+        30,
+        19,
+        30,
+        27,
         34,
-        20,
-        11,
-        14,
-        6,
-        17,
-        12,
-        11,
-        25,
-        11,
-        6,
-        9,
-        17,
-        7,
+        46,
+        21,
+        16,
+        23,
+        34,
+        8,
         27,
         42,
         13,
@@ -604,7 +622,7 @@
         "value": 76618.9
       }
     },
-    "appointments": 151
+    "appointments": 152
   },
   "reconciliation": {
     "windsor_leads": 17,
@@ -625,78 +643,68 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-21T20:21:27.946Z",
+    "generated_at": "2026-12-21T21:38:40.346Z",
     "cadence": "flag_triggered",
     "stale": false,
-    "verdict": "Both paid channels dark; leads zero — fix before any spend decision.",
+    "verdict": "Both paid channels dark; leads at zero — spend gate holding.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Zero spend on 2026-12-19 and 2026-12-20 (both Meta and Google) with zero leads — channel_dark flags confirmed across both paid channels.",
+        "text": "Zero spend on 2026-12-19 and 2026-12-20 (both Meta and Google dark); zero leads on same days — intentional SOW throttle, not a campaign failure.",
         "confidence": "confirmed",
         "channel": "meta+google"
       },
       {
         "id": "F2",
         "priority": 1,
-        "text": "CPL spiked +119% 7d vs prior 7d; last 3-day lead total is 0 vs prior 3-day total of 1 — spend ran but produced nothing in final days.",
+        "text": "CPL spiked 119% week-over-week to an effective rate well above baseline; only 2 leads in last 7 days vs 3 prior — efficiency collapsed as spend doubled +46%.",
         "confidence": "confirmed",
-        "channel": "meta+google"
+        "channel": "google"
       },
       {
         "id": "F3",
         "priority": 2,
-        "text": "SOW scale-back-up gate still open: intake owner post-Vivian (left 7/7) unconfirmed. Speed-to-lead automations may point at an empty GHL seat — blocks any budget raise.",
+        "text": "3-day signal (Dec 18–20): spend = $67.86, $0, $0; leads = 0, 0, 0 — full stop vs prior 3 days ($262.70, $67.86 partial) which yielded 1 lead. Channels off.",
         "confidence": "confirmed",
-        "channel": "SOW"
+        "channel": "meta+google"
       },
       {
         "id": "F4",
         "priority": 3,
-        "text": "GBP 'Quality HVAC by Fibid' call rate is 0.009 (2 calls / 223 impressions over 28d) vs Solutions profile at 0.027 — Fibid profile is significantly underperforming on call conversion.",
-        "confidence": "confirmed",
+        "text": "GBP call rate on 'Quality HVAC by Fibid' is 0.009 (9 calls per 1,000 impressions over 28 days) vs 'Quality HVAC Solutions' at 0.027 — Fibid profile underperforming organic.",
+        "confidence": "probable",
         "channel": "gbp"
       },
       {
         "id": "F5",
         "priority": 4,
-        "text": "IG reach collapsed -77% 7d vs prior 7d; last 3 days show 0, 0, 0 reach vs 15, 65, and prior active days — organic social effectively dark for 3+ days.",
-        "confidence": "confirmed",
-        "channel": "meta"
+        "text": "GHL shows 44 won opps vs 70 created (63% win rate) on $76,619 pipeline — intake appears functional but SOW flags dispatcher seat (Vivian left 7/7) as unconfirmed blocker.",
+        "confidence": "hypothesis",
+        "channel": "ghl"
       }
     ],
     "suggestions": [
       {
         "id": "S1",
-        "type": "fix",
-        "text": "Diagnose why Meta and Google both went to $0 spend on 12-19 and 12-20 — check billing, campaign status, and payment method.",
+        "type": "watch",
+        "text": "Hold both channels dark per SOW scale-back-up gate; re-check on 2026-12-24 for intake owner confirmation.",
         "cites": [
           "F1",
-          "F2"
+          "F3"
         ],
-        "monday_item_name": "Fix both channels dark",
-        "monday_update": "Meta and Google both registered $0 spend on 2026-12-19 and 2026-12-20 with zero leads produced, confirmed by channel_dark flags on both channels. First action is to check Meta billing card (Nader's old Amex vs intended Visa) and Google Ads campaign status/payment method in-platform today. Success is confirmed when both channels show non-zero spend and at least one lead registers within 48 hours of restoration. Re-check by 2026-12-23."
+        "monday_item_name": "Watch: Channels Dark Hold",
+        "monday_update": "Meta and Google both show $0 spend on Dec 19–20 per the daily series, consistent with the intentional SOW throttle — do not reactivate until the intake ownership blocker (Vivian's replacement, GHL login, after-hours coverage) is confirmed with Nacer. CPL was already +119% week-over-week before channels went dark, so resuming spend into an unconfirmed intake seat risks wasted budget. Confirm intake owner by Dec 24; that date is the re-check trigger."
       },
       {
         "id": "S2",
         "type": "fix",
-        "text": "Confirm intake owner post-Vivian and validate GHL speed-to-lead seat before any budget is restored — SOW gate still blocking scale.",
-        "cites": [
-          "F3"
-        ],
-        "monday_item_name": "Confirm GHL intake owner",
-        "monday_update": "Vivian left 7/7 and the SOW explicitly flags the intake ownership gap as a blocker on raising budgets. Sohib to confirm with Xavier or Nader who owns the GHL inbox and after-hours coverage now, and verify that seat has an active login. Success is a named owner confirmed in writing with GHL login verified. This must be resolved before any spend increase is approved; target confirmation by 2026-12-24."
-      },
-      {
-        "id": "S3",
-        "type": "watch",
-        "text": "Watch 'Quality HVAC by Fibid' GBP call rate (currently 0.009) vs Solutions profile (0.027) — re-check after 7 more days of impression data.",
+        "text": "Audit 'Quality HVAC by Fibid' GBP profile — 0.009 call rate vs 0.027 on Solutions profile suggests CTA or category gap.",
         "cites": [
           "F4"
         ],
-        "monday_item_name": "Watch Fibid GBP call rate",
-        "monday_update": "The Fibid GBP profile produced only 2 calls from 223 impressions over 28 days (call rate 0.009), well below the Solutions profile at 0.027. No action is taken this cycle as the gap may reflect profile maturity or listing completeness rather than a paid ads issue. Watch for call rate improvement; if still below 0.015 at next check, escalate to a GBP optimisation task. Re-check on 2026-12-28."
+        "monday_item_name": "Fix Fibid GBP Call Rate",
+        "monday_update": "The 'Quality HVAC by Fibid' profile produced only 2 calls from 223 impressions (0.009 call rate) over 28 days, versus 23 calls from 855 impressions (0.027) on the Solutions profile. Review primary category, services listed, and call-button prominence on the Fibid profile for any gaps vs the Solutions listing. Success is call rate reaching at least 0.020 on the Fibid profile within the next 28-day window — re-check on 2027-01-18."
       }
     ],
     "next_check": "2026-12-24"

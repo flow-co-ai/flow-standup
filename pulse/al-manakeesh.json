@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:59:51.442Z",
+  "generated_at": "2026-12-21T20:57:07.748Z",
   "date": "2026-12-21",
   "slug": "al-manakeesh",
   "name": "Al Manakeesh",
@@ -114,6 +114,10 @@
       "users": 16843,
       "conversions": 1811
     },
+    "search": {
+      "clicks": 8796,
+      "impressions": 157050
+    },
     "latest_day": {
       "date": "2026-12-20",
       "spend": 15.92,
@@ -198,7 +202,7 @@
       "meta_leads_7d_pct": 30.16,
       "google_spend_7d_pct": -3.62,
       "gbp_7d_pct": -31.3,
-      "sc_7d_pct": null,
+      "sc_7d_pct": -24.57,
       "ga4_7d_pct": 1,
       "ig_7d_pct": null,
       "spend_per_day_7d": 17.23
@@ -423,33 +427,33 @@
         0
       ],
       "sc_clicks": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        277,
+        303,
+        383,
+        311,
+        441,
+        483,
+        395,
+        242,
+        211,
+        259,
+        282,
+        379,
+        473,
+        380,
+        226,
+        244,
+        302,
+        287,
+        353,
+        495,
+        360,
+        248,
+        242,
+        271,
+        242,
+        312,
+        395,
         0
       ],
       "ga4_sessions": [
@@ -678,83 +682,83 @@
     "sources": [
       "google_ads",
       "googleanalytics4",
+      "searchconsole",
       "google_my_business"
     ]
   },
   "performance": {
-    "generated_at": "2026-12-21T20:22:44.864Z",
+    "generated_at": "2026-12-21T21:39:51.293Z",
     "cadence": "flag_triggered",
     "stale": false,
-    "verdict": "CPL down 26% — Google efficient, but spend collapsed and needs recovery.",
+    "verdict": "CPL improving sharply; spend collapsed mid-series needs diagnosis.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "CPL fell 25.95% in 7 days to $1.66 (28d avg), confirmed efficiency win, but daily spend collapsed from ~$120 to ~$17 around Dec 3, gutting lead volume (85/day → 2/day).",
+        "text": "CPL dropped 25.95% in 7d to ~$1.66 (28d avg), confirmed win — but daily leads fell to 2 on Dec 20, lowest in 45 days.",
         "confidence": "confirmed",
         "channel": "google_ads"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "3-day signal (Dec 18–20): leads averaged 7.7/day vs 13.3/day in prior 3 days (Dec 15–17) — a confirmed downward lead trend as spend sits at ~$17/day.",
+        "text": "Spend collapsed from ~$120/day (Nov 23–28) to ~$16–19/day since Dec 3; 3-day signal (Dec 18–20: $18.54, $17.88, $15.92) confirms sustained budget floor, not a one-day dip.",
         "confidence": "confirmed",
         "channel": "google_ads"
       },
       {
         "id": "F3",
-        "priority": 3,
-        "text": "GBP actions dropped 31.3% in 7 days; Dec 20 shows 0 actions, likely a data lag — but 6 of 7 tracked profiles carry gbp_low_call_rate flags (call rates 0.64%–1.92% vs Paterson's 4.78%).",
-        "confidence": "probable",
+        "priority": 2,
+        "text": "GBP actions fell 31.3% week-over-week; 6 of 7 tracked profiles flagged gbp_low_call_rate — Canton at 0.64% and Fishers at 0.71% are worst. Only 2 Google Ads locations (Canton, Fishers) are live; remaining 8 have no paid support.",
+        "confidence": "confirmed",
         "channel": "gbp"
       },
       {
         "id": "F4",
-        "priority": 3,
-        "text": "Canton and Fishers have the two lowest call rates (0.64% and 0.71%) despite being the longest-live locations (since Oct 27) with 28,764 and 27,385 impressions respectively.",
+        "priority": 2,
+        "text": "SOW milestone overdue: 8 of 10 locations (Bridgeview, Columbus, Orland Park, Lombard, Paterson, Houston, Sterling Heights, 10th unnamed) have no live Google Ads, per SOW plan dated Nov 4.",
         "confidence": "confirmed",
-        "channel": "gbp"
+        "channel": "SOW"
       },
       {
         "id": "F5",
-        "priority": 4,
-        "text": "SOW has 8 of 10 locations with GBP work incomplete or not started, and Google Ads live on only 2 locations (Canton, Fishers) of a confirmed 10-location engagement.",
-        "confidence": "confirmed",
-        "channel": "SOW"
+        "priority": 3,
+        "text": "Search clicks fell 24.57% week-over-week (SC 7d delta), and sc_clicks show 0 on Dec 20 — consistent with the spend floor reducing ad-driven traffic; organic sessions (GA4) held flat at ~979 on Dec 20, so site itself is not broken.",
+        "confidence": "probable",
+        "channel": "google_ads"
       }
     ],
     "suggestions": [
       {
         "id": "S1",
         "type": "fix",
-        "text": "Investigate and restore Google Ads daily budget — spend has been ~$17/day since Dec 3, down from ~$120/day; target recovery toward prior $45/day floor.",
+        "text": "Diagnose why Google Ads daily spend dropped from ~$120 to ~$17 after Dec 3 — check budget caps, billing, campaign status across Canton and Fishers.",
         "cites": [
-          "F1",
-          "F2"
+          "F2",
+          "F1"
         ],
-        "monday_item_name": "Restore Google Ads budget floor",
-        "monday_update": "Daily Google Ads spend collapsed from ~$120 to ~$17 around Dec 3 and has not recovered; leads have dropped from 85/day to 2/day on Dec 20. Check campaign budget caps, billing, and any paused campaigns to identify the cause and restore spend toward the $45–50/day floor seen in early Dec. Success = spend back above $40/day and leads above 20/day within 3 days of fix. Re-check by 2026-12-24."
+        "monday_item_name": "Fix spend collapse Dec 3",
+        "monday_update": "Daily Google Ads spend fell from ~$120 on Nov 28 to a sustained ~$16–18 from Dec 3 onward, with leads hitting a series low of 2 on Dec 20. Check campaign budgets, billing thresholds, and campaign status for Canton and Fishers campaigns immediately. Success is confirmed when daily spend returns to the Nov 23–28 range (~$100–130/day) and daily leads recover above 20. Resolve and re-check by 2026-12-24."
       },
       {
         "id": "S2",
         "type": "watch",
-        "text": "Watch Canton and Fishers GBP call rates (0.64% and 0.71%) — both below Paterson's 4.78% benchmark; re-check after Dec 24 GBP post queue expiry.",
+        "text": "Watch GBP call rates at Canton (0.64%) and Fishers (0.71%) for 3 more days; flag to Naz if no uplift after spend fix restores traffic.",
         "cites": [
-          "F3",
-          "F4"
+          "F3"
         ],
-        "monday_item_name": "Watch Canton Fishers GBP calls",
-        "monday_update": "Canton and Fishers have the lowest call rates in the network at 0.64% and 0.71% despite being live since Oct 27 with the highest impression counts. Post queues expire Nov 24 per SOW; confirm new content is queued and CTA copy drives calls. If call rate does not improve past 1.0% by 2026-12-28, escalate to a GBP profile audit. Re-check 2026-12-28."
+        "monday_item_name": "Watch GBP call rates Canton/Fishers",
+        "monday_update": "Canton and Fishers GBP call rates are 0.64% and 0.71% respectively against 7 profiles tracked — both flagged as low. The reduced paid spend since Dec 3 may be suppressing call volume, so the spend fix (S1) must land first. If call rates remain below 0.80% after spend recovers, escalate GBP optimisation for these two profiles. Re-check on 2026-12-27."
       },
       {
         "id": "S3",
-        "type": "watch",
-        "text": "Watch SOW milestone progress — 8 locations incomplete; no ads action possible until Mohammad confirms contract scope and remaining locations are named.",
+        "type": "fix",
+        "text": "Escalate SOW blockers: 8 locations unstarted on Google Ads; confirm Mohammad's location priority order and $900/location fee to unblock launches.",
         "cites": [
-          "F5"
+          "F4"
         ],
-        "monday_item_name": "SOW scope confirmation pending",
-        "monday_update": "8 of 10 locations have GBP work incomplete or not started, and Google Ads is live on only 2 locations per SOW. Contract confirmation at $900/location and naming of the 10th location are both outstanding admin blockers. No ads expansion should proceed until Mohammad confirms scope. Re-check status by 2026-12-28."
+        "monday_item_name": "SOW: Unblock 8 locations Ads",
+        "monday_update": "Per the Nov 4 SOW, only Canton and Fishers have live Google Ads; the remaining 8 locations (including Bridgeview, Columbus, Orland Park, Lombard, Paterson, Houston, Sterling Heights, and the unnamed 10th) are not started. The $900/location fee upgrade and Mohammad's priority order for locations 3–4 are both outstanding action items blocking launches. Naz to chase Mohammad for confirmation by 2026-12-24; no ads work starts on unconfirmed locations."
       }
     ],
     "next_check": "2026-12-24"

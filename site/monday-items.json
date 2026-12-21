@@ -1,6 +1,324 @@
 {
-  "generated_at": "2026-12-21T19:57:52.956241+00:00",
+  "generated_at": "2026-12-21T20:56:38.384717+00:00",
   "by_client": {
+    "Prestige Sleep": [
+      {
+        "monday_item_id": "13797783947",
+        "name": "eCW app registration + booking feed pricing",
+        "board": "CRM",
+        "status": "Waiting",
+        "monday_url": "https://flowcompany.monday.com/boards/18418241405/pulses/13797783947",
+        "updated_at": "2026-12-18T11:44:44.000Z",
+        "recent_updates": [
+          {
+            "author": "Ahmed Memon",
+            "date": "2026-12-18",
+            "text": "@Nacer Amrouch ﻿ The questionnaire is complete with your answers. eCW still rejects saving/su﻿bmitting the app, so I submitted a developer support request today. Their form confirmed it was received, but did not show a case number. No activation code has been issued yet. Waiting on eCW support.﻿"
+          },
+          {
+            "author": "Ahmed Memon",
+            "date": "2026-12-16",
+            "text": "Salam @Nacer Amrouch ﻿ ﻿﻿, the RS384 signing key and public JWKS URL are ready. eCW has not confirmed the draft save. To finish the questionnaire, please confirm: 1. Is Flowco or Prestige Sleep funding the app? 2. Which Flowco and clinic staff should have access to its data? 3. Can users request a copy of all their stored data? 4. Can users request deletion of their stored data? Patient and Encounter read-only scopes are prepared for daily reporting. Registration has not been submitted, and no activation code has been issued yet.﻿"
+          },
+          {
+            "author": "Nacer Amrouch",
+            "date": "2026-12-15",
+            "text": "Salam, New client: Prestige Sleep (Dr. Junaid Nasir, sleep clinic in Lawrenceville, GA). Their system is eClinicalWorks. Please start this today, since eCW approval takes time: Register our app on the eCW developer portal (fhir.eclinicalworks.com/ecwopendev) as a Backend Services app, with an RS384 key and JWKS URL, and connect it to our Digital Ocean droplet Send me the activation code. I'm on a call with Dr. Nasir tomorrow at 5pm ET to turn on his FHIR APIs and get his practice code eCW's FHIR API has no appointment or schedule data. Use Encounter for completed visits. For booked appointments, price an HL7 SIU scheduling feed or the healow Scheduling API with eCW and post the cost here. Nothing gets ordered until Sohib approves Read only. Pull appointment date, type, provider, status and"
+          }
+        ],
+        "people": "Ahmed Memon, Ali Shaheer",
+        "created_at": "2026-12-15",
+        "last_activity": "2026-12-18",
+        "due": null,
+        "subitems": []
+      },
+      {
+        "monday_item_id": "13797810612",
+        "name": "HIPAA GHL account + daily appointment sync",
+        "board": "CRM",
+        "status": "Start",
+        "monday_url": "https://flowcompany.monday.com/boards/18418241405/pulses/13797810612",
+        "updated_at": "2026-12-15T17:56:20.000Z",
+        "recent_updates": [
+          {
+            "author": "Nacer Amrouch",
+            "date": "2026-12-15",
+            "text": "Salam, Once eCW access is live: New GHL sub-account with HIPAA mode on (the BAA is signed). Sync and reporting only, with no messages to patients this term Daily pull: each new appointment becomes a contact and an opportunity Match each one to its source: Google Ads call, website form (UTM and gclid from Hashir's hidden fields), Google profile call, Zocdoc or referral. No match means Unknown Check 5 recent appointments against Dr. Nasir's office records before anything gets reported Nothing from eCW goes back to Google or Meta Monthly to me by the 10th: new patients by source, home sleep tests booked vs completed, and cost per booked patient from Google Ads Patient names never go in monday, WhatsApp or email. @Ahmed Memon @Ali Shaheer"
+          }
+        ],
+        "people": "Ahmed Memon, Ali Shaheer",
+        "created_at": "2026-12-15",
+        "last_activity": "2026-12-15",
+        "due": null,
+        "subitems": []
+      },
+      {
+        "monday_item_id": "13811419283",
+        "name": "Prestige Sleep: Kickoff brief",
+        "board": "CRM",
+        "status": "Start",
+        "monday_url": "https://flowcompany.monday.com/boards/18418241405/pulses/13811419283",
+        "updated_at": "2026-12-16T18:47:48.000Z",
+        "recent_updates": [
+          {
+            "author": "Nacer Amrouch",
+            "date": "2026-12-16",
+            "text": "Salam team, New client, here's the full picture so every Prestige item makes sense. Who: Prestige Sleep, a sleep clinic run by Dr. Junaid Nasir. 601A Professional Dr, Ste 235, Lawrenceville, GA 30046. (470) 464-8991 . prestigesleeps.com (WordPress + Elementor on Hostinger). Patient system is eClinicalWorks. BAA is signed. What they sell: home sleep tests, sleep apnea treatment, CPAP setup and supplies, DOT/CDL sleep apnea testing. Prestige Balance is a separate business at the same address. Keep it out of everything we do here. Goal: more booked patients, home sleep tests first. We measure new patients by source, home sleep tests booked vs completed, and cost per booked patient from Google Ads. Term: first 3 months, Dec 10 to Mar 10. Ad budget: Google Ads only, $700/month (about $23/day). "
+          }
+        ],
+        "people": "Ahmed Memon, Ali Shaheer",
+        "created_at": "2026-12-16",
+        "last_activity": "2026-12-16",
+        "due": null,
+        "subitems": []
+      },
+      {
+        "monday_item_id": "13826774226",
+        "name": "Work Report",
+        "board": "CRM",
+        "status": null,
+        "monday_url": "https://flowcompany.monday.com/boards/18418241405/pulses/13826774226",
+        "updated_at": "2026-12-18T11:53:42.000Z",
+        "recent_updates": [
+          {
+            "author": "Ahmed Memon",
+            "date": "2026-12-18",
+            "text": "Work report — week ending 18 December 2026 Completed • Created the RS384 signing key and public JWKS endpoint, checked the endpoint, and prepared the Flowco app logo and read-only Patient/Encounter scopes. • Completed the eCW questionnaire with Naccer’s answers and retried registration after signing in again. • Submitted a developer support request. eCW confirmed receipt but did not provide a case number; the registration task is Waiting. In progress • Complete app registration, sandbox review and activation once eCW resolves the save/submission problem. • Next: prepare the HIPAA-enabled GHL reporting account and daily matching/sync, and obtain pricing for booked-appointment data. These are not built or live yet. Blockers • eCW still rejects saving/submitting the app. The dashboard shows z"
+          }
+        ],
+        "people": null,
+        "created_at": "2026-12-18",
+        "last_activity": "2026-12-18",
+        "due": null,
+        "subitems": []
+      },
+      {
+        "monday_item_id": "13797831893",
+        "name": "Campaign rebuild",
+        "board": "Ads",
+        "status": "Start",
+        "monday_url": "https://flowcompany.monday.com/boards/18405754310/pulses/13797831893",
+        "updated_at": "2026-12-15T17:56:20.000Z",
+        "recent_updates": [
+          {
+            "author": "Nacer Amrouch",
+            "date": "2026-12-15",
+            "text": "Salam, Launch only once Hashir's Home sleep test page is live: One Search campaign at $23/day with two ad groups: Home sleep test and Sleep apnea doctor Exact and phrase match only Negatives from day one: free, research, clinical trial, paid study, jobs and weight-loss drug names A radius of about 15 miles around 601A Professional Dr, Lawrenceville, using Presence only Ad schedule matches the hours the phone is answered (confirmed on tomorrow's call) Final URLs go to the service pages, never the homepage No best, #1 or top claims, and nothing that reads like a paid research study. Lead with home sleep test Maximize conversions once tracking is verified @Ads Team @Khurram Jamil"
+          }
+        ],
+        "people": "Ads Team, Khurram Jamil",
+        "created_at": "2026-12-15",
+        "last_activity": "2026-12-18",
+        "due": null,
+        "subitems": []
+      },
+      {
+        "monday_item_id": "13797833269",
+        "name": "Google Ads account audit",
+        "board": "Ads",
+        "status": "Done",
+        "monday_url": "https://flowcompany.monday.com/boards/18405754310/pulses/13797833269",
+        "updated_at": "2026-12-15T17:56:20.000Z",
+        "recent_updates": [
+          {
+            "author": "Nacer Amrouch",
+            "date": "2026-12-15",
+            "text": "Salam, New client: Prestige Sleep. We're getting access on tomorrow's call. Pull the last 90 days: search terms, keywords, locations, devices, hours and calls. He built the account himself, a basic Search campaign at about $10/day Confirm billing is on his card, advertiser verification is done, and there are no disapprovals Turn off auto-apply recommendations Leave the current campaign running until the rebuild launches. The budget goes to $700/month ($23/day) at launch @Ads Team @Khurram Jamil"
+          }
+        ],
+        "people": "Ads Team, Khurram Jamil",
+        "created_at": "2026-12-15",
+        "last_activity": "2026-12-21",
+        "due": null,
+        "subitems": []
+      },
+      {
+        "monday_item_id": "13797804919",
+        "name": "Conversion tracking (no patient data)",
+        "board": "Ads",
+        "status": "Start",
+        "monday_url": "https://flowcompany.monday.com/boards/18405754310/pulses/13797804919",
+        "updated_at": "2026-12-15T17:56:20.000Z",
+        "recent_updates": [
+          {
+            "author": "Nacer Amrouch",
+            "date": "2026-12-15",
+            "text": "Salam, Primary conversions: calls from ads lasting 60 seconds or more, calls from the website (Google forwarding number through GTM), and form submits. Secondary: booking clicks and phone clicks Enhanced Conversions for leads off, no Customer Match, no remarketing audiences. These are Google's health-ad rules Link GA4 and add the Prestige Sleep Google profile as the location asset Test every conversion with a live call and a test form before launch @Ads Team @Khurram Jamil"
+          }
+        ],
+        "people": "Ads Team, Khurram Jamil",
+        "created_at": "2026-12-15",
+        "last_activity": "2026-12-15",
+        "due": null,
+        "subitems": []
+      },
+      {
+        "monday_item_id": "13811399714",
+        "name": "Prestige Sleep: Kickoff brief",
+        "board": "Ads",
+        "status": "Start",
+        "monday_url": "https://flowcompany.monday.com/boards/18405754310/pulses/13811399714",
+        "updated_at": "2026-12-16T18:48:00.000Z",
+        "recent_updates": [
+          {
+            "author": "Nacer Amrouch",
+            "date": "2026-12-16",
+            "text": "Salam team, New client, here's the full picture so every Prestige item makes sense. Who: Prestige Sleep, a sleep clinic run by Dr. Junaid Nasir. 601A Professional Dr, Ste 235, Lawrenceville, GA 30046. (470) 464-8991 . prestigesleeps.com (WordPress + Elementor on Hostinger). Patient system is eClinicalWorks. BAA is signed. What they sell: home sleep tests, sleep apnea treatment, CPAP setup and supplies, DOT/CDL sleep apnea testing. Prestige Balance is a separate business at the same address. Keep it out of everything we do here. Goal: more booked patients, home sleep tests first. We measure new patients by source, home sleep tests booked vs completed, and cost per booked patient from Google Ads. Term: first 3 months, Dec 10 to Mar 10. Ad budget: Google Ads only, $700/month (about $23/day). "
+          }
+        ],
+        "people": "Ads Team, Khurram Jamil",
+        "created_at": "2026-12-16",
+        "last_activity": "2026-12-17",
+        "due": null,
+        "subitems": []
+      },
+      {
+        "monday_item_id": "13826739413",
+        "name": "Reports",
+        "board": "Ads",
+        "status": "",
+        "monday_url": "https://flowcompany.monday.com/boards/18405754310/pulses/13826739413",
+        "updated_at": null,
+        "recent_updates": [],
+        "people": null,
+        "created_at": "2026-12-18",
+        "last_activity": null,
+        "due": null,
+        "subitems": [
+          {
+            "monday_item_id": "13826774892",
+            "name": "Work Report",
+            "board": "Ads",
+            "status": null,
+            "monday_url": "https://flowcompany.monday.com/boards/18405754312/pulses/13826774892",
+            "updated_at": null,
+            "recent_updates": []
+          },
+          {
+            "monday_item_id": "13826774664",
+            "name": "Performance",
+            "board": "Ads",
+            "status": null,
+            "monday_url": "https://flowcompany.monday.com/boards/18405754312/pulses/13826774664",
+            "updated_at": null,
+            "recent_updates": []
+          }
+        ]
+      },
+      {
+        "monday_item_id": "13797801769",
+        "name": "Home sleep test + Sleep apnea pages",
+        "board": "Web + SEO",
+        "status": "Start",
+        "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13797801769",
+        "updated_at": "2026-12-15T17:56:20.000Z",
+        "recent_updates": [
+          {
+            "author": "Nacer Amrouch",
+            "date": "2026-12-15",
+            "text": "Salam, Both need to be live before ads launch: Title and H1 match the ad keyword, e.g. Home Sleep Test in Lawrenceville, GA Above the fold: call and book buttons. Below: insurance block, how it works in 3 steps, the board-certified sleep physician block, an FAQ with FAQPage schema, and real office photos Booking button based on his answer on tomorrow's call, with every option tracked No weight-loss drug mentions on any page the ads point to MedicalClinic and Physician schema on the home and contact pages CPAP, DOT and Insurance pages come next month. @Muhammad Hashir Faiz @Zayan Faiz"
+          }
+        ],
+        "people": "Muhammad Hashir Faiz, Zayan Faiz",
+        "created_at": "2026-12-15",
+        "last_activity": "2026-12-17",
+        "due": null,
+        "subitems": []
+      },
+      {
+        "monday_item_id": "13797817772",
+        "name": "Site backup, plugin check + tracking",
+        "board": "Web + SEO",
+        "status": "Start",
+        "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13797817772",
+        "updated_at": "2026-12-15T17:56:20.000Z",
+        "recent_updates": [
+          {
+            "author": "Nacer Amrouch",
+            "date": "2026-12-15",
+            "text": "Salam, New client: Prestige Sleep, prestigesleeps.com (WordPress + Elementor on Hostinger). We're getting access on tomorrow's call. Dr. Nasir edits the site himself, and a plugin he added blanked the homepage around Dec 9, so: Full backup before every change Plugin check: make sure the plugin that blanked the homepage is gone, and review the LiteSpeed cache settings Set up GTM and GA4 under the client's Google account, with admin@flowco.ai as admin. Google Signals off Key events: phone clicks, form submits, booking clicks. Send the conversion IDs to the Ads team No form values in the dataLayer, URLs or event parameters Forms: test a submission, confirm the office email arrives, spam protection on, and hidden UTM and gclid fields for Ahmed's sync (never sent to Google) Search Console: doma"
+          }
+        ],
+        "people": "Muhammad Hashir Faiz, Zayan Faiz",
+        "created_at": "2026-12-15",
+        "last_activity": "2026-12-15",
+        "due": null,
+        "subitems": []
+      },
+      {
+        "monday_item_id": "13797842375",
+        "name": "Prestige Sleep Google profile build-out",
+        "board": "Web + SEO",
+        "status": "Start",
+        "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13797842375",
+        "updated_at": "2026-12-15T17:56:20.000Z",
+        "recent_updates": [
+          {
+            "author": "Nacer Amrouch",
+            "date": "2026-12-15",
+            "text": "Salam, Primary category Sleep clinic, with sleep-only secondary categories. No wellness or weight-loss categories, since those belong to Prestige Balance Services: home sleep test, sleep apnea treatment, CPAP setup and supplies, DOT/CDL sleep apnea testing. Add the full insurance list once he sends it, plus hours, the appointment link, attributes and the opening date Website link with UTM (utm_source=google, utm_medium=organic, utm_campaign=gbp) FAQs: Medicare accepted, insurance, how a home sleep test works, DOT drivers Photos from his folder, and a weekly post on sleep-only topics Reply to reviews within 48 hours, and never confirm someone is a patient Prestige Balance has its own profile at the same address. Make sure Prestige Sleep isn't being hidden as a duplicate Directory listings: "
+          }
+        ],
+        "people": "Muhammad Hashir Faiz, Zayan Faiz",
+        "created_at": "2026-12-15",
+        "last_activity": "2026-12-17",
+        "due": null,
+        "subitems": []
+      },
+      {
+        "monday_item_id": "13811411681",
+        "name": "Prestige Sleep: Kickoff brief",
+        "board": "Web + SEO",
+        "status": "Start",
+        "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13811411681",
+        "updated_at": "2026-12-16T18:47:54.000Z",
+        "recent_updates": [
+          {
+            "author": "Nacer Amrouch",
+            "date": "2026-12-16",
+            "text": "Salam team, New client, here's the full picture so every Prestige item makes sense. Who: Prestige Sleep, a sleep clinic run by Dr. Junaid Nasir. 601A Professional Dr, Ste 235, Lawrenceville, GA 30046. (470) 464-8991 . prestigesleeps.com (WordPress + Elementor on Hostinger). Patient system is eClinicalWorks. BAA is signed. What they sell: home sleep tests, sleep apnea treatment, CPAP setup and supplies, DOT/CDL sleep apnea testing. Prestige Balance is a separate business at the same address. Keep it out of everything we do here. Goal: more booked patients, home sleep tests first. We measure new patients by source, home sleep tests booked vs completed, and cost per booked patient from Google Ads. Term: first 3 months, Dec 10 to Mar 10. Ad budget: Google Ads only, $700/month (about $23/day). "
+          }
+        ],
+        "people": "Muhammad Hashir Faiz, Zayan Faiz",
+        "created_at": "2026-12-16",
+        "last_activity": "2026-12-17",
+        "due": null,
+        "subitems": []
+      },
+      {
+        "monday_item_id": "13825677382",
+        "name": "Reports",
+        "board": "Web + SEO",
+        "status": null,
+        "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13825677382",
+        "updated_at": null,
+        "recent_updates": [],
+        "people": null,
+        "created_at": "2026-12-17",
+        "last_activity": null,
+        "due": null,
+        "subitems": [
+          {
+            "monday_item_id": "13825646423",
+            "name": "Work Report",
+            "board": "Web + SEO",
+            "status": null,
+            "monday_url": "https://flowcompany.monday.com/boards/18099807884/pulses/13825646423",
+            "updated_at": null,
+            "recent_updates": []
+          },
+          {
+            "monday_item_id": "13825615039",
+            "name": "Performance",
+            "board": "Web + SEO",
+            "status": null,
+            "monday_url": "https://flowcompany.monday.com/boards/18099807884/pulses/13825615039",
+            "updated_at": null,
+            "recent_updates": []
+          }
+        ]
+      }
+    ],
     "Senior Insurance": [
       {
         "monday_item_id": "13383800832",
@@ -241,8 +559,13 @@
             "board": "Ads",
             "status": null,
             "monday_url": "https://flowcompany.monday.com/boards/18405754312/pulses/13492495931",
-            "updated_at": "2026-12-14T21:05:46.000Z",
+            "updated_at": "2026-12-21T20:17:23.000Z",
             "recent_updates": [
+              {
+                "author": "Ads Team",
+                "date": "2026-12-21",
+                "text": "Google Ads Weekly Report: Senior Insurance Team Reporting Period: December 14 – December 20, 2026 Overall Performance Total Spend: $62.10 Impressions: 185 Clicks: 9 CTR: 4.86% Avg. CPC: $6.90 Phone Calls: 0 Form Leads: 0 Performance Summary The new Search | Medicare Help campaign went live this week on $16 a day. It spent $62.10 and drove 9 clicks from 185 impressions. The CTR of 4.86% shows the ads are relevant to the people searching, but there were no calls or form leads yet. This is the campaign’s first week, so there is no earlier week to compare against. Campaign Performance Search | Medicare Help Daily Budget: $16.00 Spend: $62.10 Impressions: 185 Clicks: 9 CTR: 4.86% Avg. CPC: $6.90 Phone Calls: 0 Form Leads: 0 A small first week of data. Google shows the campaign as eligible with "
+              },
               {
                 "author": "Ads Team",
                 "date": "2026-12-14",
@@ -252,11 +575,6 @@
                 "author": "Ads Team",
                 "date": "2026-12-03",
                 "text": "Google Ads Weekly Report: Senior Insurance Team Reporting Period: November 26 – December 2, 2026 Overall Performance Total Spend: $587.70 Impressions: 274 Clicks: 38 CTR: 13.87% Avg. CPC: $15.47 Phone Calls: 0 Performance Summary Two search campaigns spent this week. Together they spent $587.70 and drove 38 clicks from 274 impressions. No phone calls or conversions were recorded. Search | Medicare Advantage spent $286.70 and drove 23 clicks at $12.47 each. Search | Medicare Supplement spent $301.00 and drove 15 clicks at $20.07 each, from 125 impressions. Both campaigns were limited by budget. Medicare Supplement lost 84.46% of its possible impressions to budget and Medicare Advantage lost 36.14%. Both campaigns were paused part way through the week, so spend and clicks are lower than last"
-              },
-              {
-                "author": "Ads Team",
-                "date": "2026-11-26",
-                "text": "Google Ads Weekly Report Reporting Period: November 19 – November 25, 2026 Overall Performance Total Spend: $725.88 Impressions: 421 Clicks: 53 CTR: 12.59% Avg. CPC: $13.70 Phone Calls: 0 Performance Summary Two search campaigns ran this week. Together they spent $725.88 and drove 53 clicks from 421 impressions. No phone calls were recorded. Search | Medicare Advantage spent $352.28 and drove 38 clicks at $9.27 each. Search | Medicare Supplement spent $373.60 and drove 15 clicks at $24.91 each, from only 73 impressions. Both campaigns were limited by budget and impression volume was low, so clicks were expensive for what they delivered. Campaign Performance Search | Medicare Advantage Daily Budget: $50.00 (raised from $40.00 this week) Spend: $352.28 Impressions: 348 | Clicks: 38 | CTR: 10"
               }
             ]
           },
@@ -333,7 +651,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-10-01",
-        "last_activity": "2026-12-10",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -371,7 +689,7 @@
         "monday_item_id": "13649569222",
         "name": "VSL on landing pages",
         "board": "Web + SEO",
-        "status": "Start",
+        "status": "Done",
         "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13649569222",
         "updated_at": "2026-12-04T20:44:02.000Z",
         "recent_updates": [
@@ -393,7 +711,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-11-26",
-        "last_activity": "2026-12-10",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -418,7 +736,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-12-02",
-        "last_activity": "2026-12-10",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -787,8 +1105,13 @@
             "board": "Ads",
             "status": "For Review",
             "monday_url": "https://flowcompany.monday.com/boards/18405754312/pulses/13030874233",
-            "updated_at": "2026-12-14T21:07:13.000Z",
+            "updated_at": "2026-12-21T20:23:34.000Z",
             "recent_updates": [
+              {
+                "author": "Ads Team",
+                "date": "2026-12-21",
+                "text": "Google Ads Weekly Report: Maadi Law Reporting Period: December 14 – December 20, 2026 Overall Performance Total Spend: $497.70 Impressions: 22,723 Clicks: 608 CTR: 2.68% Avg. CPC: $0.82 Phone Calls: 5 ($99.54 each) 60s Calls: 1 Form Leads: 0 Performance Summary Three campaigns ran this week. Together they spent $497.70 and drove 608 clicks and 5 phone calls, 1 of them counted as a 60s call. No form leads were recorded. PMax | Leads & Calls took 92% of spend ($459.77) and produced all 5 calls, at $91.95 per call. PMax reached even more people than last week (22,629 impressions against 15,304) with very cheap clicks ($0.76), but this traffic is turning into fewer calls. Leads - Search Campaign showed 74 times but got no clicks and spent nothing. Brand Search spent $37.93 on 5 clicks from 20 "
+              },
               {
                 "author": "Ads Team",
                 "date": "2026-12-14",
@@ -798,11 +1121,6 @@
                 "author": "Ads Team",
                 "date": "2026-12-10",
                 "text": "Google Ads Weekly Report Reporting Period: December 3 – December 9, 2026 Overall Performance Total Spend: $857.34 Impressions: 1,465 Clicks: 51 CTR: 3.48% Avg. CPC: $16.81 Phone Calls: 13 ($65.95 each) 60s Calls: 9 Form Leads: 1 Performance Summary Three campaigns ran this week. Together they spent $857.34 and drove 51 clicks and 13 phone calls, 9 of them counted as 60s calls. One form lead was recorded. PMax | Leads & Calls produced 11 of the 13 calls and 7 of the 9 60s calls, at $45.12 per call on $496.31 of spend (58% of the total). Leads - Search Campaign spent $336.10 on 8 clicks at $42.01 each and produced 2 calls, both 60s calls, at $168.05 per call. Brand Search had a 20.00% CTR on only 30 impressions, spent $24.93 on 6 clicks and produced the week's only form lead. Compared with l"
-              },
-              {
-                "author": "Ads Team",
-                "date": "2026-12-03",
-                "text": "Google Ads Weekly Report: Maadi Law Reporting Period: November 26 – December 2, 2026 Overall Performance Total Spend: $559.89 Impressions: 1,258 Clicks: 48 CTR: 3.82% Avg. CPC: $11.66 Phone Calls: 8 ($69.99 each) 60s Calls: 3 Form Leads: 0 Performance Summary Three campaigns ran this week. Together they spent $559.89 and drove 48 clicks and 8 phone calls, 3 of them counted as 60s calls. No form leads were recorded. PMax | Leads & Calls produced all 8 calls and 41 of the 48 clicks, at $9.86 per click on $404.27 of spend. Leads - Search Campaign spent $131.67 on 3 clicks at $43.89 each, with no calls or leads. Volume was very low because Google reports the campaign as missing enough relevant keywords. Brand Search had a 25.00% CTR on only 16 impressions and spent $23.95 on 4 clicks. Compared"
               }
             ]
           },
@@ -864,7 +1182,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-11-19",
-        "last_activity": "2026-12-10",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -884,7 +1202,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-11-26",
-        "last_activity": "2026-12-10",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -904,7 +1222,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-11-26",
-        "last_activity": "2026-12-10",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -929,26 +1247,6 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-12-02",
-        "last_activity": "2026-12-16",
-        "due": null,
-        "subitems": []
-      },
-      {
-        "monday_item_id": "13801636830",
-        "name": "Statute of limitations wording: deploy",
-        "board": "Web + SEO",
-        "status": "Start",
-        "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13801636830",
-        "updated_at": "2026-12-15T23:42:59.000Z",
-        "recent_updates": [
-          {
-            "author": "Nacer Amrouch",
-            "date": "2026-12-15",
-            "text": "Salam, The statute of limitations corrections from Dec 7 still aren't live. The homepage FAQ, under How long do I have to file a personal injury claim?, still says two years from the date of the injury, and government claims are still described only as much shorter deadlines. We told Maadi this would be updated this week, so please deploy all 14 corrected files (homepage FAQ, service pages, the paid landing FAQ and the 11 blog posts), then post the live links here so I can check them inshAllah. @Muhammad Hashir Faiz @Zayan Faiz"
-          }
-        ],
-        "people": "Muhammad Hashir Faiz, Zayan Faiz",
-        "created_at": "2026-12-15",
         "last_activity": "2026-12-16",
         "due": null,
         "subitems": []
@@ -1188,8 +1486,13 @@
             "board": "Ads",
             "status": "Ongoing",
             "monday_url": "https://flowcompany.monday.com/boards/18405754312/pulses/12011383212",
-            "updated_at": "2026-12-14T20:53:44.000Z",
+            "updated_at": "2026-12-21T19:59:31.000Z",
             "recent_updates": [
+              {
+                "author": "Ads Team",
+                "date": "2026-12-21",
+                "text": "Meta Ads Weekly Report: FiBid Reporting Period: December 15 – December 21, 2026 Overall Performance Total Spend: $112.01 Impressions: 8,888 Reach: 5,120 Frequency: 1.74 CPM: $12.60 Link Clicks: 70 Link CTR: 0.79% CPC: $1.60 Performance Summary One campaign ran this week, Winter - Leads - Calls, on $20 a day. It spent $112.01 and drove 70 link clicks at $1.60 each. Meta did not record any phone calls. The three new static image ads took most of the spend ($101.51) and drove 68 of the 70 clicks. Ad 3: Happy Retirement was the strongest, with 40 clicks at $1.32 each. Compared with the previous 7 days, spend rose from $63.37 to $112.01 with the higher budget, link clicks rose from 32 to 70, and cost per click fell from $1.98 to $1.60. Campaign Performance Winter - Leads - Calls Daily Budget: $"
+              },
               {
                 "author": "Ads Team",
                 "date": "2026-12-14",
@@ -1199,11 +1502,6 @@
                 "author": "Ads Team",
                 "date": "2026-12-10",
                 "text": "Meta Ads Weekly Report Reporting Period: December 3 – December 9, 2026 Overall Performance Total Spend: $75.02 Impressions: 2,884 Reach: 1,723 Frequency: 1.67 CPM: $26.01 Link Clicks: 38 Link CTR: 1.32% CPC: $1.97 Form Leads: 2 ($37.51 each on total account spend) Performance Summary Two campaigns ran this week. Together they spent $75.02 and drove 38 link clicks and 2 form leads. BWS - Installation - Instant-Form produced both leads at $19.82 each on $39.64 of spend before it was paused. The new Winter - Leads - Calls campaign spent $35.38 for 28 link clicks at $1.26 each. Meta did not record any phone calls for it. Compared with last week, spend fell from $351.93 to $75.02. The Black Friday campaign did not spend this week and the new Winter campaign runs on $10 a day. Campaign Performan"
-              },
-              {
-                "author": "Ads Team",
-                "date": "2026-12-03",
-                "text": "Meta Ads Weekly Report: FiBid Reporting Period: November 26 – December 2, 2026 Overall Performance Total Spend: $351.93 Impressions: 14,790 Reach: 7,523 Frequency: 1.97 Link Clicks: 149 Phone Calls: 7 (as recorded by Meta) Form Leads: 2 Performance Summary Two campaigns ran this week. Together they spent $351.93 and produced 7 phone calls and 2 form leads. Black Friday - Leads - Calls - Ends 30Nov spent $282.51 and produced all 7 calls at $40.36 each. It ended on November 30 and is now switched off. BWS - Installation - Instant-Form spent $69.42 and produced 2 leads at $34.71 each. The Retirement video gave the most calls (4, at $25.61 each). The Text Thread video gave 3 calls at $37.45 each. The Thermal video spent $67.71 without a call, so it was switched off. Campaign Performance Black "
               }
             ]
           },
@@ -1213,8 +1511,13 @@
             "board": "Ads",
             "status": "Ongoing",
             "monday_url": "https://flowcompany.monday.com/boards/18405754312/pulses/11904301021",
-            "updated_at": "2026-12-14T21:04:39.000Z",
+            "updated_at": "2026-12-21T20:21:16.000Z",
             "recent_updates": [
+              {
+                "author": "Ads Team",
+                "date": "2026-12-21",
+                "text": "Google Ads Weekly Report: FiBid Reporting Period: December 14 – December 20, 2026 Overall Performance Total Spend: $341.53 Impressions: 121 Interactions: 13 Interaction Rate: 10.74% Avg. Cost per Interaction: $26.27 Phone Calls: 0 Conversions: 0 Performance Summary One search campaign ran this week on a $45 daily budget. It spent $341.53 and produced 13 interactions, with no phone calls or conversions recorded in Google Ads. The interaction rate doubled from 5.16% to 10.74%, so the new ads are getting a better response from the people who see them. Impressions fell from 213 to 121 while spend more than doubled from $156.32, so each interaction cost much more ($26.27 against $14.21). Google reports the campaign as limited by search volume, so there are few searches to show for. Calls go to "
+              },
               {
                 "author": "Ads Team",
                 "date": "2026-12-14",
@@ -1224,11 +1527,6 @@
                 "author": "Ads Team",
                 "date": "2026-12-10",
                 "text": "Google Ads Weekly Report Reporting Period: December 3 – December 9, 2026 Overall Performance Total Spend: $137.67 Impressions: 177 Interactions: 10 Interaction Rate: 5.65% Avg. Cost per Interaction: $13.77 Phone Calls: 2 ($68.84 each) Conversions: 1 ($137.67 each) Performance Summary One search campaign ran this week. It spent $137.67 and produced 10 interactions, 2 phone calls and 1 conversion. Spend averaged about $19.67 per day against the $25 daily budget. Google reports the campaign as limited by search volume. Impressions rose from 120 to 177 compared with last week, and each interaction cost less ($13.77 against $17.18). The interaction rate fell from 10.83% to 5.65%. Calls rose from 1 to 2 on lower spend ($137.67 against $223.37), so the cost per call fell from $223.37 to $68.84. C"
-              },
-              {
-                "author": "Ads Team",
-                "date": "2026-12-03",
-                "text": "Google Ads Weekly Report: FiBid Reporting Period: November 26 – December 2, 2026 Overall Performance Total Spend: $223.37 Impressions: 120 Interactions: 13 Interaction Rate: 10.83% Avg. Cost per Interaction: $17.18 Phone Calls: 1 ($223.37 each) Conversions: 1 ($223.37 each) Performance Summary One search campaign ran this week. It spent $223.37 and produced 13 interactions, 1 phone call and 1 conversion. Spend averaged about $32 per day against the $25 daily budget. Google allows a campaign to spend above its daily budget on some days, as long as the week stays within the budget overall. Impressions fell from 360 to 120 compared with last week, so each interaction cost more ($17.18 against $10.79). Google marks the campaign as limited because it is missing enough relevant keywords, which f"
               }
             ]
           },
@@ -1278,31 +1576,6 @@
             ]
           }
         ]
-      },
-      {
-        "monday_item_id": "13432509204",
-        "name": "Homer Glen Copy Fixes",
-        "board": "Web + SEO",
-        "status": "Start",
-        "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13432509204",
-        "updated_at": "2026-11-26T00:26:33.000Z",
-        "recent_updates": [
-          {
-            "author": "Sohib Boundaoui",
-            "date": "2026-11-26",
-            "text": "You agreed the $50 offer, no customer count and no A+ rating with Aiman on Oct 9. Are those live? If yes, mark this Done. @Muhammad Hashir Faiz"
-          },
-          {
-            "author": "Nacer Amrouch",
-            "date": "2026-10-31",
-            "text": "Salam,﻿ Copy fixes needed: Update the special offer text (currently shows an outdated promotion), correct the customer count claim (verify the actual number before publishing), and fix the A+ rating reference (ensure it matches current standing). Photo updates: Replace placeholder or outdated images with current Homer Glen location photos. @Muhammad Hashir Faiz @Zayan Faiz ﻿﻿"
-          }
-        ],
-        "people": "Muhammad Hashir Faiz, Zayan Faiz",
-        "created_at": "2026-10-31",
-        "last_activity": "2026-12-10",
-        "due": null,
-        "subitems": []
       },
       {
         "monday_item_id": "13565843665",
@@ -1360,7 +1633,7 @@
         ],
         "people": "Muhammad Hashir Faiz",
         "created_at": "2026-11-24",
-        "last_activity": "2026-12-10",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -1381,46 +1654,6 @@
         "people": "Muhammad Hashir Faiz",
         "created_at": "2026-11-24",
         "last_activity": null,
-        "due": null,
-        "subitems": []
-      },
-      {
-        "monday_item_id": "13632298284",
-        "name": "All 3 profiles on both sites (contact page, footer, schema)",
-        "board": "Web + SEO",
-        "status": "Start",
-        "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13632298284",
-        "updated_at": "2026-11-24T22:04:37.000Z",
-        "recent_updates": [
-          {
-            "author": "Sohib Boundaoui",
-            "date": "2026-11-24",
-            "text": "All three profiles on both sites (Crestwood, Homer Glen, Burr Ridge), on qualityhvac365.com and the Fibid site: • Contact page and footer: each location's name, address and phone exactly as its GBP shows them, plus a map embed and a GBP link • A LocalBusiness schema entry for each location • Homer Glen: city and phone only, no street address"
-          }
-        ],
-        "people": "Muhammad Hashir Faiz",
-        "created_at": "2026-11-24",
-        "last_activity": "2026-12-10",
-        "due": null,
-        "subitems": []
-      },
-      {
-        "monday_item_id": "13745705021",
-        "name": "Confirm Homer Glen phone number and Fibid business hours",
-        "board": "Web + SEO",
-        "status": "Start",
-        "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13745705021",
-        "updated_at": "2026-12-08T20:02:16.000Z",
-        "recent_updates": [
-          {
-            "author": "Muhammad Hashir Faiz",
-            "date": "2026-12-08",
-            "text": "We need two answers so the Google listings and websites show the same info: Homer Glen phone number. The Homer Glen Google Business Profile shows (708) 847-3116 . qualityhvac365.com shows (855) 789-4822 for Homer Glen (header, page body, footer). Which number should Homer Glen customers call? If (708) 847-3116 is a tracking number, that's fine, we just need to know which one is correct. Fibid business hours. The Fibid Google Business Profile shows 7am to 10pm every day . fibid.com shows Mon to Fri 7am to 7pm, Sat and Sun 8am to 5pm , with 24/7 emergency service. What are the real hours? Also, are there holiday hours for Dec 24, Dec 25, Dec 31 and Jan 1? Nothing has been changed on the listings yet. Once we have the answers, we'll update the listing or the website so they match, then close "
-          }
-        ],
-        "people": "Nacer Amrouch",
-        "created_at": "2026-12-08",
-        "last_activity": "2026-12-10",
         "due": null,
         "subitems": []
       },
@@ -1480,7 +1713,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Nacer Amrouch",
         "created_at": "2026-12-10",
-        "last_activity": "2026-12-10",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -1527,6 +1760,26 @@
             ]
           }
         ]
+      },
+      {
+        "monday_item_id": "13848575959",
+        "name": "Google Ads landing page: Heating",
+        "board": "Web + SEO",
+        "status": "Start",
+        "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13848575959",
+        "updated_at": "2026-12-21T20:27:11.000Z",
+        "recent_updates": [
+          {
+            "author": "Nacer Amrouch",
+            "date": "2026-12-21",
+            "text": "Salam, the Ads Team recommended a dedicated heating landing page for the Google Search campaign (calls have been slow). Please build one, same approach as the Maadi ad landing pages: One page for heating: Furnace Repair and No Heat, plus Furnace Tune-Up and Cleaning, matching the two ad groups Build it on the site the Search campaign currently sends people to Photos: American Standard only (we're an American Standard dealer). Real job or dealer portal photos, no Bryant or other brands Call button on the Housecall Pro tracking number (708) 914-7992 Same form as the rest of the site, with the Source Website field Only the offers already live on the site. No new promotions Never mention Chicago or Robbins on the page Post the URL here and run a tracking test before the Ads Team points ads to "
+          }
+        ],
+        "people": "Muhammad Hashir Faiz, Zayan Faiz",
+        "created_at": "2026-12-21",
+        "last_activity": "2026-12-21",
+        "due": null,
+        "subitems": []
       }
     ],
     "Steel Round Bars": [
@@ -1726,7 +1979,7 @@
         ],
         "people": "Nacer Amrouch, Muhammad Hashir Faiz",
         "created_at": "2026-12-14",
-        "last_activity": "2026-12-14",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -1746,7 +1999,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-12-14",
-        "last_activity": "2026-12-14",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -1766,7 +2019,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-12-14",
-        "last_activity": "2026-12-14",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -1786,7 +2039,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-12-14",
-        "last_activity": "2026-12-14",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -1806,7 +2059,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-12-14",
-        "last_activity": "2026-12-14",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -1826,7 +2079,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-12-14",
-        "last_activity": "2026-12-14",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -1846,7 +2099,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-12-14",
-        "last_activity": "2026-12-14",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -1915,8 +2168,13 @@
             "board": "Ads",
             "status": "Ongoing",
             "monday_url": "https://flowcompany.monday.com/boards/18405754312/pulses/13492555399",
-            "updated_at": "2026-12-14T21:02:03.000Z",
+            "updated_at": "2026-12-21T20:13:14.000Z",
             "recent_updates": [
+              {
+                "author": "Ads Team",
+                "date": "2026-12-21",
+                "text": "Google Ads Weekly Report: Al Manakeesh Reporting Period: December 14 – December 20, 2026 Overall Performance Total Spend: $120.60 Impressions: 5,170 Clicks: 264 CTR: 5.11% Avg. CPC: $0.46 Phone Calls: 15 ($8.04 each) Get Directions: 60 ($2.01 each) Purchases: 12 Purchase Value: $465.60 ROAS: ﻿3.86 Performance Summary Four campaigns ran across Fishers and Orland Park and spent $120.60 in total. The two Specialty campaigns took 64% of spend ($76.74) and produced all 15 calls and all 12 purchases, worth $465.60. The two Cafe, Coffee & Matcha campaigns spent $43.86 for 111 clicks and 19 directions. Orland Park | Specialty was the strongest campaign, with 11 calls at $3.33 each, 20 directions and 7 purchases worth $230.23 on $36.68. Compared with last week, spend was about the same ($120.60 aga"
+              },
               {
                 "author": "Ads Team",
                 "date": "2026-12-14",
@@ -1926,11 +2184,6 @@
                 "author": "Ads Team",
                 "date": "2026-12-10",
                 "text": "Google Ads Weekly Report Reporting Period: December 3 – December 9, 2026 Overall Performance Total Spend: $121.58 Impressions: 5,237 Clicks: 237 CTR: 4.53% Avg. CPC: $0.51 Phone Calls: 22 ($5.53 each) Get Directions: 25 ($4.86 each) Purchases: 4.97 Purchase Value: $282.47 Performance Summary Four campaigns ran across two locations, Fishers and Orland Park, and spent $121.58 in total. Compared with the same two locations last week ($166.37), phone calls rose from 12 to 22 on lower spend, while get directions fell from 59 to 25 and purchases from 8 to 4.97. The two Specialty campaigns took 66% of spend ($80.38) and produced all 22 calls and all 4.97 purchases, worth $282.47. The two Cafe, Coffee & Matcha campaigns spent $41.20 (34% of spend) for 96 clicks and 10 directions, with no calls or "
-              },
-              {
-                "author": "Ads Team",
-                "date": "2026-12-03",
-                "text": "Google Ads Weekly Report: Al Manakeesh Reporting Period: November 26 – December 2, 2026 Overall Performance Total Spend: $645.65 Impressions: 35,599 Clicks: 1,287 CTR: 3.62% Avg. CPC: $0.50 Phone Calls: 44 ($14.67 each) Get Directions: 270 ($2.39 each) Purchases: 15 Purchase Value: $756.26 Performance Summary 23 campaigns spent across 8 locations, for $645.65 in total. That is lower than last week's $865.87, but phone calls rose from 26 to 44 and purchase value from $416.56 to $756.26. Get directions fell from 326 to 270. The Specialty campaigns, including Fishers | Pizza & Specialty, took 34% of spend ($221.91) and produced 27 calls, 14 of the 15 purchases and $710.41 of the $756.26 purchase value. The Breakfast & Brunch and Cafe, Coffee & Matcha campaigns spent $423.74 (66% of spend) and"
               }
             ]
           },
@@ -2072,7 +2325,7 @@
         ],
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-11-03",
-        "last_activity": "2026-12-10",
+        "last_activity": "2026-12-21",
         "due": null,
         "subitems": []
       },
@@ -2182,8 +2435,13 @@
             "board": "Ads",
             "status": "Start",
             "monday_url": "https://flowcompany.monday.com/boards/18405754312/pulses/12170117103",
-            "updated_at": "2026-12-14T20:54:22.000Z",
+            "updated_at": "2026-12-21T20:02:46.000Z",
             "recent_updates": [
+              {
+                "author": "Ads Team",
+                "date": "2026-12-21",
+                "text": "Meta Ads Weekly Report: BillyDoe Meats Reporting Period: December 15 – December 21, 2026 Overall Performance Total Spend: $345.58 Impressions: 15,838 Reach: 3,402 Frequency: 4.66 CPM: $21.82 Link Clicks: 191 Link CTR: 1.21% CPC: $1.81 Landing Page Views: 139 Add to Carts: 103 Checkouts Started: 14 Purchases: 9 ($38.40 each) Purchase Value: $1,721.18 ROAS: 4.98 Performance Summary Four campaigns ran this week. Together they spent $345.58 and produced 9 purchases worth $1,721.18, a ROAS of 4.98. The new BWS - Dec - Broad campaign was the strongest, with 6 purchases worth $1,334.48 on $218.19, a ROAS of 6.12. BWS - Dec - Retarget brought 2 purchases worth $194.73 on $49.71, a ROAS of 3.92. The older Muslims and Others campaigns now run on small budgets. Others brought 1 purchase worth $191.97"
+              },
               {
                 "author": "Ads Team",
                 "date": "2026-12-14",
@@ -2193,11 +2451,6 @@
                 "author": "Ads Team",
                 "date": "2026-12-10",
                 "text": "Meta Ads Weekly Report Reporting Period: December 3 – December 9, 2026 Overall Performance Total Spend: $345.44 Impressions: 14,726 Reach: 3,785 Frequency: 3.89 CPM: $23.46 Link Clicks: 131 Link CTR: 0.89% CPC: $2.64 Landing Page Views: 87 Add to Carts: 64 Checkouts Started: 15 Purchases: 7 ($49.35 each) Purchase Value: $1,063.72 ROAS: 3.08 Performance Summary Two campaigns ran this week. Together they spent $345.44 and produced 7 purchases worth $1,063.72, a ROAS of 3.08. BWS - Sales - Others produced 5 purchases worth $881.33 on $144.67 of spend, a ROAS of 6.09 at $28.93 per purchase. In that campaign, the Premium Box ad took 1 purchase worth $403.67 on $11.52 of spend, and Video-Lamb Escalopes (General) produced 2 purchases at a ROAS of 4.76. BWS - Sales - Muslims spent $200.77 for 2 pu"
-              },
-              {
-                "author": "Ads Team",
-                "date": "2026-12-03",
-                "text": "Meta Ads Weekly Report: BillyDoe Meats Reporting Period: November 26 – December 2, 2026 Overall Performance Total Spend: $486.67 Impressions: 15,602 Reach: 3,839 Frequency: 4.06 Purchases: 14 Cost per Purchase: $34.76 Purchase Value: $1,544.03 Purchase ROAS: 3.17 Performance Summary Three campaigns ran this week. Together they spent $486.67 and produced 14 purchases worth $1,544.03, a return of 3.17 on ad spend. The Thanksgiving Campaign was the strongest, with 7 purchases at $20.47 each and a return of 6.64 on $143.31 of spend. It ended and was switched off on November 30. BWS - Sales - Muslims and BWS - Sales - Others each returned less than 2, at 1.69 and 1.77. Muslims Ad # 2 was the best ad, with 5 purchases worth $751.64 on $95.43 of spend (a return of 7.88). Video-2: Boneless Lamb br"
               }
             ]
           },
@@ -2222,26 +2475,6 @@
             ]
           }
         ]
-      },
-      {
-        "monday_item_id": "13760118829",
-        "name": "New Meta Campaign (general + Muslim ad sets)",
-        "board": "Ads",
-        "status": "In Progress",
-        "monday_url": "https://flowcompany.monday.com/boards/18405754310/pulses/13760118829",
-        "updated_at": "2026-12-10T12:20:20.000Z",
-        "recent_updates": [
-          {
-            "author": "Sohib Boundaoui",
-            "date": "2026-12-10",
-            "text": "Task: launch the new Billy Doe campaign: three quality video ads in two ad sets (general and Muslim), plus one retargeting ad with a 15% offer. Videos: https://f.io/PeutUXgt Button on every ad: Shop Now PART 1: THE THREE VIDEO ADS Copy approved by Hoda on Dec 9. Use it word for word. In the Muslim ad set, the certification tag goes on its own line under the main text. Ad 1: The Cut General Main text: Every steak we sell is cut and trimmed by hand in our own shop in Hoffman Estates. You can taste the difference that makes. Headline 1: Cut by hand with intentionality in every cut Headline 2: Meat from a real butcher. Description: Local delivery across Chicagoland. Muslim Main text: Every steak we sell is cut and trimmed by hand in our own shop in Hoffman Estates. You can taste the difference"
-          }
-        ],
-        "people": "Ads Team",
-        "created_at": "2026-12-10",
-        "last_activity": "2026-12-15",
-        "due": null,
-        "subitems": []
       },
       {
         "monday_item_id": "13566414536",
@@ -2350,26 +2583,6 @@
         "people": "Muhammad Hashir Faiz, Zayan Faiz",
         "created_at": "2026-11-26",
         "last_activity": "2026-12-07",
-        "due": null,
-        "subitems": []
-      },
-      {
-        "monday_item_id": "13717332955",
-        "name": "Deposit Popup",
-        "board": "Web + SEO",
-        "status": "In Progress",
-        "monday_url": "https://flowcompany.monday.com/boards/18099807701/pulses/13717332955",
-        "updated_at": "2026-12-04T15:54:29.000Z",
-        "recent_updates": [
-          {
-            "author": "Nacer Amrouch",
-            "date": "2026-12-04",
-            "text": "Salam, On 12/2 Hoda asked for a pop up when a customer adds a whole animal to the cart, so they understand the price paid is a deposit , not the full amount. Build it on Shopify : trigger only on whole animal products at add to cart, with clear deposit wording. Hashir already told Hoda we are working out the best approach. Show Hoda a preview before it goes live, as promised in the group. @Muhammad Hashir Faiz @Zayan Faiz"
-          }
-        ],
-        "people": "Muhammad Hashir Faiz, Zayan Faiz",
-        "created_at": "2026-12-04",
-        "last_activity": "2026-12-11",
         "due": null,
         "subitems": []
       },
@@ -2508,8 +2721,13 @@
             "board": "Ads",
             "status": "Ongoing",
             "monday_url": "https://flowcompany.monday.com/boards/18405754312/pulses/13430903209",
-            "updated_at": "2026-12-14T20:54:55.000Z",
+            "updated_at": "2026-12-21T20:04:07.000Z",
             "recent_updates": [
+              {
+                "author": "Ads Team",
+                "date": "2026-12-21",
+                "text": "Meta Ads Weekly Report: Justice Consumer Law Reporting Period: December 15 – December 21, 2026 Overall Performance Total Spend: $524.40 Impressions: 6,668 Reach: 2,778 Frequency: 2.40 CPM: $78.64 Link Clicks: 182 Link CTR: 2.73% CPC: $2.88 Landing Page Views: 160 Leads: 41 ($12.79 each) Performance Summary One campaign ran this week, Leads - August Re-Launch. It spent $524.40 and drove 182 link clicks, 160 landing page views and 41 leads. Video 2 - 3 signs a debt gave the cheapest leads by far, 17 at $6.44 each. Video - Ad 02 V4 gave 14 leads at $15.17 each and Video - Ad 04 V4 gave 6 at $17.33 each. Image Ad 3 - Federal Rules gave 4 leads at $16.75 each. The three new image ads (3 Signs, Fed Rules v2 and Still Sued) spent $23.35 in their first days without a lead yet. Compared with the pr"
+              },
               {
                 "author": "Ads Team",
                 "date": "2026-12-14",
@@ -2519,11 +2737,6 @@
                 "author": "Ads Team",
                 "date": "2026-12-10",
                 "text": "Meta Ads Weekly Report Reporting Period: December 3 – December 9, 2026 Overall Performance Total Spend: $497.42 Impressions: 6,248 Reach: 2,597 Frequency: 2.41 CPM: $79.61 Link Clicks: 189 Link CTR: 3.02% CPC: $2.63 Landing Page Views: 165 Leads: 29 ($17.15 each) Performance Summary One campaign ran this week, Leads - August Re-Launch. It spent $497.42 and drove 189 link clicks, 165 landing page views and 29 leads. Video 2 - 3 signs a debt gave the cheapest leads, 6 at $8.10 each. Video - Ad 04 V4 gave the most, 8 at $14.15 each. Image Ad 3 - Federal Rules spent the most ($125.99) for 6 leads at $21.00 each. Video - Ad 02 V4 gave 4 leads at $27.21 each on $108.83. Compared with last week, leads fell from 43 to 29 and cost per lead rose from $12.05 to $17.15. Spend moved from $518.20 to $49"
-              },
-              {
-                "author": "Ads Team",
-                "date": "2026-12-03",
-                "text": "Meta Ads Weekly Report: JCL Reporting Period: November 26 – December 2, 2026 Overall Performance Total Spend: $518.20 Impressions: 6,115 Reach: 2,540 Frequency: 2.41 Link Clicks: 189 Landing Page Views: 161 Website Leads: 43 Cost per Lead: $12.05 Performance Summary One campaign ran this week, Leads - August Re-Launch. It spent $518.20 and produced 43 website leads at $12.05 each. Click-through rate was 3.09% at $2.74 per click, and 161 of the 189 link clicks turned into landing page views. Image Ad 3 - Federal Rules gave the most leads (13) at $9.42 each. Video 2 - 3 signs a debt was the cheapest per lead at $6.13, with 7 leads on $42.94. Video - Ad 06 V3 was the most expensive of the working ads at $16.22 per lead. Campaign Performance Leads - August Re-Launch Spend: $518.20 Impressions:"
               }
             ]
           },
@@ -2684,8 +2897,13 @@
             "board": "Ads",
             "status": null,
             "monday_url": "https://flowcompany.monday.com/boards/18405754312/pulses/13492283935",
-            "updated_at": "2026-12-14T20:58:55.000Z",
+            "updated_at": "2026-12-21T20:04:43.000Z",
             "recent_updates": [
+              {
+                "author": "Ads Team",
+                "date": "2026-12-21",
+                "text": "Meta Ads Weekly Report: Flow Company Reporting Period: December 15 – December 21, 2026 Overall Performance Total Spend: $80.61 Impressions: 508 Reach: 395 Frequency: 1.29 CPM: $158.68 Link Clicks: 5 Link CTR: 0.98% CPC: $16.12 Landing Page Views: 2 Website Leads: 0 Performance Summary One campaign ran this week, BWS - Leads - Nov - ABO - Groups, across two ad sets at $10 a day each. It spent $80.61 and drove 5 link clicks and 2 landing page views, with no website leads. Spend was much lower than last week because of the lower ad set budgets. Reaching people was very expensive, with a CPM of $158.68 and $16.12 per click. Campaign Performance Winners Spend: $44.67 Impressions: 308 Reach: 250 Frequency: 1.23 CPM: $145.03 Link Clicks: 4 CPC: $11.17 Landing Page Views: 1 Website Leads: 0 The On"
+              },
               {
                 "author": "Ads Team",
                 "date": "2026-12-14",
@@ -2695,11 +2913,6 @@
                 "author": "Ads Team",
                 "date": "2026-12-10",
                 "text": "Meta Ads Weekly Report Reporting Period: December 3 – December 9, 2026 Overall Performance Total Spend: $541.67 Impressions: 5,279 Reach: 4,663 Frequency: 1.13 CPM: $102.61 Link Clicks: 65 Link CTR: 1.23% CPC: $8.33 Landing Page Views: 54 Leads: 2 ($270.84 each) Performance Summary One campaign ran this week, BWS - Leads - Nov - ABO - Groups. It spent $541.67 and drove 65 link clicks, 54 landing page views and 2 leads. 4. One Team took $368.44 of the spend, about two thirds of the total, and produced both leads at $184.22 each. 5. Health Awareness Edited spent $104.36 for 29 link clicks at $3.60 each and no leads. The three new December videos only started delivering late in the week. They spent $56.37 and drove 3 link clicks. Compared with last week, spend moved from $566.52 to $541.67 an"
-              },
-              {
-                "author": "Ads Team",
-                "date": "2026-12-03",
-                "text": "Meta Ads Weekly Report: Flow Company Reporting Period: November 26 – December 2, 2026 Overall Performance Total Spend: $566.52 Impressions: 4,887 Reach: 4,347 Frequency: 1.12 Link Clicks: 65 Website Leads: 1 Cost per Lead: $566.52 Performance Summary One campaign spent this week, BWS - Leads - Nov - ABO - Groups. It spent $566.52 and produced 1 website lead. 52 of the 65 link clicks became landing page views, at $10.89 each. The audience is expensive to reach. The cost per 1,000 impressions was $115.92 and each click cost $8.72. The ad 4. One Team took $523.92 of the spend and brought the only lead. Its 52 clicks were 80% of all clicks. The new ad 5. Health Awareness Edited went live on the last day of the week and spent $32.08 for 12 clicks. Campaign Performance BWS - Leads - Nov - ABO - "
               }
             ]
           }
