@@ -37,6 +37,9 @@ STEEL_SLUGS = {"steel-forte", "steel-advance", "steel-ohare", "steel-round-bars"
 ALIASES: dict[str, str | None] = {
     "jcl": "jcl",
     "steel-group": "steel-round-bars",
+    # MedStation: Dec 2026 GHL rollout replaces the Aug 2026 playbook (still in Drive).
+    "medstation-ghl-rollout": "medstation-weston",
+    "medstation-department": None,
 }
 
 

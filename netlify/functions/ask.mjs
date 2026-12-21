@@ -62,6 +62,14 @@ const CLIENTS = {
   "Senior Insurance": { slugs: ["senior-insurance"] },
   "Flow Company": { slugs: ["flow-company"], aliases: ["Flow", "Flow Co"] },
   "Cotton Collections": { slugs: ["cotton-collections"], aliases: ["Cotton Collection"] },
+  "Al Manakeesh": { slugs: ["al-manakeesh"], aliases: ["Manakeesh"] },
+  MedStation: {
+    slugs: ["medstation-weston", "medstation-boca-raton", "medstation-metrowest", "medstation-sunny-isles", "medstation-coconut-creek", "medstation-pompano-beach"],
+    entities: { "medstation-weston": "MedStation Weston", "medstation-boca-raton": "MedStation Boca Raton", "medstation-metrowest": "MedStation MetroWest Orlando", "medstation-sunny-isles": "MedStation Sunny Isles", "medstation-coconut-creek": "MedStation Coconut Creek", "medstation-pompano-beach": "MedStation Pompano Beach" },
+    aliases: ["Medstation", "Med Station", "Weston", "Boca Raton", "MetroWest", "Sunny Isles", "Coconut Creek", "Pompano"],
+  },
+  "Prestige Sleep": { slugs: ["prestige-sleep"], aliases: ["Prestige"] },
+  STACO: { slugs: ["staco"], aliases: ["Staco", "STACO USA", "Urwa STACO"] },
 };
 const CLIENT_NAMES = Object.keys(CLIENTS);
 const norm = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
