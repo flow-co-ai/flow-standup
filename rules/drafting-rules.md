@@ -30,9 +30,11 @@ probably also drop its priority number).
 A subitem (parentItemId set) belongs to whatever board its PARENT item is actually on. If you are changing an existing item/subitem's board (not drafting fresh), and it currently has a parentItemId, moving it to a different board almost always means it can no longer be that same parent's subitem -- the old parent lives on the old board, not the new one. When a board change is requested on something that's a subitem: either (a) find/create the equivalent parent workstream on the NEW board and re-point parentItemId there, or (b) if there's no sensible parent on the new board, convert it to a plain top-level item instead (clear parentItemId) and say so explicitly, or (c) ask Naz which he wants rather than silently leaving a stale parentItemId that now points at an item on a board this one no longer lives on. Never leave board and parentItemId pointing at two different boards at once -- that's a broken state, not a valid one.
 
 ## Client group IDs (Ads / Web+SEO / CRM / Video)
-Live-checked against all 4 boards on 2026-11-05. "none" = that client has no group on that board; don't create items there.
+Live-checked against all 4 boards on 2026-12-21. "none" = that client has no group on that board; don't create items there.
 - Maadi Law: group_mm51vdbk / group_mm51tkzh / group_mm5112vv / group_mm5064vm
-- MedStation: group_mm516qss / group_mm51nc9h / group_mm512p9w / group_mm5gq0cw
+- MedStation: none / none / group_mma8r37w / none (GHL only for 6 clinics from Jan 2027; CRM lane only)
+- Prestige Sleep: group_mma2d6e6 / group_mma2qvsk / group_mma2mypx / none (no Meta or Video this term)
+- STACO: group_mma8gzcm / group_mma825n9 / none / group_mma8yp53 (Meta only on Ads; no CRM lane)
 - Quality HVAC: group_mm23tg6s / group_mm231wbb / group_mm231wbb / group_mm2660b4 (CRM and Web+SEO share an id, coincidental). Board titles differ ("Quality HVAC by FIbid" on CRM and Web+SEO); always write the canonical name "Quality HVAC" in `group`.
 - Justice Consumer Law: group_mkqxyga2 / group_mkqxyga2 / none / group_mkqxyga2 (JCL runs on Zoho; no CRM lane)
 - Liferun: group_mkwj8zze / group_mkwj9a1c / group_mkwj9a1c / group_mkwj5qjb

@@ -245,9 +245,11 @@ def board_label_for_id(board_id: str | None) -> str | None:
 # below returns None for it rather than raising, same as a genuinely
 # unmapped client.
 CLIENT_GROUPS: dict[str, dict[str, str]] = {
-    # Live-checked against all 4 boards on 2026-11-05. Keep in sync with lib/monday.js.
+    # Live-checked against all 4 boards on 2026-12-21. Keep in sync with lib/monday.js.
     "Maadi Law": {"Ads": "group_mm51vdbk", "Web+SEO": "group_mm51tkzh", "CRM": "group_mm5112vv", "Video": "group_mm5064vm"},
-    "MedStation": {"Ads": "group_mm516qss", "Web+SEO": "group_mm51nc9h", "CRM": "group_mm512p9w", "Video": "group_mm5gq0cw"},
+    "MedStation": {"CRM": "group_mma8r37w"},
+    "Prestige Sleep": {"Ads": "group_mma2d6e6", "Web+SEO": "group_mma2qvsk", "CRM": "group_mma2mypx"},
+    "STACO": {"Ads": "group_mma8gzcm", "Web+SEO": "group_mma825n9", "Video": "group_mma8yp53"},
     "Quality HVAC": {"Ads": "group_mm23tg6s", "Web+SEO": "group_mm231wbb", "CRM": "group_mm231wbb", "Video": "group_mm2660b4"},
     "Justice Consumer Law": {"Ads": "group_mkqxyga2", "Web+SEO": "group_mkqxyga2", "Video": "group_mkqxyga2"},
     "Liferun": {"Ads": "group_mkwj8zze", "Web+SEO": "group_mkwj9a1c", "CRM": "group_mkwj9a1c", "Video": "group_mkwj5qjb"},

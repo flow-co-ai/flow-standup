@@ -291,10 +291,12 @@ const BOARD_LABEL_IDS = {
 // not a bug -- confirmed correct against each board's own live group list,
 // not assumed.
 const CLIENT_GROUPS = {
-  // Live-checked against all 4 boards on 2026-11-05. A missing key means that
+  // Live-checked against all 4 boards on 2026-12-21. A missing key means that
   // client has no group on that board (e.g. Al Manakeesh has no CRM or Video lane).
   "Maadi Law": { Ads: "group_mm51vdbk", "Web+SEO": "group_mm51tkzh", CRM: "group_mm5112vv", Video: "group_mm5064vm" },
-  MedStation: { Ads: "group_mm516qss", "Web+SEO": "group_mm51nc9h", CRM: "group_mm512p9w", Video: "group_mm5gq0cw" },
+  MedStation: { CRM: "group_mma8r37w" }, // GHL only, 6 clinics, from Jan 2027
+  "Prestige Sleep": { Ads: "group_mma2d6e6", "Web+SEO": "group_mma2qvsk", CRM: "group_mma2mypx" },
+  STACO: { Ads: "group_mma8gzcm", "Web+SEO": "group_mma825n9", Video: "group_mma8yp53" },
   "Quality HVAC": { Ads: "group_mm23tg6s", "Web+SEO": "group_mm231wbb", CRM: "group_mm231wbb", Video: "group_mm2660b4" },
   "Justice Consumer Law": { Ads: "group_mkqxyga2", "Web+SEO": "group_mkqxyga2", Video: "group_mkqxyga2" },
   Liferun: { Ads: "group_mkwj8zze", "Web+SEO": "group_mkwj9a1c", CRM: "group_mkwj9a1c", Video: "group_mkwj5qjb" },
