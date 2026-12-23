@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:41:34.790Z",
+  "generated_at": "2026-12-23T14:16:19.555Z",
   "date": "2026-12-23",
   "slug": "prestige-sleep",
   "name": "Prestige Sleep",
@@ -33,9 +33,9 @@
               "calls": 27,
               "directions": 47,
               "web_clicks": 34,
-              "impressions": 588,
-              "days_with_impressions": 25,
-              "call_rate": 0.0459
+              "impressions": 601,
+              "days_with_impressions": 26,
+              "call_rate": 0.0449
             }
           ]
         }
@@ -572,77 +572,77 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-23T02:10:43.108Z",
+    "generated_at": "2026-12-23T14:39:49.884Z",
     "cadence": "scheduled_3d",
     "stale": false,
-    "verdict": "CPL improving; spend uneven; GBP surging organically.",
+    "verdict": "Google delivering $22 CPL; spend pacing low, GBP rising.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "CPL dropped 20.78% week-over-week to ~$22.40 avg (28d), with 14 leads from $313.54 Google spend — efficiency is trending better.",
+        "text": "CPL is $22.40 over 28 days on $313.54 spend (14 leads). No baseline yet — this is the reference point to beat.",
         "confidence": "confirmed",
         "channel": "google_ads"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "Spend is volatile and averaging only $10.44/day vs the ~$23/day Google budget target — 7 of 28 days show $0 or near-$0 spend, suppressing lead volume.",
+        "text": "Spend pacing at ~$10.44/day vs $23/day target — Google budget is under-delivering by roughly 55% of plan.",
         "confidence": "confirmed",
         "channel": "google_ads"
       },
       {
         "id": "F3",
         "priority": 2,
-        "text": "3-day lead signal: Dec 20–22 = 0 leads on $16.33 combined spend vs Dec 17–19 = 3 leads on $34.28 — short-window dip, probable pacing/scheduling gap not fatigue.",
+        "text": "3-day lead signal: Dec 20–22 = 0 leads on $16.33 spend. Prior 3 days (Dec 17–19) = 3 leads on $34.87. Short window but output has stalled.",
         "confidence": "probable",
         "channel": "google_ads"
       },
       {
         "id": "F4",
         "priority": 3,
-        "text": "GBP actions up 47.62% week-over-week (108 actions in 28d, 27 calls, 47 directions) while paid leads are thin — organic demand exists but eCW/GHL sync is not yet live to capture it.",
+        "text": "GBP actions up 47.6% week-on-week (108 actions in 28d, 27 calls). Organic intent is rising while paid underdelivers.",
         "confidence": "confirmed",
         "channel": "gbp"
       },
       {
         "id": "F5",
         "priority": 4,
-        "text": "GA4 sessions are zero across all 28 days — tracking is not firing; attribution and site-side data are blind for this engagement.",
-        "confidence": "confirmed",
-        "channel": "ga4"
+        "text": "GHL pipeline is null — no CRM data available. Cannot confirm whether 14 Google leads are reaching intake; eCW sync not yet live.",
+        "confidence": "hypothesis",
+        "channel": "CRM"
       }
     ],
     "suggestions": [
       {
         "id": "S1",
         "type": "fix",
-        "text": "Investigate Google Ads budget pacing: 7 zero-or-near-zero spend days are losing ~$90 of the $700/mo budget allocation.",
+        "text": "Investigate why Google Ads is spending ~$10.44/day vs $23/day target — check budget caps and campaign status.",
         "cites": [
           "F2"
         ],
-        "monday_item_name": "Fix Google Ads pacing gaps",
-        "monday_update": "In the last 28 days, 7 days recorded $0 or near-$0 Google spend against a ~$23/day target, leaving roughly $90 undeployed. Khurram/Raheel to audit campaign budget settings, delivery method (standard vs accelerated), and any scheduled pauses causing the gaps. Success is confirmed when daily spend holds within $18–$28 for 7 consecutive days. Check by 2026-12-30."
+        "monday_item_name": "Fix Google underdelivery issue",
+        "monday_update": "Google Ads is pacing at roughly $10.44/day against a $23/day plan — that is a 55% shortfall over the past 7 days. Khurram/Raheel to audit campaign budget settings, bidding strategy limits, and ad approval status on 'Prestige sleep Search-2'. Success looks like spend reaching $20–23/day within 5 days of the fix. Re-check by 2026-12-28."
       },
       {
         "id": "S2",
-        "type": "fix",
-        "text": "Install and verify GA4 tracking — zero sessions across 28 days means site-side attribution is completely blind.",
-        "cites": [
-          "F5"
-        ],
-        "monday_item_name": "Fix GA4 tracking on site",
-        "monday_update": "GA4 sessions have read zero for the entire 45-day series, indicating the tracking tag is not firing on prestigesleeps.com. Hashir to verify the GA4 tag is published and firing via Tag Assistant; confirm goal/conversion events are registering. Success is at least 20 sessions recorded in the first 3 days after fix. Check by 2026-12-30."
-      },
-      {
-        "id": "S3",
         "type": "watch",
-        "text": "Watch 3-day lead signal through Dec 26: 0 leads Dec 20–22 may resolve as pacing stabilises — do not adjust creative yet.",
+        "text": "Watch 3-day lead stall (0 leads Dec 20–22); re-check Dec 26 before any creative or bid action.",
         "cites": [
           "F3"
         ],
-        "monday_item_name": "Watch Dec lead signal",
-        "monday_update": "Dec 20–22 produced 0 leads on $16.33 spend, down from 3 leads on $34.28 the prior 3 days. This is likely a spend-pacing dip rather than creative fatigue, given CPL efficiency improved 20.78% week-over-week. Hold creative and re-check the 3-day lead count on 2026-12-26 before any further action."
+        "monday_item_name": "Watch Dec lead stall signal",
+        "monday_update": "The last 3 days (Dec 20–22) produced 0 leads on $16.33 spend, versus 3 leads in the prior 3 days. This may reflect holiday search volume drop or the underdelivery issue in F2. No creative or bid change until the spend fix (S1) is confirmed working. Re-check on 2026-12-26 — if leads remain at zero with normalised spend, escalate to creative review."
+      },
+      {
+        "id": "S3",
+        "type": "fix",
+        "text": "Confirm GHL pipeline is live and eCW sync active so 14 Google leads can be tracked to booked appointments.",
+        "cites": [
+          "F5"
+        ],
+        "monday_item_name": "Activate GHL pipeline tracking",
+        "monday_update": "GHL is returning null data — there is no visibility on whether the 14 Google leads in the past 28 days converted to booked sleep appointments. Ahmed/Ali to confirm GHL connector is live and eCW sync is active per SOW. Success is GHL showing pipeline data for new leads by 2026-12-30. Without this, the client's core KPI (new patients booked) cannot be measured."
       }
     ],
     "next_check": "2026-12-26"
