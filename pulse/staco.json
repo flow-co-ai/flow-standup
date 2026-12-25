@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:41:48.824Z",
+  "generated_at": "2026-12-25T14:15:21.891Z",
   "date": "2026-12-25",
   "slug": "staco",
   "name": "STACO",
@@ -36,8 +36,8 @@
     },
     "top_campaign": null,
     "analytics": {
-      "sessions": 421,
-      "users": 402,
+      "sessions": 443,
+      "users": 423,
       "conversions": 0
     },
     "latest_day": {
@@ -56,7 +56,7 @@
       "ig_reach": 0,
       "sc_clicks": 0,
       "sc_impressions": 0,
-      "ga4_sessions": 19,
+      "ga4_sessions": 41,
       "purchases": 0,
       "revenue": 0,
       "ctc_call_confirm": 0,
@@ -72,7 +72,7 @@
       "google_spend_7d_pct": null,
       "gbp_7d_pct": null,
       "sc_7d_pct": null,
-      "ga4_7d_pct": 80.22,
+      "ga4_7d_pct": 104.4,
       "ig_7d_pct": null,
       "spend_per_day_7d": 0
     },
@@ -346,7 +346,7 @@
         34,
         16,
         32,
-        19
+        41
       ],
       "purchases": [
         0,
@@ -561,29 +561,29 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-25T02:07:34.293Z",
+    "generated_at": "2026-12-25T14:41:41.298Z",
     "cadence": "scheduled_3d",
     "stale": false,
-    "verdict": "Pre-launch build phase; no paid spend yet, board sig pending.",
+    "verdict": "Pre-launch build phase; no paid spend active yet.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Facebook and Instagram connectors are erroring (HTTP 400 — wrong account IDs configured); 0 Meta spend and 0 leads reported are a data gap, not true zeros.",
+        "text": "Meta and Instagram connector errors: account IDs mismatched — 0 spend and 0 leads reflect a data gap, not true zero performance.",
         "confidence": "confirmed",
         "channel": "meta"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "Board signature on the engagement agreement is still pending (SOW flagged ⛔ as of Dec 15); this blocks go-live for the Jan 1 Ramadan campaign launch.",
+        "text": "Board signature on engagement agreement is pending as of Dec 15 — a launch blocker; Ramadan campaign starts Jan 1, 2027, 7 days away.",
         "confidence": "confirmed",
         "channel": "SOW"
       },
       {
         "id": "F3",
         "priority": 3,
-        "text": "GA4 sessions rose to a 45-day high of 34 on Dec 21, averaging 24 over the last 3 days (Dec 22–24) vs 13 in the prior 3 days (Dec 19–21) — an 85% 3-day uplift, likely organic/direct pre-campaign curiosity.",
+        "text": "GA4 sessions rose from an average of ~11/day early Nov to 41 on Dec 24 — a 3-day signal (Dec 22–24 avg 29.7 vs Dec 19–21 avg 24.0), likely organic pre-campaign interest.",
         "confidence": "probable",
         "channel": "ga4"
       }
@@ -592,34 +592,34 @@
       {
         "id": "S1",
         "type": "fix",
-        "text": "Reconnect Facebook connector to account 1100171161349243 so Meta data flows before Jan 1 launch.",
+        "text": "Re-authenticate Meta connector to account 1100171161349243 so spend data reads correctly before Jan 1 launch.",
         "cites": [
           "F1"
         ],
-        "monday_item_name": "Fix Meta connector account ID",
-        "monday_update": "The Windsor Facebook connector is pointing at account 2687568591602157, which is unavailable; the correct account is 1100171161349243. Remap the connector to the correct account ID before Dec 31. Success check: Meta spend and leads populate in the dashboard with no HTTP 400 error by Dec 31, 2026."
+        "monday_item_name": "Fix Meta connector auth",
+        "monday_update": "The Meta connector is pulling against account 2687568591602157 but the available account is 1100171161349243 — all Meta spend and lead data is missing as a result. Re-authenticate Windsor to the correct account ID before December 31. Success check: connector returns non-null spend and leads data in the next morning pull on Jan 1."
       },
       {
         "id": "S2",
         "type": "fix",
-        "text": "Chase board signature on engagement agreement — unsigned blocks Jan 1 Ramadan campaign go-live.",
+        "text": "Chase board signature on engagement agreement — unsigned blocks go-live and billing on Jan 1.",
         "cites": [
           "F2"
         ],
-        "monday_item_name": "Chase board signature STACO",
-        "monday_update": "The Flow–STACO engagement agreement was signed by Flow on Dec 15 but board countersignature from Ahmed/STACO is still outstanding, flagged as a launch blocker in the SOW. Nacer or Sohib to follow up with Ahmed Aduib directly by Dec 28. Success check: signed agreement received and filed before Dec 31, 2026, clearing the ⛔ blocker."
+        "monday_item_name": "Board signature — STACO SOW",
+        "monday_update": "The STACO USA engagement agreement was signed by Flow on Dec 15 but board co-signature from Ahmed/STACO is still pending. This is a stated launch blocker per the SOW. Chase Ahmed Aduib for the signed copy by Dec 28 at the latest to protect the Jan 1 Ramadan campaign go-live. Success check: countersigned agreement received and filed before Dec 31."
       },
       {
         "id": "S3",
         "type": "watch",
-        "text": "Watch GA4 sessions; 3-day avg of 24 (up from 13) — confirm source before attributing to campaign activity.",
+        "text": "Watch GA4 sessions trend: 3-day avg rose to 29.7 (Dec 22–24); confirm if organic lift sustains into Jan.",
         "cites": [
           "F3"
         ],
-        "monday_item_name": "Watch GA4 session spike source",
-        "monday_update": "GA4 sessions hit a 45-day high of 34 on Dec 21 and averaged 24 over Dec 22–24 vs 13 the prior 3 days. No paid spend is live, so this is likely direct or organic traffic. Check GA4 source/medium breakdown to confirm and re-evaluate on Dec 28, 2026, once the connector fix (S1) is in place and paid data can be compared."
+        "monday_item_name": "Watch GA4 organic lift",
+        "monday_update": "GA4 sessions have climbed from ~11/day in late November to 41 on Dec 24, with a 3-day average of 29.7 for Dec 22–24 vs 24.0 for Dec 19–21. No paid spend is live, so this is organic or direct traffic — a positive signal ahead of Ramadan. Re-check on Jan 1 after campaign launch to see if paid spend adds on top of this baseline or if the organic lift was holiday noise."
       }
     ],
-    "next_check": "2026-12-28"
+    "next_check": "2027-01-01"
   }
 }

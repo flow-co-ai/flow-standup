@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:41:04.039Z",
+  "generated_at": "2026-12-25T14:14:33.718Z",
   "date": "2026-12-25",
   "slug": "steel-forte",
   "name": "Forte Precision Metals",
@@ -33,9 +33,9 @@
               "calls": 4,
               "directions": 66,
               "web_clicks": 37,
-              "impressions": 526,
+              "impressions": 541,
               "days_with_impressions": 26,
-              "call_rate": 0.0076
+              "call_rate": 0.0074
             }
           ]
         }
@@ -574,10 +574,10 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-25T02:05:40.487Z",
+    "generated_at": "2026-12-25T14:39:58.140Z",
     "cadence": "scheduled_3d",
     "stale": false,
-    "verdict": "No paid spend active; GBP organic is the only live signal.",
+    "verdict": "No paid activity; GBP organic the only signal worth watching.",
     "findings": [
       {
         "id": "F1",
@@ -589,29 +589,29 @@
       {
         "id": "F2",
         "priority": 2,
-        "text": "GBP actions dropped 65.85% week-over-week. Last 3 days (Dec 22–24): 7, 0, 0 vs prior 3 (Dec 19–21): 0, 4, 2 — holiday taper confirmed.",
+        "text": "GBP actions dropped 65.85% last 7d vs prior 7d. Last 3 days (Dec 22–24) logged 7 total actions vs 15 in prior 3 (Dec 19–21) — a confirmed 3-day decline.",
         "confidence": "confirmed",
         "channel": "gbp"
       },
       {
         "id": "F3",
         "priority": 2,
-        "text": "Search clicks fell 71.43% week-over-week. Last 3 days: 1, 1, 0 vs prior 3: 1, 4, 1 — Christmas week shutdown aligns with the drop.",
+        "text": "Search clicks fell 71.43% last 7d. Last 3 days (Dec 22–24) totalled 2 clicks vs 11 in prior 3 (Dec 19–21). Holiday period is the most likely cause.",
         "confidence": "probable",
-        "channel": "organic"
+        "channel": "search"
       },
       {
         "id": "F4",
         "priority": 3,
-        "text": "GA4 sessions hit -100% this 7-day window; only 2 sessions recorded in the full 28-day window. Site traffic is negligible — not a tracking gap, a reality.",
-        "confidence": "confirmed",
+        "text": "GA4 sessions hit -100% last 7d (0 sessions Dec 18–24 vs 2 prior). With only 2 total sessions in 28 days, tracking or traffic fundamentals are unresolved.",
+        "confidence": "probable",
         "channel": "ga4"
       },
       {
         "id": "F5",
         "priority": 4,
-        "text": "GBP call rate is 0.0076 (4 calls from 526 impressions over 28 days). Volume is thin but organic presence is live across 26 of 28 days.",
-        "confidence": "confirmed",
+        "text": "GBP call rate is 0.0074 (4 calls from 541 impressions over 28 days). Profile is visible but converting at a very low rate — CTA or listing content may be weak.",
+        "confidence": "hypothesis",
         "channel": "gbp"
       }
     ],
@@ -619,14 +619,23 @@
       {
         "id": "S1",
         "type": "watch",
-        "text": "No paid spend to act on. Watch GBP actions and search clicks recover post-holiday by Jan 2, 2027.",
+        "text": "Watch GBP actions and search clicks through Jan 2 — holiday dip explains the -65.85% and -71.43% drops; re-evaluate when B2B traffic resumes.",
         "cites": [
-          "F1",
           "F2",
           "F3"
         ],
-        "monday_item_name": "Watch post-holiday organic recovery",
-        "monday_update": "Paid spend is $0 across all channels for the full 28-day window — there is nothing to scale, shift, or kill this cycle. GBP actions fell 65.85% and search clicks fell 71.43% week-over-week, consistent with Christmas week shutdown rather than a structural problem. Re-check on January 2, 2027: if GBP actions and search clicks have not returned toward the Dec 15–19 range (5–9 GBP actions/day, 5–7 SC clicks/day), escalate as a persistent drop worth investigating."
+        "monday_item_name": "Watch GBP & Search Jan 2",
+        "monday_update": "GBP actions fell 65.85% and search clicks fell 71.43% in the last 7 days, with the steepest drop in the Dec 22–24 window. The most probable cause is the Christmas–New Year shutdown period for B2B manufacturing buyers. No action is warranted now. Re-check on 2027-01-02 to confirm whether actions and clicks recover toward the mid-December baseline (9 GBP actions on Dec 15, 7 sc_clicks on Dec 19)."
+      },
+      {
+        "id": "S2",
+        "type": "fix",
+        "text": "Fix GA4 tracking — 0 sessions recorded Dec 18–24 against confirmed GBP and search activity; resolve before any paid relaunch.",
+        "cites": [
+          "F4"
+        ],
+        "monday_item_name": "Fix GA4 Tracking Forte",
+        "monday_update": "GA4 logged 0 sessions in the last 7 days despite 85 search clicks and 107 GBP actions in the 28-day window, indicating a tracking break rather than zero traffic. This must be resolved before any paid spend is reactivated, so conversion data is clean from day one. Success check: GA4 sessions align directionally with sc_clicks within 7 days of the fix. Target resolution by 2027-01-02."
       }
     ],
     "next_check": "2027-01-02"
