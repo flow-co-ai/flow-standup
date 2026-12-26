@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:36:29.995Z",
+  "generated_at": "2026-12-26T13:41:03.167Z",
   "date": "2026-12-26",
   "slug": "prestige-sleep",
   "name": "Prestige Sleep",
@@ -22,27 +22,27 @@
           "clicks": 71
         },
         "gbp": {
-          "actions": 103,
-          "calls": 30,
+          "actions": 107,
+          "calls": 32,
           "directions": 39,
-          "web_clicks": 34,
+          "web_clicks": 36,
           "by_profile": [
             {
               "account_id": "locations/1613292714131150900",
               "label": "Prestige Sleep and Wellness",
-              "calls": 30,
+              "calls": 32,
               "directions": 39,
-              "web_clicks": 34,
-              "impressions": 632,
+              "web_clicks": 36,
+              "impressions": 641,
               "days_with_impressions": 26,
-              "call_rate": 0.0475
+              "call_rate": 0.0499
             }
           ]
         }
       }
     },
     "organic": {
-      "gbp_actions": 103,
+      "gbp_actions": 107,
       "ig_reach": 0
     },
     "top_campaign": {
@@ -94,7 +94,7 @@
       "cpl_7d_pct": 75.85,
       "meta_leads_7d_pct": -75,
       "google_spend_7d_pct": -56.04,
-      "gbp_7d_pct": -32.26,
+      "gbp_7d_pct": -19.35,
       "sc_7d_pct": -41.67,
       "ga4_7d_pct": null,
       "ig_7d_pct": null,
@@ -281,7 +281,7 @@
         9,
         4,
         2,
-        1,
+        5,
         0,
         0
       ],
@@ -575,7 +575,7 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-26T02:02:44.987Z",
+    "generated_at": "2026-12-26T14:04:34.435Z",
     "cadence": "flag_triggered",
     "stale": false,
     "verdict": "Google nearly dark; $6.75/day spend is starving lead flow.",
@@ -583,70 +583,61 @@
       {
         "id": "F1",
         "priority": 1,
-        "text": "channel_dark:google confirmed: last 2 days zero spend, avg $6.75/day this week vs ~$23/day SOW budget — 71% under-delivery.",
+        "text": "Google channel dark flag confirmed: last 2 days zero spend, avg spend past 7d only $6.75/day vs $23/day SOW budget — 71% under-delivery.",
         "confidence": "confirmed",
         "channel": "google"
       },
       {
         "id": "F2",
         "priority": 1,
-        "text": "CPL spiked 75.85% week-over-week; leads fell 75% (from ~8 to ~2) while spend also collapsed — efficiency collapse driven by under-spend, not poor targeting.",
+        "text": "CPL spiked 75.85% week-over-week to an implied high as leads fell 75% (from ~8 to ~2) while spend also fell — fewer dollars, far fewer leads.",
         "confidence": "confirmed",
         "channel": "google"
       },
       {
         "id": "F3",
         "priority": 2,
-        "text": "3-day signal (Dec 23–25): $0, $0, $0 spend and 0 leads vs prior 3 days (Dec 20–22) $14.33/day avg and 0 leads — account fully dark for 3 consecutive days.",
+        "text": "3-day signal (Dec 23–25): $0 spend and 0 leads on Dec 24–25, only $25.87 and 1 lead on Dec 23 — campaign has been effectively paused for 2 days.",
         "confidence": "confirmed",
         "channel": "google"
       },
       {
         "id": "F4",
         "priority": 3,
-        "text": "GBP actions dropped 32.26% week-over-week (103 actions over 28 days, calls 30); organic floor still present but trending down with paid dark.",
+        "text": "GBP actions fell 19.35% week-over-week; Dec 24–25 show 0 actions, suggesting holiday suppression rather than a structural organic drop.",
         "confidence": "probable",
         "channel": "gbp"
       },
       {
         "id": "F5",
         "priority": 4,
-        "text": "GA4 sessions are zero across all 45 days — connector or pixel not firing; attribution is blind, only Google Ads conversion data is usable.",
+        "text": "28-day total of only 14 conversions at $22.43 CPL against a $700/mo Google budget — campaign 'Prestige sleep Search-2' is the only active campaign and is under-pacing.",
         "confidence": "confirmed",
-        "channel": "ga4"
+        "channel": "google"
       }
     ],
     "suggestions": [
       {
         "id": "S1",
         "type": "fix",
-        "text": "Restore Google Ads delivery immediately — diagnose billing, disapproval, or budget exhaustion causing 3-day zero-spend.",
+        "text": "Investigate and restore Google Ads delivery on 'Prestige sleep Search-2'; campaign has spent $0 for 2 days on a $23/day SOW budget.",
         "cites": [
           "F1",
           "F3"
         ],
-        "monday_item_name": "Fix Google Ads Zero Spend",
-        "monday_update": "Google Ads has recorded $0 spend for Dec 23, 24, and 25 — the account is fully dark for 3 confirmed days. The SOW allocates ~$23/day ($700/mo) paid direct on the client's card; actual delivery this week averaged $6.75/day before going to zero. Khurram/Raheel to check billing status, campaign approval status, and daily budget caps in the account today. Success is confirmed when daily spend returns to $20–25 and at least 1 conversion fires within 48 hours of restoration — check by 2026-12-28."
+        "monday_item_name": "Fix Google Ads Delivery",
+        "monday_update": "Google Ads campaign 'Prestige sleep Search-2' has delivered $0 on Dec 24–25 and averaged only $6.75/day over the past 7 days against the contracted $23/day budget. Khurram/Raheel to check account status, payment method, billing threshold, and campaign budget caps immediately. Success is confirmed when daily spend returns to $20–23/day for 3 consecutive days. Re-check by 2026-12-29."
       },
       {
         "id": "S2",
-        "type": "fix",
-        "text": "Investigate GA4 zero-sessions across all 45 days — pixel or connector broken, attribution currently blind.",
+        "type": "watch",
+        "text": "Watch CPL after delivery is restored; 28-day CPL of $22.43 is the only baseline — do not judge efficiency until 7 normal-spend days accumulate.",
         "cites": [
+          "F2",
           "F5"
         ],
-        "monday_item_name": "Fix GA4 Pixel / Connector",
-        "monday_update": "GA4 sessions have read zero for every single day in the 45-day series, which indicates the tracking pixel is not firing or the connector is misconfigured — this is a data gap, not a traffic gap. Hashir to verify GA4 tag is live on prestigesleeps.com via Tag Assistant and confirm the connector property ID matches. Success is a non-zero session count appearing in the dashboard within 3 days of the fix — check by 2026-12-29."
-      },
-      {
-        "id": "S3",
-        "type": "watch",
-        "text": "Watch GBP call volume (currently 30 calls/28d) for further decline if Google Ads stays dark past Dec 28.",
-        "cites": [
-          "F4"
-        ],
-        "monday_item_name": "Watch GBP Calls vs Paid Dark",
-        "monday_update": "GBP actions fell 32% week-over-week to a 28-day total of 103, with 30 calls — a probable downstream effect of reduced paid visibility. No action is warranted yet as GBP organic still has a floor. If Google Ads is restored by Dec 28, re-check GBP call rate on Dec 31 to confirm recovery; if calls fall below 20 for the next 7-day window, escalate as a separate finding."
+        "monday_item_name": "Watch CPL Post-Restoration",
+        "monday_update": "Current CPL of $22.43 (28-day, 14 leads) is the only baseline available for this new engagement. The 75.85% week-over-week CPL spike is a spend-starvation artefact, not a true efficiency signal. Hold off on bid or budget-structure changes until spend runs at ~$23/day for a full 7 days. Re-evaluate CPL trend on 2027-01-05."
       }
     ],
     "next_check": "2026-12-29"

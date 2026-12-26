@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:35:30.964Z",
+  "generated_at": "2026-12-26T13:39:51.941Z",
   "date": "2026-12-26",
   "slug": "jcl",
   "name": "Justice Consumer Law",
@@ -22,33 +22,33 @@
           "clicks": 0
         },
         "gbp": {
-          "actions": 214,
-          "calls": 80,
+          "actions": 221,
+          "calls": 83,
           "directions": 47,
-          "web_clicks": 87,
+          "web_clicks": 91,
           "by_profile": [
             {
               "account_id": "locations/3362232819248488877",
               "label": "Justice Consumer Law, LLC",
-              "calls": 80,
+              "calls": 83,
               "directions": 47,
-              "web_clicks": 87,
-              "impressions": 2331,
+              "web_clicks": 91,
+              "impressions": 2410,
               "days_with_impressions": 26,
-              "call_rate": 0.0343
+              "call_rate": 0.0344
             }
           ]
         }
       }
     },
     "organic": {
-      "gbp_actions": 214,
+      "gbp_actions": 221,
       "ig_reach": 0
     },
     "top_campaign": null,
     "analytics": {
-      "sessions": 1300,
-      "users": 1064,
+      "sessions": 1303,
+      "users": 1065,
       "conversions": 0
     },
     "search": {
@@ -71,7 +71,7 @@
       "ig_reach": 0,
       "sc_clicks": 0,
       "sc_impressions": 0,
-      "ga4_sessions": 17,
+      "ga4_sessions": 20,
       "purchases": 0,
       "revenue": 0,
       "ctc_call_confirm": 0,
@@ -96,9 +96,9 @@
       "cpl_7d_pct": null,
       "meta_leads_7d_pct": null,
       "google_spend_7d_pct": null,
-      "gbp_7d_pct": -41.07,
+      "gbp_7d_pct": -28.57,
       "sc_7d_pct": -23.75,
-      "ga4_7d_pct": -37.69,
+      "ga4_7d_pct": -36.8,
       "ig_7d_pct": null,
       "spend_per_day_7d": 0
     },
@@ -280,7 +280,7 @@
         4,
         18,
         5,
-        0,
+        7,
         0,
         0
       ],
@@ -372,7 +372,7 @@
         41,
         41,
         15,
-        17
+        20
       ],
       "purchases": [
         0,
@@ -557,18 +557,18 @@
     },
     "errors": [
       {
-        "connector": "facebook",
-        "accounts": [
-          "2058861724993154"
-        ],
-        "message": "Windsor facebook HTTP 400: {\"error\":\"Account 2058861724993154 is not available. The configured accounts are: 1100171161349243 (FiBid), 1458830585426744 (Sohib Boundaoui), 149133"
-      },
-      {
         "connector": "instagram",
         "accounts": [
           "17841476625297341"
         ],
         "message": "Windsor instagram HTTP 400: {\"error\":\"Account 17841476625297341 is not available. The configured accounts are: 17841424504110424 (Cotton Collections (cottoncollections33)), 17841"
+      },
+      {
+        "connector": "facebook",
+        "accounts": [
+          "2058861724993154"
+        ],
+        "message": "Windsor facebook HTTP 400: {\"error\":\"Account 2058861724993154 is not available. The configured accounts are: 1100171161349243 (FiBid), 1458830585426744 (Sohib Boundaoui), 149133"
       }
     ]
   },
@@ -589,43 +589,43 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-26T02:01:05.391Z",
+    "generated_at": "2026-12-26T14:03:00.459Z",
     "cadence": "scheduled_3d",
     "stale": false,
-    "verdict": "Paid ads dark via connector error — only organic signals readable.",
+    "verdict": "Paid ads dark for 28+ days; connector errors explain missing data.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Facebook connector HTTP 400 error on account 2058861724993154 — 28-day Meta spend reads $0 and 0 leads; this is a data gap, not a spend drop.",
+        "text": "Meta and Google spend = $0 for all 28 days in window; connector errors on both Facebook and Instagram accounts confirm data is missing, not a true zero-spend.",
         "confidence": "confirmed",
         "channel": "meta"
       },
       {
         "id": "F2",
         "priority": 1,
-        "text": "Instagram connector also returning HTTP 400 for account 17841476625297341 — ig_reach is 0 across all 28 days; unreadable, not zero.",
+        "text": "28-day leads = 0 and CPL = 0 across all channels; with connectors broken, these figures are unreliable — cannot assess spend efficiency this cycle.",
         "confidence": "confirmed",
-        "channel": "instagram"
+        "channel": "meta"
       },
       {
         "id": "F3",
         "priority": 2,
-        "text": "GBP actions fell 41% week-on-week to near-zero (0 actions Dec 23–25 vs 18 on Dec 21); holiday pattern probable but 3-day signal is real.",
+        "text": "GBP actions fell 28.57% week-over-week to near-zero on Dec 24–25 (0 actions each day); 3-day signal (Dec 23–25: 12 actions) vs prior 3 days (Dec 20–22: 25 actions) confirms a sharp organic drop, likely holiday-driven.",
         "confidence": "probable",
         "channel": "gbp"
       },
       {
         "id": "F4",
         "priority": 2,
-        "text": "Search clicks down 23.75% week-on-week; last 3 days (Dec 23–25) averaged 13 vs prior 3 (Dec 20–22) average of 25 — holiday demand dip, not a campaign change.",
+        "text": "Search clicks fell 23.75% week-over-week; 3-day signal (Dec 23–25: 40 clicks) vs prior 3 days (Dec 20–22: 44 clicks) is mild, but Dec 25 logged 0 clicks — holiday pattern, not a structural drop.",
         "confidence": "probable",
         "channel": "search"
       },
       {
         "id": "F5",
-        "priority": 2,
-        "text": "GA4 sessions down 37.69% week-on-week; Dec 23–25 averaged 24 sessions vs Dec 20–22 average of 34 — directional only (known double-count property issue), consistent with holiday pattern.",
+        "priority": 3,
+        "text": "GA4 sessions down 36.8% week-over-week; 3-day signal (Dec 23–25: 102 sessions) vs prior 3 days (Dec 20–22: 95 sessions) is flat — the weekly delta is likely skewed by the Dec 20 weekend dip. GA4 double-count caveat applies; directional only.",
         "confidence": "hypothesis",
         "channel": "ga4"
       }
@@ -634,24 +634,24 @@
       {
         "id": "S1",
         "type": "fix",
-        "text": "Reconnect Facebook account 2058861724993154 in Windsor — zero paid data blocks all spend-efficiency calls.",
+        "text": "Reconnect Facebook and Instagram connectors immediately; zero spend and lead data are unreliable until both accounts resolve.",
         "cites": [
           "F1",
           "F2"
         ],
-        "monday_item_name": "Fix Meta/IG Connector Windsor",
-        "monday_update": "The Windsor Facebook connector is returning HTTP 400 for account 2058861724993154, and the Instagram connector is failing for account 17841476625297341 — both have been unavailable for the entire 28-day window, so Meta spend, leads, and IG reach are completely unreadable. Action: re-authenticate both accounts in Windsor and confirm the correct account IDs are configured. Success check: Meta spend and leads populate in tomorrow's pull with non-zero 28-day totals. Target resolution by 2026-12-27."
+        "monday_item_name": "Fix Meta/IG connector errors",
+        "monday_update": "Both the Facebook (account 2058861724993154) and Instagram (account 17841476625297341) connectors are returning HTTP 400 errors — the configured accounts do not match. All spend and lead data for the 28-day window reads as zero as a result, making efficiency assessment impossible. Action: Hamza/Hamdan to re-authenticate the correct ad account IDs in Windsor (or the relevant connector) today. Success check: spend and leads data populates correctly in the dashboard by 2026-12-29."
       },
       {
         "id": "S2",
         "type": "watch",
-        "text": "Watch GBP actions and search clicks through Dec 28 — current 3-day zero is consistent with holiday, not structural decay.",
+        "text": "Watch GBP actions and search clicks through Dec 28; holiday dip expected, re-check if still down by Jan 2.",
         "cites": [
           "F3",
           "F4"
         ],
-        "monday_item_name": "Watch GBP/Search Holiday Dip",
-        "monday_update": "GBP actions hit 0 on Dec 23–25 and search clicks averaged 13/day vs 25 the prior 3 days, both consistent with a Christmas holiday demand drop rather than a campaign or listing problem. No action warranted yet. Re-check on 2026-12-29: if GBP actions and sc_clicks have not rebounded toward the Dec 20 baseline (18 GBP actions, 37 sc_clicks), escalate as a structural issue."
+        "monday_item_name": "Watch GBP/Search holiday dip",
+        "monday_update": "GBP actions dropped 28.57% week-over-week and hit 0 on Dec 24–25; search clicks fell 23.75% with 0 recorded on Dec 25. Both patterns are consistent with the Christmas holiday period rather than a structural decline. No action warranted now. Re-check on 2027-01-02: if GBP actions and search clicks have not recovered to their mid-December baseline (roughly 15–23 GBP actions/day and 25–37 sc_clicks/day), escalate as a finding."
       }
     ],
     "next_check": "2026-12-29"
