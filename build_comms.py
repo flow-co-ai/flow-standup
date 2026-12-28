@@ -190,7 +190,14 @@ def _resolve_slug(client_name: str, slug_map: dict[str, str]) -> str | None:
     key = client_name.lower()
     matches = {k: v for k, v in slug_map.items() if key in k or k in key}
     if not matches:
-        return None
+        # Umbrella clients (Steel Round Bars) have no clients.json name of their own:
+        # use the first dashboard slug listed for them in config.json ops.ad_slugs.
+        try:
+            ops = json.loads(Path("config.json").read_text(encoding="utf-8")).get("ops") or {}
+        except Exception:
+            return None
+        known = set(slug_map.values())
+        return next((s for s in (ops.get("ad_slugs") or {}).get(client_name, []) if s in known), None)
     if len(matches) == 1:
         return next(iter(matches.values()))
 
