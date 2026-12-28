@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T13:52:43.114Z",
-  "date": "2026-12-27",
+  "generated_at": "2026-12-28T01:33:50.997Z",
+  "date": "2026-12-28",
   "slug": "steel-forte",
   "name": "Forte Precision Metals",
   "type": "leadgen",
@@ -33,7 +33,7 @@
               "calls": 4,
               "directions": 69,
               "web_clicks": 37,
-              "impressions": 530,
+              "impressions": 531,
               "days_with_impressions": 26,
               "call_rate": 0.0075
             }
@@ -52,11 +52,11 @@
       "conversions": 2
     },
     "search": {
-      "clicks": 84,
-      "impressions": 30606
+      "clicks": 85,
+      "impressions": 30086
     },
     "latest_day": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "spend": 0,
       "leads": 0,
       "meta_spend": 0,
@@ -96,8 +96,8 @@
       "cpl_7d_pct": null,
       "meta_leads_7d_pct": null,
       "google_spend_7d_pct": null,
-      "gbp_7d_pct": -54.29,
-      "sc_7d_pct": -70.83,
+      "gbp_7d_pct": -65.71,
+      "sc_7d_pct": -66.67,
       "ga4_7d_pct": -100,
       "ig_7d_pct": null,
       "spend_per_day_7d": 0
@@ -105,7 +105,6 @@
     "flags": [],
     "series": {
       "dates": [
-        "2026-11-29",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -132,7 +131,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ],
       "spend": [
         0,
@@ -255,7 +255,6 @@
         0
       ],
       "gbp_actions": [
-        0,
         4,
         10,
         7,
@@ -281,6 +280,7 @@
         7,
         1,
         2,
+        0,
         0,
         0
       ],
@@ -315,7 +315,6 @@
         0
       ],
       "sc_clicks": [
-        1,
         7,
         9,
         3,
@@ -342,12 +341,12 @@
         1,
         0,
         0,
+        2,
         0
       ],
       "ga4_sessions": [
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -363,6 +362,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -574,44 +574,44 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-25T14:39:58.140Z",
+    "generated_at": "2026-12-28T02:03:12.367Z",
     "cadence": "scheduled_3d",
-    "stale": true,
-    "verdict": "No paid activity; GBP organic the only signal worth watching.",
+    "stale": false,
+    "verdict": "No paid spend active; organic GBP carrying all visible intent.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No leads, no CPL to evaluate. Paid channel is fully dark.",
+        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No CPL is computable; paid channel is entirely dark.",
         "confidence": "confirmed",
         "channel": "meta+google"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "GBP actions dropped 65.85% last 7d vs prior 7d. Last 3 days (Dec 22–24) logged 7 total actions vs 15 in prior 3 (Dec 19–21) — a confirmed 3-day decline.",
+        "text": "GBP actions collapsed: last 3 days averaged 0 vs prior 3-day average of 3.0, a -100% 3-day signal inside a 28-day total of 110 actions.",
         "confidence": "confirmed",
         "channel": "gbp"
       },
       {
         "id": "F3",
         "priority": 2,
-        "text": "Search clicks fell 71.43% last 7d. Last 3 days (Dec 22–24) totalled 2 clicks vs 11 in prior 3 (Dec 19–21). Holiday period is the most likely cause.",
+        "text": "Search clicks dropped -67% 7d vs prior 7d; last 3 days averaged 0.67 clicks vs prior 3-day average of 2.0 — consistent with holiday period, not a tracking break.",
         "confidence": "probable",
-        "channel": "search"
+        "channel": "organic"
       },
       {
         "id": "F4",
         "priority": 3,
-        "text": "GA4 sessions hit -100% last 7d (0 sessions Dec 18–24 vs 2 prior). With only 2 total sessions in 28 days, tracking or traffic fundamentals are unresolved.",
-        "confidence": "probable",
+        "text": "GA4 sessions hit -100% 7d delta; only 2 sessions in the full 28-day window (1 user), making website traffic effectively zero for this client.",
+        "confidence": "confirmed",
         "channel": "ga4"
       },
       {
         "id": "F5",
         "priority": 4,
-        "text": "GBP call rate is 0.0074 (4 calls from 541 impressions over 28 days). Profile is visible but converting at a very low rate — CTA or listing content may be weak.",
-        "confidence": "hypothesis",
+        "text": "GBP call rate is 0.0075 (4 calls from 531 impressions over 28 days) — very low intent conversion from map pack despite 69 direction requests suggesting local awareness exists.",
+        "confidence": "probable",
         "channel": "gbp"
       }
     ],
@@ -619,25 +619,26 @@
       {
         "id": "S1",
         "type": "watch",
-        "text": "Watch GBP actions and search clicks through Jan 2 — holiday dip explains the -65.85% and -71.43% drops; re-evaluate when B2B traffic resumes.",
+        "text": "Watch GBP actions recovery post-holiday; re-check 3-day average vs 3.0 baseline on 2026-12-31.",
         "cites": [
           "F2",
           "F3"
         ],
-        "monday_item_name": "Watch GBP & Search Jan 2",
-        "monday_update": "GBP actions fell 65.85% and search clicks fell 71.43% in the last 7 days, with the steepest drop in the Dec 22–24 window. The most probable cause is the Christmas–New Year shutdown period for B2B manufacturing buyers. No action is warranted now. Re-check on 2027-01-02 to confirm whether actions and clicks recover toward the mid-December baseline (9 GBP actions on Dec 15, 7 sc_clicks on Dec 19)."
+        "monday_item_name": "Watch GBP Holiday Dip",
+        "monday_update": "GBP actions have been 0 for the last 3 days (Dec 25–27), against a prior 3-day average of 3.0 actions/day, coinciding with the Christmas holiday window. Search clicks are also down -67% 7d, consistent with seasonal business closure rather than a structural problem. No paid spend is active to attribute the drop to. Re-check on 2026-12-31: if GBP actions do not recover toward 3+/day by that date, escalate to investigate profile health or listing suppression."
       },
       {
         "id": "S2",
-        "type": "fix",
-        "text": "Fix GA4 tracking — 0 sessions recorded Dec 18–24 against confirmed GBP and search activity; resolve before any paid relaunch.",
+        "type": "watch",
+        "text": "Watch GBP call rate (currently 0.0075); flag to Sohib if no paid activation is planned for Q1 2027.",
         "cites": [
-          "F4"
+          "F1",
+          "F5"
         ],
-        "monday_item_name": "Fix GA4 Tracking Forte",
-        "monday_update": "GA4 logged 0 sessions in the last 7 days despite 85 search clicks and 107 GBP actions in the 28-day window, indicating a tracking break rather than zero traffic. This must be resolved before any paid spend is reactivated, so conversion data is clean from day one. Success check: GA4 sessions align directionally with sc_clicks within 7 days of the fix. Target resolution by 2027-01-02."
+        "monday_item_name": "GBP Call Rate Review Q1",
+        "monday_update": "With zero paid spend active, GBP is the sole demand channel, yet it converted only 4 calls from 531 impressions (call rate 0.0075) over 28 days. 69 direction requests suggest local awareness is real, but it is not converting to calls. This is a scope question: Google Ads is listed as free for the first 3 months of the retainer and that window has passed. Sohib should confirm whether paid Google Ads activation is planned; if not, the call rate finding should be reviewed for a GBP profile optimisation task within existing SOW scope."
       }
     ],
-    "next_check": "2027-01-02"
+    "next_check": "2026-12-31"
   }
 }
