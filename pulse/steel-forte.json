@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:33:50.997Z",
+  "generated_at": "2026-12-28T16:51:04.549Z",
   "date": "2026-12-28",
   "slug": "steel-forte",
   "name": "Forte Precision Metals",
@@ -22,27 +22,27 @@
           "clicks": 0
         },
         "gbp": {
-          "actions": 110,
+          "actions": 112,
           "calls": 4,
-          "directions": 69,
+          "directions": 71,
           "web_clicks": 37,
           "by_profile": [
             {
               "account_id": "locations/4223761406084917553",
               "label": "Forte Precision Metals, Inc.",
               "calls": 4,
-              "directions": 69,
+              "directions": 71,
               "web_clicks": 37,
-              "impressions": 531,
+              "impressions": 538,
               "days_with_impressions": 26,
-              "call_rate": 0.0075
+              "call_rate": 0.0074
             }
           ]
         }
       }
     },
     "organic": {
-      "gbp_actions": 110,
+      "gbp_actions": 112,
       "ig_reach": 0
     },
     "top_campaign": null,
@@ -96,7 +96,7 @@
       "cpl_7d_pct": null,
       "meta_leads_7d_pct": null,
       "google_spend_7d_pct": null,
-      "gbp_7d_pct": -65.71,
+      "gbp_7d_pct": -60,
       "sc_7d_pct": -66.67,
       "ga4_7d_pct": -100,
       "ig_7d_pct": null,
@@ -281,7 +281,7 @@
         1,
         2,
         0,
-        0,
+        2,
         0
       ],
       "ig_reach": [
@@ -574,10 +574,10 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-28T02:03:12.367Z",
+    "generated_at": "2026-12-28T17:18:23.045Z",
     "cadence": "scheduled_3d",
     "stale": false,
-    "verdict": "No paid spend active; organic GBP carrying all visible intent.",
+    "verdict": "No paid spend active; GBP organic is the only signal.",
     "findings": [
       {
         "id": "F1",
@@ -589,56 +589,39 @@
       {
         "id": "F2",
         "priority": 2,
-        "text": "GBP actions collapsed: last 3 days averaged 0 vs prior 3-day average of 3.0, a -100% 3-day signal inside a 28-day total of 110 actions.",
-        "confidence": "confirmed",
+        "text": "GBP actions fell 60% week-on-week; last 3 days (Dec 25–27) show 0, 2, 0 actions vs prior 3 days (Dec 22–24) averaging 3.0 — holiday trough, not a structural drop.",
+        "confidence": "probable",
         "channel": "gbp"
       },
       {
         "id": "F3",
         "priority": 2,
-        "text": "Search clicks dropped -67% 7d vs prior 7d; last 3 days averaged 0.67 clicks vs prior 3-day average of 2.0 — consistent with holiday period, not a tracking break.",
+        "text": "Search clicks down 66.7% week-on-week; last 3 days average 0.67 clicks vs prior 3-day average of 0.67 — holiday period suppressing B2B search volume, consistent with GBP pattern.",
         "confidence": "probable",
-        "channel": "organic"
+        "channel": "search"
       },
       {
         "id": "F4",
         "priority": 3,
-        "text": "GA4 sessions hit -100% 7d delta; only 2 sessions in the full 28-day window (1 user), making website traffic effectively zero for this client.",
-        "confidence": "confirmed",
+        "text": "GA4 sessions show -100% delta this week; only 2 sessions recorded across the entire 28-day window — directional only, likely under-instrumented rather than zero real traffic.",
+        "confidence": "hypothesis",
         "channel": "ga4"
-      },
-      {
-        "id": "F5",
-        "priority": 4,
-        "text": "GBP call rate is 0.0075 (4 calls from 531 impressions over 28 days) — very low intent conversion from map pack despite 69 direction requests suggesting local awareness exists.",
-        "confidence": "probable",
-        "channel": "gbp"
       }
     ],
     "suggestions": [
       {
         "id": "S1",
         "type": "watch",
-        "text": "Watch GBP actions recovery post-holiday; re-check 3-day average vs 3.0 baseline on 2026-12-31.",
+        "text": "No paid budget to act on. Watch GBP actions and search clicks week of Jan 5 for post-holiday recovery to baseline ~5 actions/day.",
         "cites": [
+          "F1",
           "F2",
           "F3"
         ],
-        "monday_item_name": "Watch GBP Holiday Dip",
-        "monday_update": "GBP actions have been 0 for the last 3 days (Dec 25–27), against a prior 3-day average of 3.0 actions/day, coinciding with the Christmas holiday window. Search clicks are also down -67% 7d, consistent with seasonal business closure rather than a structural problem. No paid spend is active to attribute the drop to. Re-check on 2026-12-31: if GBP actions do not recover toward 3+/day by that date, escalate to investigate profile health or listing suppression."
-      },
-      {
-        "id": "S2",
-        "type": "watch",
-        "text": "Watch GBP call rate (currently 0.0075); flag to Sohib if no paid activation is planned for Q1 2027.",
-        "cites": [
-          "F1",
-          "F5"
-        ],
-        "monday_item_name": "GBP Call Rate Review Q1",
-        "monday_update": "With zero paid spend active, GBP is the sole demand channel, yet it converted only 4 calls from 531 impressions (call rate 0.0075) over 28 days. 69 direction requests suggest local awareness is real, but it is not converting to calls. This is a scope question: Google Ads is listed as free for the first 3 months of the retainer and that window has passed. Sohib should confirm whether paid Google Ads activation is planned; if not, the call rate finding should be reviewed for a GBP profile optimisation task within existing SOW scope."
+        "monday_item_name": "Watch GBP recovery Jan 5",
+        "monday_update": "Forte has $0 paid spend across all 28 days — no Meta or Google campaigns are active, so there is no budget to shift or scale. GBP actions dropped 60% this week but the last 3 days (Dec 25–27 showing 0, 2, 0) align with a holiday shutdown pattern, not a structural decline. Re-check the week of Jan 5, 2027: success signal is GBP actions returning to the prior baseline of approximately 5 per day and search clicks recovering above 4 per day. If paid campaigns are intended to be live in January, Sohib should confirm launch date and budget so the buyer can act."
       }
     ],
-    "next_check": "2026-12-31"
+    "next_check": "2027-01-05"
   }
 }

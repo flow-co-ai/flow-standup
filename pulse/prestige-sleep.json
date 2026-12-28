@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:34:26.984Z",
+  "generated_at": "2026-12-28T16:51:44.369Z",
   "date": "2026-12-28",
   "slug": "prestige-sleep",
   "name": "Prestige Sleep",
@@ -22,27 +22,27 @@
           "clicks": 69
         },
         "gbp": {
-          "actions": 109,
+          "actions": 111,
           "calls": 32,
-          "directions": 41,
+          "directions": 43,
           "web_clicks": 36,
           "by_profile": [
             {
               "account_id": "locations/1613292714131150900",
               "label": "Prestige Sleep and Wellness",
               "calls": 32,
-              "directions": 41,
+              "directions": 43,
               "web_clicks": 36,
-              "impressions": 618,
-              "days_with_impressions": 25,
-              "call_rate": 0.0518
+              "impressions": 630,
+              "days_with_impressions": 26,
+              "call_rate": 0.0508
             }
           ]
         }
       }
     },
     "organic": {
-      "gbp_actions": 109,
+      "gbp_actions": 111,
       "ig_reach": 0
     },
     "top_campaign": {
@@ -94,7 +94,7 @@
       "cpl_7d_pct": 96.04,
       "meta_leads_7d_pct": -75,
       "google_spend_7d_pct": -50.99,
-      "gbp_7d_pct": -68.18,
+      "gbp_7d_pct": -63.64,
       "sc_7d_pct": -57.14,
       "ga4_7d_pct": null,
       "ig_7d_pct": null,
@@ -281,7 +281,7 @@
         5,
         1,
         2,
-        0,
+        2,
         0
       ],
       "ig_reach": [
@@ -574,78 +574,78 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-28T02:04:37.838Z",
+    "generated_at": "2026-12-28T17:19:47.884Z",
     "cadence": "flag_triggered",
     "stale": false,
-    "verdict": "Spend collapsed last 3 days; zero leads since Dec 23.",
+    "verdict": "Spend collapsed to near-zero; zero leads last 6 days.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "zero_spend_day flag active: last 3 days (Dec 25–27) show $0, $4.27, $0 spend — campaign effectively dark over holiday stretch.",
+        "text": "zero_spend_day flag confirmed: last 3 days (Dec 25–27) show $0, $4.27, $0 spend — campaign effectively dark, 0 leads produced.",
         "confidence": "confirmed",
         "channel": "google_ads"
       },
       {
         "id": "F2",
         "priority": 1,
-        "text": "CPL doubled: 7d CPL up +96% vs prior 7d. Last lead was Dec 23; zero leads in final 4 days of the window on near-zero spend.",
+        "text": "CPL spiked 96% week-over-week to ~$41.70 implied (4 leads on $51.46 spend last 7d vs 10 leads on $104.99 prior 7d at ~$10.50 CPL baseline).",
         "confidence": "confirmed",
         "channel": "google_ads"
       },
       {
         "id": "F3",
         "priority": 2,
-        "text": "Spend-per-day this 7d is only $7.28 vs a $23/day Google budget target — campaign is under-delivering by ~68% of allocated daily budget.",
+        "text": "3-day lead signal: Dec 25–27 = 0, 0, 0 leads vs Dec 22–24 = 0, 1, 0 — no meaningful prior 3d either; drought is a 6-day confirmed streak.",
         "confidence": "confirmed",
         "channel": "google_ads"
       },
       {
         "id": "F4",
-        "priority": 3,
-        "text": "GBP actions fell -68% 7d vs prior 7d (from ~22 to ~7 actions last 7 days); directions and calls dropping in parallel with paid spend collapse.",
+        "priority": 2,
+        "text": "GBP actions dropped 63.64% week-over-week (from ~11 to ~4 weekly actions); calls and directions also suppressed, amplifying the paid-dark impact.",
         "confidence": "probable",
         "channel": "gbp"
       },
       {
         "id": "F5",
         "priority": 4,
-        "text": "GHL pipeline data is null — no pipeline visibility to confirm whether the 14 leads (28d) converted to booked patients; intake leak cannot be ruled out.",
+        "text": "GHL pipeline is null — no CRM data available to confirm whether any of the 14 28-day leads converted to booked appointments.",
         "confidence": "hypothesis",
-        "channel": "crm"
+        "channel": "CRM"
       }
     ],
     "suggestions": [
       {
         "id": "S1",
         "type": "fix",
-        "text": "Verify Google Ads campaign status and budget pacing; restore to $23/day target immediately if paused or budget-exhausted.",
+        "text": "Investigate and restore Google Ads delivery on 'Prestige Sleep Search-2'; campaign spent $0 on Dec 27 with no connector error.",
         "cites": [
           "F1",
           "F3"
         ],
-        "monday_item_name": "Fix Google Ads spend gap",
-        "monday_update": "The campaign spent $0 on Dec 25, $4.27 on Dec 26, and $0 on Dec 27 — well below the $23/day Google budget target, averaging only $7.28/day this 7-day window. Check campaign status, daily budget cap, and billing on the client's Google Ads card immediately; a paused or card-declined campaign is the most likely cause. Success is confirmed when daily spend returns to $20–25/day for 3 consecutive days. Re-check by 2026-12-31."
+        "monday_item_name": "Fix Search-2 Delivery Gap",
+        "monday_update": "Campaign 'Prestige Sleep Search-2' recorded $0 spend on Dec 25 and Dec 27 and only $4.27 on Dec 26, triggering the zero_spend_day flag with 0 leads over 6 days. Check for budget exhaustion, billing hold, or policy disapproval inside the Google Ads account and restore delivery today. Success is confirmed when daily spend returns to ~$23/day (the SOW budget of $700/mo) and at least 1 conversion is logged within 3 days. Re-check on 2026-12-31."
       },
       {
         "id": "S2",
         "type": "watch",
-        "text": "Watch CPL recovery: once spend restores, confirm CPL returns below $21 (28d baseline) within 3 days before any scaling.",
+        "text": "Watch CPL: once delivery is restored, monitor 3-day CPL vs ~$20.85 28-day baseline before any budget changes.",
         "cites": [
           "F2"
         ],
-        "monday_item_name": "Watch CPL post-spend fix",
-        "monday_update": "CPL jumped +96% this 7-day window, driven by near-zero spend and zero leads since Dec 23. Once the spend fix (S1) is live, monitor CPL daily against the 28-day baseline of $20.85. If CPL stays above $30 for 3 consecutive active days after spend normalises, escalate for keyword or bid review. Re-check 2026-12-31."
+        "monday_item_name": "Watch CPL Post-Restore",
+        "monday_update": "The 7-day CPL jumped ~96% week-over-week, implying ~$41.70 vs the 28-day baseline of $20.85. This spike is likely caused by the spend collapse distorting the average, not genuine efficiency loss — but must be confirmed once normal delivery resumes. If CPL remains above $30 for 3 consecutive days after restoration, escalate for bid or keyword review. Re-check on 2026-12-31."
       },
       {
         "id": "S3",
         "type": "fix",
-        "text": "Connect GHL pipeline to reporting; without it, 14 leads cannot be traced to booked patients — engagement KPI is unmeasurable.",
+        "text": "Request GHL pipeline access to verify 14 leads from last 28 days appear as opportunities; identify any intake leak.",
         "cites": [
           "F5"
         ],
-        "monday_item_name": "GHL pipeline data connect",
-        "monday_update": "GHL pipeline is returning null in the data feed, so the 14 Google Ads conversions recorded in the 28-day window cannot be matched to actual booked appointments. Ahmed/Ali to confirm eCW sync status and GHL pipeline visibility. Success is a non-null pipeline count appearing in the next report. Re-check 2026-12-31."
+        "monday_item_name": "GHL Pipeline Access Fix",
+        "monday_update": "GHL data is returning null, so we cannot confirm whether any of the 14 Google Ads conversions in the last 28 days became booked appointments in eClinicalWorks. Ahmed / Ali to verify GHL connector and confirm pipeline visibility. Success is a readable opportunity count in the next report. Re-check on 2026-12-31."
       }
     ],
     "next_check": "2026-12-31"

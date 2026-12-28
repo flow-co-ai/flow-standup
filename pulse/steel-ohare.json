@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:33:57.531Z",
+  "generated_at": "2026-12-28T16:51:10.392Z",
   "date": "2026-12-28",
   "slug": "steel-ohare",
   "name": "O'Hare Precision Metals",
@@ -22,26 +22,26 @@
           "clicks": 0
         },
         "gbp": {
-          "actions": 184,
+          "actions": 188,
           "calls": 1,
-          "directions": 142,
+          "directions": 146,
           "web_clicks": 41,
           "by_profile": [
             {
               "account_id": "locations/8971866041567639876",
               "label": "O'Hare Precision Metals, LLC",
               "calls": 1,
-              "directions": 50,
+              "directions": 51,
               "web_clicks": 31,
-              "impressions": 480,
-              "days_with_impressions": 25,
+              "impressions": 481,
+              "days_with_impressions": 26,
               "call_rate": 0.0021
             },
             {
               "account_id": "locations/5934730863857931795",
               "label": "Precision Ground Bars",
               "calls": 0,
-              "directions": 51,
+              "directions": 54,
               "web_clicks": 8,
               "impressions": 210,
               "days_with_impressions": 26,
@@ -53,7 +53,7 @@
               "calls": 0,
               "directions": 41,
               "web_clicks": 2,
-              "impressions": 91,
+              "impressions": 93,
               "days_with_impressions": 25,
               "call_rate": 0
             }
@@ -62,13 +62,13 @@
       }
     },
     "organic": {
-      "gbp_actions": 184,
+      "gbp_actions": 188,
       "ig_reach": 0
     },
     "top_campaign": null,
     "analytics": {
-      "sessions": 769,
-      "users": 705,
+      "sessions": 771,
+      "users": 707,
       "conversions": 0
     },
     "search": {
@@ -91,7 +91,7 @@
       "ig_reach": 0,
       "sc_clicks": 0,
       "sc_impressions": 0,
-      "ga4_sessions": 7,
+      "ga4_sessions": 9,
       "purchases": 0,
       "revenue": 0,
       "ctc_call_confirm": 0,
@@ -130,9 +130,9 @@
       "cpl_7d_pct": null,
       "meta_leads_7d_pct": null,
       "google_spend_7d_pct": null,
-      "gbp_7d_pct": -61.64,
+      "gbp_7d_pct": -56.16,
       "sc_7d_pct": -60.53,
-      "ga4_7d_pct": -31.25,
+      "ga4_7d_pct": -30.29,
       "ig_7d_pct": null,
       "spend_per_day_7d": 0
     },
@@ -318,7 +318,7 @@
         3,
         7,
         2,
-        0,
+        4,
         0
       ],
       "ig_reach": [
@@ -409,7 +409,7 @@
         44,
         10,
         14,
-        7
+        9
       ],
       "purchases": [
         0,
@@ -611,69 +611,68 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-28T02:03:47.209Z",
+    "generated_at": "2026-12-28T17:18:58.827Z",
     "cadence": "flag_triggered",
     "stale": false,
-    "verdict": "No paid spend active; organic signals dropping fast.",
+    "verdict": "No paid spend active; organic signals weakening into year-end.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No leads, no CPL to evaluate. Paid channel is off.",
+        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No paid efficiency to measure; all lead generation is offline or organic.",
         "confidence": "confirmed",
-        "channel": "meta+google"
+        "channel": "paid"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "GBP actions collapsed: last 3 days averaged 0 vs prior 3-day avg of 6.3 — a 100% drop confirming the gbp_no_calls flags.",
+        "text": "GBP actions dropped 56% week-on-week; last 3 days (Dec 25–27) summed 6 actions vs prior 3 days (Dec 22–24) at 19 — confirmed 3-day decline signal, likely holiday suppression.",
         "confidence": "confirmed",
-        "channel": "gbp"
+        "channel": "GBP"
       },
       {
         "id": "F3",
         "priority": 2,
-        "text": "Precision Ground Bars and Precision Ground Metals show 0 calls over 28 days despite 210 and 91 impressions respectively — call-rate is 0.00.",
-        "confidence": "confirmed",
-        "channel": "gbp"
+        "text": "Search clicks down 60.5% week-on-week; last 3 days (Dec 25–27) totalled 5 clicks vs prior 3 (Dec 22–24) at 7 — consistent with holiday search volume drop, not a site issue.",
+        "confidence": "probable",
+        "channel": "SEO"
       },
       {
         "id": "F4",
         "priority": 3,
-        "text": "Search clicks fell 60.53% week-over-week; last 3 days averaged 1.3 clicks vs prior 3-day avg of 2.3 — organic search demand eroding.",
-        "confidence": "probable",
-        "channel": "search"
+        "text": "Two GBP profiles — Precision Ground Bars (210 impressions, 0 calls) and Precision Ground Metals Inc (93 impressions, 0 calls) — are generating zero calls over 28 days despite active impressions; call conversion is broken or missing on both.",
+        "confidence": "confirmed",
+        "channel": "GBP"
       },
       {
         "id": "F5",
-        "priority": 3,
-        "text": "GA4 sessions down 31.25% week-over-week; last 3 days averaged 10.3 sessions vs prior 3-day avg of 25.3 — holiday period likely contributing.",
+        "priority": 4,
+        "text": "GA4 sessions down 30.3% week-on-week; last 3 days averaged 11 sessions vs prior 3-day average of 29 — mirrors holiday pattern across GBP and search, directional only per GA4 caveat.",
         "confidence": "probable",
-        "channel": "ga4"
+        "channel": "GA4"
       }
     ],
     "suggestions": [
       {
         "id": "S1",
         "type": "fix",
-        "text": "Audit GBP call button and phone number on Precision Ground Bars and Precision Ground Metals — 0 calls on 301 combined impressions.",
+        "text": "Audit call button / phone number on Precision Ground Bars and Precision Ground Metals Inc GBP profiles — both show 0 calls across 303 combined impressions.",
         "cites": [
-          "F2",
-          "F3"
+          "F4"
         ],
-        "monday_item_name": "Fix GBP call buttons PGB/PGM",
-        "monday_update": "Precision Ground Bars (210 impressions, 0 calls) and Precision Ground Metals (91 impressions, 0 calls) are generating directions and web clicks but zero phone calls over 28 days. Check that the phone number is correctly entered, the call button is not suppressed, and call tracking is not intercepting incorrectly on both profiles. Success = at least 1 verified call recorded per profile within 7 days of fix. Re-check by 2027-01-04."
+        "monday_item_name": "Fix GBP call links x2",
+        "monday_update": "Precision Ground Bars and Precision Ground Metals Inc both recorded 0 calls over 28 days despite 210 and 93 impressions respectively — the call_rate is 0 on both. Check that the phone number is populated, formatted correctly, and that call tracking (if any) is not broken on each profile. Success is confirmed when at least one call is logged within 7 days of the fix. Re-check by 2027-01-04."
       },
       {
         "id": "S2",
         "type": "watch",
-        "text": "Watch GA4 sessions and search clicks through Jan 4 — holiday drop likely; re-evaluate paid reactivation on confirmed recovery.",
+        "text": "Watch GBP actions and search clicks through Jan 3 — current 56% and 60% drops are consistent with holiday suppression, not a structural issue.",
         "cites": [
-          "F4",
-          "F5"
+          "F2",
+          "F3"
         ],
-        "monday_item_name": "Watch organic recovery post-holiday",
-        "monday_update": "GA4 sessions are down 31.25% and search clicks down 60.53% week-over-week, with the last 3 days at 1.3 clicks and 10.3 sessions — consistent with a holiday trough. No paid campaigns are active to separate signal from seasonal noise. Monitor daily series through January 4; if sessions do not recover toward the mid-December baseline of 40–60/day, escalate to Sohib for a paid reactivation discussion. No budget action this cycle."
+        "monday_item_name": "Watch holiday traffic recovery",
+        "monday_update": "GBP actions fell 56% and search clicks fell 60.5% week-on-week, with the last 3 days (Dec 25–27) showing near-zero activity across both channels. The pattern matches expected holiday suppression rather than a tracking or campaign problem. No action needed now. Re-check on 2027-01-04 — if GBP actions and SC clicks have not rebounded toward pre-holiday levels (19 actions / 7 clicks per 3-day window), escalate as a structural finding."
       }
     ],
     "next_check": "2027-01-04"

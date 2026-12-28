@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:33:52.847Z",
+  "generated_at": "2026-12-28T16:51:06.168Z",
   "date": "2026-12-28",
   "slug": "steel-advance",
   "name": "Advance Grinding Services",
@@ -33,8 +33,8 @@
               "calls": 1,
               "directions": 68,
               "web_clicks": 28,
-              "impressions": 283,
-              "days_with_impressions": 25,
+              "impressions": 287,
+              "days_with_impressions": 26,
               "call_rate": 0.0035
             }
           ]
@@ -574,43 +574,43 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-28T02:03:27.864Z",
+    "generated_at": "2026-12-28T17:18:38.772Z",
     "cadence": "scheduled_3d",
     "stale": false,
-    "verdict": "No paid spend active; organic signals fading into holiday period.",
+    "verdict": "No paid activity; organic signals declining into holiday period.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No CPL exists because no paid campaigns are running.",
+        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No CPL to evaluate; paid channel is entirely inactive.",
         "confidence": "confirmed",
         "channel": "meta+google"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "GBP actions dropped 45% in the last 7 days; last 3 days (Dec 25–27) show 0, 0, 0 vs prior 3-day avg of ~4.3. Holiday shutdown is the most likely cause.",
+        "text": "GBP actions dropped 45% (7d delta -45.45%). Last 3 days show 0 actions vs prior 3-day avg of ~6.7 — holiday trough, not structural.",
         "confidence": "probable",
         "channel": "gbp"
       },
       {
         "id": "F3",
         "priority": 2,
-        "text": "Search clicks fell 50% week-over-week; last 3 days are 0, 0, 0 vs prior 3-day avg of ~3. Consistent with holiday period traffic, not a structural drop.",
+        "text": "Search clicks fell 50% (7d delta -50%). Last 3 days: 0, 0, 0 clicks vs prior 3-day avg of ~2.3 — likely holiday query drop, worth monitoring.",
         "confidence": "probable",
-        "channel": "search"
+        "channel": "organic"
       },
       {
         "id": "F4",
         "priority": 3,
-        "text": "GA4 sessions down 41% week-over-week; Dec 26–27 show 13 and 2 sessions — the 2-session day is the lowest in the 45-day window, reinforcing holiday compression.",
+        "text": "GA4 sessions down 41% (7d delta -41.23%). Last 3 days: 13, 2 sessions — sharp late-December drop consistent with seasonal pattern, not a tracking break.",
         "confidence": "probable",
         "channel": "ga4"
       },
       {
         "id": "F5",
         "priority": 4,
-        "text": "GBP call rate is 0.0035 (1 call from 283 impressions over 28 days) — extremely low, but no paid channels are active to attribute demand pressure.",
+        "text": "GBP call rate is 0.0035 (1 call from 287 impressions over 28 days) — extremely low call conversion on a leadgen profile; worth reviewing listing CTA.",
         "confidence": "hypothesis",
         "channel": "gbp"
       }
@@ -619,14 +619,14 @@
       {
         "id": "S1",
         "type": "watch",
-        "text": "No paid campaigns active; watch all channels. Re-check Jan 5 once holiday period fully clears.",
+        "text": "No paid spend to act on. Watch GBP actions and SC clicks to confirm holiday recovery by Jan 5.",
         "cites": [
           "F1",
           "F2",
           "F3"
         ],
-        "monday_item_name": "AGS Jan Re-Check Watch",
-        "monday_update": "No paid spend has run across the full 45-day window — $0 Meta and $0 Google confirmed. GBP actions, search clicks, and GA4 sessions all hit zero or near-zero Dec 25–27, consistent with the holiday period rather than a structural problem. This is a hold, not a kill — no live campaigns exist to pause or scale. Re-check on 2027-01-05: if GBP actions and SC clicks have not recovered toward the Nov baseline (avg ~3–5 SC/day), escalate organic health to Sohib before any paid reactivation."
+        "monday_item_name": "Watch AGS organic Jan 5",
+        "monday_update": "No paid activity exists across the full 28-day window ($0 spend, 0 leads), so no budget moves are possible this cycle. GBP actions are down 45% and search clicks down 50%, but the last-3-day zeroes align with the Christmas holiday period rather than a structural drop. Re-check on 2027-01-05: if GBP actions and SC clicks have not rebounded toward the mid-December baseline (6–9 GBP actions/day, 2–6 SC clicks/day), escalate to Sohib for a paid reactivation conversation. Success check: both metrics trending back toward pre-holiday levels by Jan 5."
       }
     ],
     "next_check": "2027-01-05"
