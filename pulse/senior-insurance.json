@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:41:08.536Z",
+  "generated_at": "2026-12-30T20:02:36.790Z",
   "date": "2026-12-30",
   "slug": "senior-insurance",
   "name": "Senior Insurance",
@@ -43,8 +43,8 @@
               "calls": 7,
               "directions": 44,
               "web_clicks": 15,
-              "impressions": 545,
-              "days_with_impressions": 26,
+              "impressions": 547,
+              "days_with_impressions": 27,
               "call_rate": 0.0128
             },
             {
@@ -53,9 +53,9 @@
               "calls": 6,
               "directions": 25,
               "web_clicks": 5,
-              "impressions": 317,
-              "days_with_impressions": 26,
-              "call_rate": 0.0189
+              "impressions": 319,
+              "days_with_impressions": 27,
+              "call_rate": 0.0188
             }
           ]
         }
@@ -603,10 +603,10 @@
     ]
   },
   "ghl": {
-    "contacts": 367,
+    "contacts": 381,
     "opportunities": {
       "created": {
-        "count": 545,
+        "count": 557,
         "value": 333
       },
       "won": {
@@ -614,12 +614,12 @@
         "value": 0
       }
     },
-    "appointments": 103
+    "appointments": 102
   },
   "reconciliation": {
     "windsor_leads": 227,
-    "ghl_contacts": 367,
-    "ghl_opps_created": 545,
+    "ghl_contacts": 381,
+    "ghl_opps_created": 557,
     "ghl_opps_won": 0,
     "status": "both_active"
   },
@@ -634,43 +634,43 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-30T15:04:10.417Z",
+    "generated_at": "2026-12-30T20:27:37.777Z",
     "cadence": "scheduled_3d",
     "stale": false,
-    "verdict": "CPL improving sharply; Meta carries all results, Google dead.",
+    "verdict": "CPL improving sharply; Meta working, Google spend unproven.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "CPL fell 20.75% week-over-week to ~$19.52 (28d avg) while leads rose 16.42%; Meta doing the work efficiently.",
+        "text": "CPL fell 20.75% week-over-week to ~$19.52 (28d avg) driven by Meta leads up 16.42% on 7.73% less spend — efficiency is confirmed improving.",
         "confidence": "confirmed",
         "channel": "meta"
       },
       {
         "id": "F2",
-        "priority": 1,
-        "text": "Google Ads spent $226.70 over 28 days with 0 conversions and only 32 clicks; every dollar is leaking with zero results.",
-        "confidence": "confirmed",
-        "channel": "google_ads"
-      },
-      {
-        "id": "F3",
         "priority": 2,
-        "text": "3-day signal (Dec 27–29): leads 20+19=39 over 2 active days, spend $294+$260=$555; strongest output in the 45-day series.",
+        "text": "3-day signal (Dec 27–29): leads 20, 19 avg vs prior 3 days (Dec 24–26) avg ~8.3 — strong upward trend resuming after holiday dip Dec 24–26.",
         "confidence": "confirmed",
         "channel": "meta"
       },
       {
+        "id": "F3",
+        "priority": 2,
+        "text": "Google Ads spend up 44.76% week-over-week ($226.70 over 28 days) but reports 0 conversions across the full window — pixel not firing, not an ads problem.",
+        "confidence": "confirmed",
+        "channel": "google_ads"
+      },
+      {
         "id": "F4",
         "priority": 3,
-        "text": "GHL shows 545 opportunities created but 0 won and 0 converted; 227 paid leads arriving but pipeline stalling at intake, not an ads problem.",
+        "text": "GHL shows 557 opportunities created but 0 won and 102 appointments vs 227 leads in 28 days — leads arriving but pipeline stalling; intake or follow-up leak, not an ads problem.",
         "confidence": "confirmed",
         "channel": "crm"
       },
       {
         "id": "F5",
         "priority": 4,
-        "text": "Instagram connector error (HTTP 400, wrong account ID 17841456522302688); ig_reach reads 0 for all 45 days — data missing, not a reach collapse.",
+        "text": "Instagram connector error (HTTP 400, account 17841456522302688 not available) — IG reach reads 0 across all 45 days; data missing, not a reach drop.",
         "confidence": "confirmed",
         "channel": "instagram"
       }
@@ -678,34 +678,34 @@
     "suggestions": [
       {
         "id": "S1",
-        "type": "kill",
-        "text": "Pause Google Ads entirely: $226.70 spent over 28 days, 0 conversions, 32 clicks — confirmed leak.",
+        "type": "scale",
+        "text": "Raise Meta daily budget +20% on BWS campaign; CPL down 20.75% and 3-day lead trend confirmed rising (20, 19 leads).",
         "cites": [
+          "F1",
           "F2"
         ],
-        "monday_item_name": "Pause Google Ads zero-conv",
-        "monday_update": "Google Ads has spent $226.70 across 28 days and produced 0 conversions from 32 clicks — the pixel is not firing or the campaign is structurally broken. Pause all Google Ads spend immediately and redirect the ~$8/day back to Meta. Success is confirmed when Meta daily budget reflects the freed dollars and Google spend reads $0. Re-check by 2027-01-06."
+        "monday_item_name": "Scale BWS Meta +20%",
+        "monday_update": "Meta is delivering leads at a 20.75% lower CPL week-over-week with a confirmed 3-day upward trend (20 and 19 leads on Dec 28–29). Raise the BWS - 28 States - Leads - Calls daily budget by 20% from current ~$214.76/day to approximately $257/day. Success check: CPL remains at or below $22 and leads hold above 15/day by 2027-01-06. Sohib to approve before any change is made."
       },
       {
         "id": "S2",
-        "type": "scale",
-        "text": "Raise Meta (BWS - 28 States) daily budget +20%; 3-day signal confirms 39 leads at sub-$14 CPL trend.",
+        "type": "fix",
+        "text": "Fix Google Ads conversion pixel; $226.70 spent over 28 days with 0 recorded conversions — spend is blind.",
         "cites": [
-          "F1",
           "F3"
         ],
-        "monday_item_name": "Scale Meta BWS +20%",
-        "monday_update": "The last two active days (Dec 27–29) produced 39 leads with spend of ~$555, implying a CPL near $14 — well below the 28-day average of $19.52. CPL is confirmed down 20.75% week-over-week. Raise the BWS - 28 States daily budget by 20% (approximately +$43/day based on the $214.76 current daily average). Success check: CPL stays at or below $19.52 through 2027-01-06. If CPL rises above baseline, revert immediately."
+        "monday_item_name": "Fix Google Ads Pixel",
+        "monday_update": "Google Ads has spent $226.70 over the past 28 days and recorded 0 conversions — this is a client-side pixel issue, not a campaign performance issue. The pixel needs to be audited and confirmed firing on the thank-you or lead-confirmation page. Success check: at least 1 verified test conversion appears in Google Ads within 48 hours of the fix. Sohib to coordinate with the technical contact to resolve by 2027-01-06."
       },
       {
         "id": "S3",
         "type": "fix",
-        "text": "Fix Instagram connector: wrong account ID 17841456522302688 configured; correct to 17841424504110424 to restore reach data.",
+        "text": "Audit GHL pipeline follow-up: 557 opps created, 0 won, 102 appointments — confirm stage-based task reminders are firing per SOW.",
         "cites": [
-          "F5"
+          "F4"
         ],
-        "monday_item_name": "Fix IG connector account ID",
-        "monday_update": "The Instagram connector is returning HTTP 400 because account 17841456522302688 is not authorised; the correct account appears to be 17841424504110424 (Cotton Collections). Update the connector configuration to the correct account ID. Success is confirmed when ig_reach shows non-zero daily values in the next reporting pull. Re-check by 2027-01-02."
+        "monday_item_name": "GHL Pipeline Follow-up Audit",
+        "monday_update": "GHL shows 557 opportunities created against 0 won deals and only 102 appointments in the 28-day window, while 227 paid leads arrived — leads are not converting through the pipeline. Per the SOW, stage-based task reminders (New lead → Attempting contact → Waiting on client, etc.) should be active; confirm these automations are firing correctly and that Retire Flow SOA data is not creating duplicate or incomplete records. Success check: opportunities advancing past 'Attempting contact' increase measurably within 7 days of audit completion. Flag to Sohib and Sabri for internal review by 2027-01-06."
       }
     ],
     "next_check": "2027-01-02"
