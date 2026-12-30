@@ -10,6 +10,7 @@ import json
 import os
 import re
 import zipfile
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -88,6 +89,37 @@ def parse_chat_file(filepath: Path) -> list:
 def _canonical_name(stem: str) -> str:
     """Strip trailing date suffix like ' 2026-08-19' so dated snapshots merge with the base file."""
     return re.sub(r"\s+\d{4}-\d{2}-\d{2}$", "", stem)
+
+
+_NUMERIC_SENDER = re.compile(r"^[\d\s+()\-]{6,}$")
+
+
+def _name_numeric_senders(raw: dict) -> dict:
+    """Give number-only senders their name, in place.
+
+    Exports pulled before 2026-12-30 saved many senders as a numeric WhatsApp ID; later
+    ones carry names. The two overlap, so a message with the same chat, minute and text
+    under a number and a name tells us whose number it is. Without this, every message
+    in the overlap counts twice and team members' older messages read as the client's.
+    """
+    votes: dict[str, Counter] = {}
+    for msgs in raw.values():
+        by_msg: dict[tuple, set] = {}
+        for m in msgs:
+            if len(m["text"]) >= 12 and "omitted>" not in m["text"]:
+                by_msg.setdefault((m["datetime"], m["text"]), set()).add(m["sender"])
+        for senders in by_msg.values():
+            nums = [x for x in senders if _NUMERIC_SENDER.match(x)]
+            names = [x for x in senders if not _NUMERIC_SENDER.match(x)]
+            if len(nums) == 1 and len(names) == 1:
+                votes.setdefault(nums[0], Counter())[names[0]] += 1
+    known = {num: c.most_common(1)[0][0] for num, c in votes.items()}
+    for msgs in raw.values():
+        for m in msgs:
+            m["sender"] = known.get(m["sender"], m["sender"])
+    if known:
+        print(f"    named {len(known)} number-only senders from overlapping exports")
+    return raw
 
 
 def _dedup_sort(msgs: list) -> list:
@@ -204,7 +236,7 @@ def _collect_drive_raw(config: dict) -> dict:
         except Exception as exc:
             print(f"    ⚠️  '{name}': {exc}")
 
-    return raw
+    return _name_numeric_senders(raw)
 
 
 def fetch_whatsapp_drive(config: dict, days_back: int = 7) -> dict:
