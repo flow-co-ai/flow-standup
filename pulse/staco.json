@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:54:28.601Z",
+  "generated_at": "2026-12-31T14:53:13.205Z",
   "date": "2026-12-31",
   "slug": "staco",
   "name": "STACO",
@@ -36,8 +36,8 @@
     },
     "top_campaign": null,
     "analytics": {
-      "sessions": 564,
-      "users": 540,
+      "sessions": 569,
+      "users": 545,
       "conversions": 0
     },
     "latest_day": {
@@ -56,7 +56,7 @@
       "ig_reach": 0,
       "sc_clicks": 0,
       "sc_impressions": 0,
-      "ga4_sessions": 17,
+      "ga4_sessions": 22,
       "purchases": 0,
       "revenue": 0,
       "ctc_call_confirm": 0,
@@ -72,7 +72,7 @@
       "google_spend_7d_pct": null,
       "gbp_7d_pct": null,
       "sc_7d_pct": null,
-      "ga4_7d_pct": 43.9,
+      "ga4_7d_pct": 46.95,
       "ig_7d_pct": null,
       "spend_per_day_7d": 0
     },
@@ -346,7 +346,7 @@
         34,
         22,
         46,
-        17
+        22
       ],
       "purchases": [
         0,
@@ -554,36 +554,36 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-31T02:21:34.621Z",
+    "generated_at": "2026-12-31T15:25:14.271Z",
     "cadence": "scheduled_3d",
     "stale": false,
-    "verdict": "No ads live yet; build phase only, board sig pending.",
+    "verdict": "Pre-launch build phase; no paid activity yet.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Zero spend and zero leads across all 28 days — no paid campaigns are live. December is a free build month per SOW.",
+        "text": "Zero spend and zero leads across all 28 days — campaigns have not launched; this is a pre-campaign build state, not a performance failure.",
         "confidence": "confirmed",
         "channel": "meta"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "Board signature on the engagement agreement is still pending as of Dec 15; this is a launch blocker per SOW before any ad spend can begin.",
+        "text": "Board signature on the engagement agreement is still pending as of Dec 15; this is a confirmed SOW launch blocker before any ads can go live.",
         "confidence": "confirmed",
         "channel": "SOW"
       },
       {
         "id": "F3",
         "priority": 3,
-        "text": "GA4 sessions rose to 46 on Dec 29 vs a baseline of ~11 in early December — a 4× organic lift, likely from site build activity or direct traffic.",
+        "text": "GA4 sessions rose +46.95% week-over-week (45 sessions on Dec 26 vs a Dec 3–9 baseline of ~11/day), suggesting growing organic interest ahead of Ramadan.",
         "confidence": "probable",
         "channel": "ga4"
       },
       {
         "id": "F4",
         "priority": 4,
-        "text": "Instagram connector error on account 17841479733566884 — wrong account ID configured; IG reach data is missing, not zero, for the full window.",
+        "text": "Instagram connector error (account 17841479733566884 not available) means IG reach data is missing — not zero; organic IG visibility cannot be assessed this cycle.",
         "confidence": "confirmed",
         "channel": "instagram"
       }
@@ -592,22 +592,32 @@
       {
         "id": "S1",
         "type": "fix",
-        "text": "Resolve board signature blocker before Jan 1 — no Meta spend can launch without it per SOW.",
+        "text": "Chase board signature immediately — no ads, attribution, or billing can proceed without it.",
         "cites": [
           "F2"
         ],
-        "monday_item_name": "Chase Board Signature STACO",
-        "monday_update": "The Flow–STACO engagement agreement was signed by Flow on Dec 15 but board countersignature is still outstanding, flagged as a launch blocker in the SOW. Ramadan campaign is planned to begin Jan 1 with a recommended Meta budget of $8,000–$10,000. Chase Ahmed Aduib for the signed copy immediately. Success: signed agreement received before Jan 1, 2027, so paid campaigns can go live on schedule."
+        "monday_item_name": "Board Signature Chase",
+        "monday_update": "The engagement agreement was signed by Flow on Dec 15 but board co-signature from STACO remains outstanding, blocking go-live per the SOW. This is the single gate before any Meta campaign can launch, any spend is authorised, or Stripe billing activates on Jan 1. Success = signed agreement received by Ahmed/Urwa and filed in Drive before Jan 1, 2027. Escalate to Sohib today if no response by EOD Dec 31."
       },
       {
         "id": "S2",
         "type": "fix",
-        "text": "Correct Instagram connector account ID from 17841479733566884 to 17841424504110424 to restore IG reach data.",
+        "text": "Reconnect Instagram account 17841424504110424 to replace the broken connector before launch.",
         "cites": [
           "F4"
         ],
-        "monday_item_name": "Fix IG Connector STACO",
-        "monday_update": "The Instagram connector is returning HTTP 400 because account ID 17841479733566884 is not available; the correct account is 17841424504110424. Update the connector configuration to the correct account ID. Success: IG reach data populates cleanly on the next morning pull, confirmed by a non-null ig_reach value in the Jan 3 report."
+        "monday_item_name": "Fix IG Connector Account",
+        "monday_update": "The Instagram connector is pointing to account 17841479733566884, which is returning an HTTP 400 error; the available account is 17841424504110424. This must be corrected before campaign launch so organic IG reach is tracked from day one. Success = connector returns valid data with no 400 error on next morning pull. Resolve before Jan 1 warm-up start."
+      },
+      {
+        "id": "S3",
+        "type": "watch",
+        "text": "Watch GA4 session trend (45 on Dec 26, +47% WoW) — confirm it sustains into January as a warm-up signal.",
+        "cites": [
+          "F3"
+        ],
+        "monday_item_name": "Watch GA4 Pre-Launch Trend",
+        "monday_update": "GA4 sessions spiked to 45 on Dec 26 and are running well above the Dec 3–9 baseline of ~11/day, a +47% week-over-week move with no paid spend driving it. This suggests organic or direct interest building ahead of Ramadan. Re-check on Jan 3, 2027: if the 3-day average holds above 25 sessions/day it confirms a warm audience and supports launching the Meta warm-up at the lower end of the recommended $280/day budget."
       }
     ],
     "next_check": "2027-01-03"

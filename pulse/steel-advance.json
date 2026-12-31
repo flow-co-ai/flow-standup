@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:53:40.183Z",
+  "generated_at": "2026-12-31T14:52:06.831Z",
   "date": "2026-12-31",
   "slug": "steel-advance",
   "name": "Advance Grinding Services",
@@ -22,19 +22,19 @@
           "clicks": 0
         },
         "gbp": {
-          "actions": 98,
+          "actions": 99,
           "calls": 0,
           "directions": 72,
-          "web_clicks": 26,
+          "web_clicks": 27,
           "by_profile": [
             {
               "account_id": "locations/915214044079692050",
               "label": "Advance Grinding Services, Inc.",
               "calls": 0,
               "directions": 72,
-              "web_clicks": 26,
-              "impressions": 253,
-              "days_with_impressions": 25,
+              "web_clicks": 27,
+              "impressions": 266,
+              "days_with_impressions": 26,
               "call_rate": 0
             }
           ]
@@ -42,13 +42,13 @@
       }
     },
     "organic": {
-      "gbp_actions": 98,
+      "gbp_actions": 99,
       "ig_reach": 0
     },
     "top_campaign": null,
     "analytics": {
-      "sessions": 444,
-      "users": 398,
+      "sessions": 445,
+      "users": 399,
       "conversions": 0
     },
     "search": {
@@ -71,7 +71,7 @@
       "ig_reach": 0,
       "sc_clicks": 0,
       "sc_impressions": 0,
-      "ga4_sessions": 37,
+      "ga4_sessions": 38,
       "purchases": 0,
       "revenue": 0,
       "ctc_call_confirm": 0,
@@ -96,9 +96,9 @@
       "cpl_7d_pct": null,
       "meta_leads_7d_pct": null,
       "google_spend_7d_pct": null,
-      "gbp_7d_pct": -71.05,
+      "gbp_7d_pct": -68.42,
       "sc_7d_pct": -58.82,
-      "ga4_7d_pct": 10.31,
+      "ga4_7d_pct": 11.34,
       "ig_7d_pct": null,
       "spend_per_day_7d": 0
     },
@@ -282,7 +282,7 @@
         0,
         1,
         0,
-        8,
+        9,
         0,
         0
       ],
@@ -374,7 +374,7 @@
         2,
         13,
         28,
-        37
+        38
       ],
       "purchases": [
         0,
@@ -576,44 +576,37 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-31T02:19:57.836Z",
+    "generated_at": "2026-12-31T15:23:38.402Z",
     "cadence": "flag_triggered",
     "stale": false,
-    "verdict": "No paid spend active; organic signals weakening into year-end.",
+    "verdict": "No paid spend active; GBP visible but generating zero calls.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No leads generated; CPL undefined. No paid channel is active.",
+        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No leads, no CPL to measure. Paid channel is entirely dark.",
         "confidence": "confirmed",
         "channel": "meta+google"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "GBP flag: 253 impressions over 25 days but 0 calls recorded — call_rate is 0, triggering gbp_no_calls_with_impressions alert.",
+        "text": "GBP flag: 266 impressions over 26 days but 0 calls recorded. Call rate is 0 — phone is visible but not converting.",
         "confidence": "confirmed",
         "channel": "gbp"
       },
       {
         "id": "F3",
         "priority": 3,
-        "text": "GBP actions collapsed 71% week-over-week; last 3 days (Dec 28–30) show 8, 0, 0 vs prior 3 days (Dec 25–27) of 0, 1, 0 — erratic but trending to zero at year-end.",
-        "confidence": "probable",
-        "channel": "gbp"
+        "text": "Search clicks collapsed -58.82% last 7d (last 3 days: 3, 0, 0 vs prior 3: 1, 4, 3). Organic discovery is trending toward zero.",
+        "confidence": "confirmed",
+        "channel": "organic"
       },
       {
         "id": "F4",
-        "priority": 3,
-        "text": "Search clicks down 58.8% week-over-week; last 3 days (Dec 28–30): 4, 3, 0 vs prior 3 (Dec 25–27): 0, 0, 4 — holiday-period suppression is the most likely cause.",
-        "confidence": "probable",
-        "channel": "search"
-      },
-      {
-        "id": "F5",
         "priority": 4,
-        "text": "GA4 sessions up 10.3% week-over-week; last 3 days (Dec 28–30): 13, 28, 37 — a rising direct/organic session trend while paid and GBP signals fall. Source unclear.",
-        "confidence": "hypothesis",
+        "text": "GA4 sessions up +11.34% 7d, last 3 days averaged 26 vs prior 3-day avg of 10 — site traffic holding despite zero paid and falling search clicks.",
+        "confidence": "probable",
         "channel": "ga4"
       }
     ],
@@ -621,25 +614,24 @@
       {
         "id": "S1",
         "type": "fix",
-        "text": "Investigate GBP call tracking gap: 253 impressions, 0 calls in 28 days — confirm call button and tracking number are live.",
+        "text": "Audit GBP call button and phone number on AGS listing — 266 impressions, 0 calls over 28 days is a broken CTA.",
         "cites": [
           "F2"
         ],
-        "monday_item_name": "Fix GBP Call Tracking AGS",
-        "monday_update": "GBP for Advance Grinding Services recorded 253 impressions across 25 days but zero calls, triggering the gbp_no_calls_with_impressions flag. Action: verify the GBP call button links to a tracked number and that call reporting is enabled in the profile. Success check: at least 1 confirmed call recorded within 7 days of fix. Re-check by 2027-01-07."
+        "monday_item_name": "Fix AGS GBP Call Button",
+        "monday_update": "The AGS Google Business Profile received 266 impressions across 26 days but recorded exactly 0 calls, triggering a system flag. Action: verify the phone number is correct, the call button is enabled, and call tracking (if any) is not intercepting and dropping calls. Success is defined as at least 1 confirmed call recorded in GBP within 7 days of the fix. Re-check by 2027-01-07."
       },
       {
         "id": "S2",
         "type": "watch",
-        "text": "Watch SC clicks and GBP actions recovery post-holiday; re-check Jan 7 before any paid reactivation decision.",
+        "text": "Watch SC clicks — 3 consecutive near-zero days (1, 0, 0); re-check on 2027-01-03 before acting.",
         "cites": [
-          "F3",
-          "F4"
+          "F3"
         ],
-        "monday_item_name": "Watch AGS Organic Recovery Jan",
-        "monday_update": "GBP actions dropped 71% and search clicks dropped 58.8% week-over-week, consistent with year-end holiday suppression. No paid spend is active to offset this. Watch both metrics through the first week of January to distinguish seasonal noise from a structural drop before recommending paid reactivation. Re-check 2027-01-07."
+        "monday_item_name": "Watch AGS Search Click Drop",
+        "monday_update": "Search clicks fell -58.82% over the last 7 days, with the final 3 days recording 3, 0, and 0 clicks respectively. This may reflect holiday seasonality (Dec 29–31) rather than a structural drop. No paid campaigns are running to compensate. Monitor the first 3 business days of January 2027; if clicks do not recover above a 3-day average of 3, escalate to Sohib for SEO or Google Ads activation discussion. Re-check: 2027-01-03."
       }
     ],
-    "next_check": "2027-01-07"
+    "next_check": "2027-01-03"
   }
 }
