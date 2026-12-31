@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T20:02:37.838Z",
-  "date": "2026-12-30",
+  "generated_at": "2026-12-31T01:54:28.601Z",
+  "date": "2026-12-31",
   "slug": "staco",
   "name": "STACO",
   "type": "leadgen",
@@ -36,12 +36,12 @@
     },
     "top_campaign": null,
     "analytics": {
-      "sessions": 566,
-      "users": 544,
+      "sessions": 564,
+      "users": 540,
       "conversions": 0
     },
     "latest_day": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "spend": 0,
       "leads": 0,
       "meta_spend": 0,
@@ -56,7 +56,7 @@
       "ig_reach": 0,
       "sc_clicks": 0,
       "sc_impressions": 0,
-      "ga4_sessions": 46,
+      "ga4_sessions": 17,
       "purchases": 0,
       "revenue": 0,
       "ctc_call_confirm": 0,
@@ -72,14 +72,13 @@
       "google_spend_7d_pct": null,
       "gbp_7d_pct": null,
       "sc_7d_pct": null,
-      "ga4_7d_pct": 74.31,
+      "ga4_7d_pct": 43.9,
       "ig_7d_pct": null,
       "spend_per_day_7d": 0
     },
     "flags": [],
     "series": {
       "dates": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
@@ -106,7 +105,8 @@
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "spend": [
         0,
@@ -319,7 +319,6 @@
         0
       ],
       "ga4_sessions": [
-        19,
         11,
         16,
         9,
@@ -346,7 +345,8 @@
         45,
         34,
         22,
-        46
+        46,
+        17
       ],
       "purchases": [
         0,
@@ -554,36 +554,36 @@
     ]
   },
   "performance": {
-    "generated_at": "2026-12-28T17:20:10.130Z",
+    "generated_at": "2026-12-31T02:21:34.621Z",
     "cadence": "scheduled_3d",
-    "stale": true,
-    "verdict": "Campaigns not live yet; build phase only, board sig pending.",
+    "stale": false,
+    "verdict": "No ads live yet; build phase only, board sig pending.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Zero paid spend across all 28 days — no campaigns are live. Meta SOW engagement has not started; $0 of the recommended $280–345/day Ramadan budget is deployed.",
+        "text": "Zero spend and zero leads across all 28 days — no paid campaigns are live. December is a free build month per SOW.",
         "confidence": "confirmed",
         "channel": "meta"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "Board signature on the engagement agreement is still pending as of Dec 28, per SOW — a confirmed launch blocker before any ad spend can be approved.",
+        "text": "Board signature on the engagement agreement is still pending as of Dec 15; this is a launch blocker per SOW before any ad spend can begin.",
         "confidence": "confirmed",
         "channel": "SOW"
       },
       {
         "id": "F3",
         "priority": 3,
-        "text": "GA4 sessions rose sharply: last 3 days averaged 40 vs prior 3-day average of 24 — a +67% organic lift, likely driven by pre-Ramadan awareness or direct traffic, not paid.",
+        "text": "GA4 sessions rose to 46 on Dec 29 vs a baseline of ~11 in early December — a 4× organic lift, likely from site build activity or direct traffic.",
         "confidence": "probable",
         "channel": "ga4"
       },
       {
         "id": "F4",
         "priority": 4,
-        "text": "Instagram connector error (account 17841479733566884 unavailable) — IG reach data is missing, not zero. Cannot assess organic Instagram performance this cycle.",
+        "text": "Instagram connector error on account 17841479733566884 — wrong account ID configured; IG reach data is missing, not zero, for the full window.",
         "confidence": "confirmed",
         "channel": "instagram"
       }
@@ -592,34 +592,24 @@
       {
         "id": "S1",
         "type": "fix",
-        "text": "Chase board signature immediately — no ad spend of any amount can launch without it (confirmed blocker).",
+        "text": "Resolve board signature blocker before Jan 1 — no Meta spend can launch without it per SOW.",
         "cites": [
           "F2"
         ],
         "monday_item_name": "Chase Board Signature STACO",
-        "monday_update": "The Flow–STACO engagement agreement was signed by Flow on Dec 15 but board countersignature is still outstanding as of Dec 28. No Meta campaigns can go live and no spend can be approved until this is resolved — it is a confirmed SOW launch blocker. Nacer/Sohib to chase Ahmed Aduib or Urwa Tolaymat for the signed document today. Success check: countersigned agreement received and filed by Dec 31, 2026."
+        "monday_update": "The Flow–STACO engagement agreement was signed by Flow on Dec 15 but board countersignature is still outstanding, flagged as a launch blocker in the SOW. Ramadan campaign is planned to begin Jan 1 with a recommended Meta budget of $8,000–$10,000. Chase Ahmed Aduib for the signed copy immediately. Success: signed agreement received before Jan 1, 2027, so paid campaigns can go live on schedule."
       },
       {
         "id": "S2",
         "type": "fix",
-        "text": "Reconnect Instagram account 17841479733566884 or update connector to correct account ID to restore IG reach data.",
+        "text": "Correct Instagram connector account ID from 17841479733566884 to 17841424504110424 to restore IG reach data.",
         "cites": [
           "F4"
         ],
         "monday_item_name": "Fix IG Connector STACO",
-        "monday_update": "The Instagram connector is returning HTTP 400 for account 17841479733566884 — the configured account does not match. IG reach has been missing (not zero) for the full 45-day series window. Update the connector to the correct account ID (17841424504110424 is listed as available) so organic reach is measurable before Ramadan campaigns launch. Success check: IG reach data populating cleanly in the next daily pull, confirmed by Jan 1, 2027."
-      },
-      {
-        "id": "S3",
-        "type": "watch",
-        "text": "Watch GA4 session trend: 3-day average 40 sessions vs prior 24 — confirm whether organic lift sustains into Jan 1 before attributing to any paid action.",
-        "cites": [
-          "F3"
-        ],
-        "monday_item_name": "Watch GA4 Pre-Launch Trend",
-        "monday_update": "GA4 sessions have climbed from a prior 3-day average of ~24 to ~40 over the last 3 days — a +67% move with zero paid spend. This is likely organic or direct pre-Ramadan interest and is worth tracking as a baseline before Meta campaigns launch Jan 1. No action warranted now. Re-check Jan 4, 2027: if sessions hold above 35/day after campaign launch, attribute the floor to organic and isolate paid lift separately."
+        "monday_update": "The Instagram connector is returning HTTP 400 because account ID 17841479733566884 is not available; the correct account is 17841424504110424. Update the connector configuration to the correct account ID. Success: IG reach data populates cleanly on the next morning pull, confirmed by a non-null ig_reach value in the Jan 3 report."
       }
     ],
-    "next_check": "2027-01-04"
+    "next_check": "2027-01-03"
   }
 }
