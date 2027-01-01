@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:03:27.299Z",
+  "generated_at": "2027-01-01T15:18:20.583Z",
   "date": "2027-01-01",
   "slug": "steel-advance",
   "name": "Advance Grinding Services",
@@ -22,18 +22,18 @@
           "clicks": 0
         },
         "gbp": {
-          "actions": 102,
+          "actions": 103,
           "calls": 0,
           "directions": 76,
-          "web_clicks": 26,
+          "web_clicks": 27,
           "by_profile": [
             {
               "account_id": "locations/915214044079692050",
               "label": "Advance Grinding Services, Inc.",
               "calls": 0,
               "directions": 76,
-              "web_clicks": 26,
-              "impressions": 262,
+              "web_clicks": 27,
+              "impressions": 269,
               "days_with_impressions": 26,
               "call_rate": 0
             }
@@ -42,13 +42,13 @@
       }
     },
     "organic": {
-      "gbp_actions": 102,
+      "gbp_actions": 103,
       "ig_reach": 0
     },
     "top_campaign": null,
     "analytics": {
-      "sessions": 424,
-      "users": 380,
+      "sessions": 425,
+      "users": 381,
       "conversions": 0
     },
     "search": {
@@ -71,7 +71,7 @@
       "ig_reach": 0,
       "sc_clicks": 0,
       "sc_impressions": 0,
-      "ga4_sessions": 5,
+      "ga4_sessions": 6,
       "purchases": 0,
       "revenue": 0,
       "ctc_call_confirm": 0,
@@ -96,9 +96,9 @@
       "cpl_7d_pct": null,
       "meta_leads_7d_pct": null,
       "google_spend_7d_pct": null,
-      "gbp_7d_pct": -54.84,
+      "gbp_7d_pct": -51.61,
       "sc_7d_pct": -30.77,
-      "ga4_7d_pct": 18.6,
+      "ga4_7d_pct": 19.77,
       "ig_7d_pct": null,
       "spend_per_day_7d": 0
     },
@@ -282,7 +282,7 @@
         1,
         0,
         9,
-        4,
+        5,
         0,
         0
       ],
@@ -374,7 +374,7 @@
         13,
         28,
         38,
-        5
+        6
       ],
       "purchases": [
         0,
@@ -576,78 +576,78 @@
     ]
   },
   "performance": {
-    "generated_at": "2027-01-01T02:34:10.835Z",
+    "generated_at": "2027-01-01T15:50:16.272Z",
     "cadence": "flag_triggered",
     "stale": false,
-    "verdict": "No paid spend active; organic GBP calls dead despite impressions.",
+    "verdict": "No paid spend active; organic GBP calls dead despite 269 impressions.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "GBP logged 262 impressions over 26 days but 0 calls — call rate is 0%; the flag gbp_no_calls_with_impressions confirms this.",
+        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No leads, no CPL. Paid channel is completely dark.",
         "confidence": "confirmed",
-        "channel": "GBP"
+        "channel": "meta+google"
       },
       {
         "id": "F2",
-        "priority": 1,
-        "text": "Zero paid spend across all 28 days — Meta $0, Google $0 — so CPL is undefined and no paid leads exist.",
+        "priority": 2,
+        "text": "GBP logged 269 impressions and 76 direction requests over 28 days but 0 calls — call_rate is 0, triggering gbp_no_calls_with_impressions flag.",
         "confidence": "confirmed",
-        "channel": "paid"
+        "channel": "gbp"
       },
       {
         "id": "F3",
-        "priority": 2,
-        "text": "GBP actions dropped 54.84% week-over-week; last 3 days (Dec 29–31) show 4, 0, 0 actions vs prior 3 days (Dec 26–28) averaging 3.3 — trend is collapsing.",
+        "priority": 3,
+        "text": "GBP actions collapsed -51.61% in the last 7 days (last 3 days: 0, 0, 0 vs prior 3: 9, 5, 0). Momentum gone entering new year.",
         "confidence": "confirmed",
-        "channel": "GBP"
+        "channel": "gbp"
       },
       {
         "id": "F4",
-        "priority": 2,
-        "text": "Search clicks fell 30.77% week-over-week; last 3 days (Dec 29–31) show 3, 2, 0 vs prior 3 (Dec 26–28) averaging 1.3 — sc_clicks flatlined on Dec 31.",
+        "priority": 3,
+        "text": "Search clicks down -30.77% week-on-week; last 3 days summed to 2 clicks vs prior 3 days' 9 clicks — organic search decelerating.",
         "confidence": "probable",
-        "channel": "organic"
+        "channel": "search"
       },
       {
         "id": "F5",
-        "priority": 3,
-        "text": "GA4 sessions up 18.6% week-over-week (28–38 sessions Dec 29–30) yet 0 conversions tracked — either no conversion event is configured or the form/CTA is broken.",
-        "confidence": "hypothesis",
-        "channel": "GA4"
+        "priority": 4,
+        "text": "GA4 sessions up +19.77% 7d-on-7d (28→38 on Dec 30), yet 0 GA4 conversions across all 28 days — site conversion tracking appears broken or form is not firing.",
+        "confidence": "probable",
+        "channel": "ga4"
       }
     ],
     "suggestions": [
       {
         "id": "S1",
         "type": "fix",
-        "text": "Audit GBP call button and phone number on the listing — 262 impressions with 0 calls over 26 days indicates a broken or missing CTA.",
+        "text": "Audit GBP call button and phone number on listing — 269 impressions and 0 calls over 28 days is a broken CTA, not a demand problem.",
         "cites": [
-          "F1",
-          "F3"
+          "F2"
         ],
-        "monday_item_name": "Fix AGS GBP Call Button",
-        "monday_update": "GBP recorded 262 impressions across 26 days but zero calls, confirmed by the gbp_no_calls_with_impressions flag. The immediate action is to verify the phone number is correct, clickable, and tracked on the Advance Grinding Services GBP profile. Success is defined as at least 1 tracked call within 7 days of the fix. Re-check on 2027-01-08."
+        "monday_item_name": "Fix GBP call button AGS",
+        "monday_update": "GBP logged 269 impressions and 76 direction requests but zero calls over the full 28-day window — call_rate is 0. Check that the primary phone number on the Advance Grinding Services GBP profile is correct, click-to-call is enabled, and the number matches the website. Success is at least 1 confirmed call within 7 days of fix. Re-check 2027-01-08."
       },
       {
         "id": "S2",
         "type": "fix",
-        "text": "Verify GA4 conversion event firing — sessions reached 38 on Dec 30 with 0 conversions recorded across the entire 28-day window.",
+        "text": "Verify GA4 conversion event firing — 425 sessions over 28 days produced 0 conversions, suggesting a broken goal or missing trigger.",
         "cites": [
           "F5"
         ],
-        "monday_item_name": "Fix AGS GA4 Conversion Event",
-        "monday_update": "GA4 shows 424 sessions over 28 days and an 18.6% week-over-week session increase, yet conversion tracking reads zero throughout. Check that the form submission or contact event is firing correctly in GA4 and that the goal is properly configured. Success is at least 1 conversion event recorded within 3 days of the fix. Re-check on 2027-01-04."
+        "monday_item_name": "Fix GA4 conversion tracking AGS",
+        "monday_update": "GA4 recorded 425 sessions and 381 users over 28 days with zero conversion events recorded. Check that the contact/RFQ form submission event is firing correctly in GA4 and that the goal is configured. Success is at least 1 conversion event confirmed in GA4 DebugView within 3 days of fix. Re-check 2027-01-04."
       },
       {
         "id": "S3",
         "type": "watch",
-        "text": "Watch search clicks recovery after Dec 31 zero — 30.77% WoW drop; confirm whether holiday trough or structural decline by Jan 4.",
+        "text": "Watch GBP actions recovery after holiday period — 3-day total is 0 actions; re-check Jan 4 before drawing trend conclusions.",
         "cites": [
+          "F3",
           "F4"
         ],
-        "monday_item_name": "Watch AGS Search Click Recovery",
-        "monday_update": "Search clicks fell 30.77% week-over-week and hit zero on Dec 31, which may reflect a holiday trough rather than a structural drop. Monitor sc_clicks over the next 3 days (Jan 1–3) to distinguish noise from signal. If clicks remain below 2/day by Jan 4, escalate to an SEO or GBP content review. Re-check on 2027-01-04."
+        "monday_item_name": "Watch GBP actions post-holiday",
+        "monday_update": "GBP actions hit 0 for Dec 29–31, a likely holiday suppression effect consistent with the -51.61% 7d delta. Search clicks also dropped -30.77% over the same window. Do not treat this as a structural decline until business days resume. Re-check on 2027-01-04 — if GBP actions and search clicks have not recovered to pre-Dec-28 levels (9 actions, 4 clicks on Dec 28), escalate to an organic review."
       }
     ],
     "next_check": "2027-01-04"

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:04:35.875Z",
+  "generated_at": "2027-01-01T15:18:57.083Z",
   "date": "2027-01-01",
   "slug": "prestige-sleep",
   "name": "Prestige Sleep",
@@ -22,27 +22,27 @@
           "clicks": 76
         },
         "gbp": {
-          "actions": 90,
-          "calls": 25,
+          "actions": 96,
+          "calls": 30,
           "directions": 39,
-          "web_clicks": 26,
+          "web_clicks": 27,
           "by_profile": [
             {
               "account_id": "locations/1613292714131150900",
               "label": "Prestige Sleep and Wellness",
-              "calls": 25,
+              "calls": 30,
               "directions": 39,
-              "web_clicks": 26,
-              "impressions": 600,
+              "web_clicks": 27,
+              "impressions": 637,
               "days_with_impressions": 26,
-              "call_rate": 0.0417
+              "call_rate": 0.0471
             }
           ]
         }
       }
     },
     "organic": {
-      "gbp_actions": 90,
+      "gbp_actions": 96,
       "ig_reach": 0
     },
     "top_campaign": {
@@ -94,7 +94,7 @@
       "cpl_7d_pct": 20.59,
       "meta_leads_7d_pct": 0,
       "google_spend_7d_pct": 20.59,
-      "gbp_7d_pct": -59.46,
+      "gbp_7d_pct": -43.24,
       "sc_7d_pct": -66.67,
       "ga4_7d_pct": null,
       "ig_7d_pct": null,
@@ -280,7 +280,7 @@
         4,
         0,
         9,
-        0,
+        6,
         0,
         0
       ],
@@ -574,78 +574,78 @@
     ]
   },
   "performance": {
-    "generated_at": "2027-01-01T02:35:50.240Z",
+    "generated_at": "2027-01-01T15:52:01.178Z",
     "cadence": "flag_triggered",
     "stale": false,
-    "verdict": "Spend erratic, zero leads last 3 days — fix pacing first.",
+    "verdict": "Spend alive, but zero leads last 3 days — efficiency slipping.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "zero_spend_day flag fired: Dec 31 shows $0 spend, continuing a pattern of 8 zero-spend days in the last 28, fragmenting delivery.",
+        "text": "zero_spend_day flag: Dec 31 shows $0 spend and 0 leads — campaign went dark on the final day of the window.",
         "confidence": "confirmed",
         "channel": "google_ads"
       },
       {
         "id": "F2",
         "priority": 1,
-        "text": "CPL rose 20.59% week-over-week to ~$26.30 while leads held flat at 0 in the last 7d — spend up, results not moving.",
+        "text": "CPL rose 20.59% week-over-week to ~$26.30 avg; leads held flat at 0 change while spend climbed $10.39/day — efficiency degrading.",
         "confidence": "confirmed",
         "channel": "google_ads"
       },
       {
         "id": "F3",
         "priority": 2,
-        "text": "3-day signal (Dec 29–31): spend $25.94 / $25.60 / $0, leads 0 / 1 / 0 vs prior 3 days (Dec 26–28) spend $4.27 / $0 / $16.94, leads 0 / 0 / 1 — no improvement in lead rate despite higher spend.",
+        "text": "3-day signal (Dec 29–31): spend $25.94, $25.60, $0 vs prior 3 days (Dec 26–28) $4.27, $0, $16.94 — leads were 0, 1, 0 vs 0, 0, 1. Volume up, conversion flat; no meaningful lead output in last 3 days.",
         "confidence": "confirmed",
         "channel": "google_ads"
       },
       {
         "id": "F4",
         "priority": 3,
-        "text": "GBP actions dropped 59.46% week-over-week and search clicks fell 66.67%; 25 calls in 28 days are untracked in GHL (ghl: null), creating a blind spot on intake quality.",
+        "text": "GBP actions dropped 43.24% week-over-week; search clicks fell 66.67% in the same window — organic demand signal weakening alongside paid.",
         "confidence": "probable",
         "channel": "gbp"
       },
       {
         "id": "F5",
         "priority": 4,
-        "text": "GA4 sessions read zero across all 28 days — connector or pixel not firing; website traffic is directionally blind, not confirmed zero.",
+        "text": "GHL pipeline is null; 12 Google Ads conversions over 28 days cannot be cross-checked against booked appointments — intake leak unconfirmable.",
         "confidence": "hypothesis",
-        "channel": "ga4"
+        "channel": "crm"
       }
     ],
     "suggestions": [
       {
         "id": "S1",
         "type": "fix",
-        "text": "Fix Google Ads budget pacing: 8 zero-spend days in 28 suggest daily cap exhausted early then starved — review campaign delivery settings.",
+        "text": "Investigate Dec 31 zero-spend day on 'Prestige Sleep Search-2' — confirm budget exhaustion, billing issue, or manual pause and restore.",
         "cites": [
-          "F1",
-          "F3"
+          "F1"
         ],
-        "monday_item_name": "Fix Google Ads pacing gaps",
-        "monday_update": "The campaign 'Prestige Sleep Search-2' recorded $0 spend on 8 of the last 28 days, including Dec 31, while the monthly budget (~$23/day) should support continuous delivery. Khurram/Raheel to audit delivery method (standard vs accelerated) and daily budget cap to eliminate zero-spend days. Success check: zero zero-spend days in the next 7-day window. Re-check 2027-01-08."
+        "monday_item_name": "Fix Search-2 zero-spend day",
+        "monday_update": "On Dec 31 the sole active campaign 'Prestige Sleep Search-2' recorded $0 spend against a ~$23/day budget allocation. Check Google Ads billing, campaign status, and daily budget cap for that date. Success is confirmed when the campaign logs uninterrupted daily spend by Jan 4. If billing lapsed, escalate to client card-holder via Nacer."
       },
       {
         "id": "S2",
-        "type": "fix",
-        "text": "Connect GHL to capture 25 GBP calls from last 28 days; pipeline is null — intake leak risk if calls go unlogged.",
+        "type": "watch",
+        "text": "Watch CPL: 28-day avg is $26.30 with spend rising +20.59% and leads flat — re-check after 3 full spend days to confirm or deny trend.",
         "cites": [
-          "F4"
+          "F2",
+          "F3"
         ],
-        "monday_item_name": "GHL pipeline intake fix",
-        "monday_update": "GBP logged 25 calls and 90 total actions in the last 28 days, but GHL pipeline data is null — these enquiries are not being tracked. Ahmed/Ali to confirm the eCW-GHL sync is capturing inbound calls from GBP, and that a contact record is created per call. Success check: GHL pipeline shows at least the call volume visible in GBP within 7 days. Re-check 2027-01-08."
+        "monday_item_name": "Watch CPL trend Jan 4",
+        "monday_update": "CPL rose 20.59% week-over-week to a 28-day average of $26.30 while lead volume held flat. This is early-stage degradation, not yet a confirmed fatigue pattern given the campaign is under 4 weeks old. Re-check on Jan 4 after 3 consecutive clean spend days. If CPL exceeds $35 or leads remain at 0 for another 3-day window, escalate to a creative or bid-strategy review."
       },
       {
         "id": "S3",
-        "type": "watch",
-        "text": "Watch GA4 sessions — all 28 days read zero. Confirm pixel is installed before drawing any traffic conclusions. Re-check 2027-01-04.",
+        "type": "fix",
+        "text": "Establish GHL pipeline sync to validate 12 reported conversions against actual booked appointments before next performance review.",
         "cites": [
           "F5"
         ],
-        "monday_item_name": "GA4 pixel verification",
-        "monday_update": "GA4 sessions show zero for every day in the 28-day window, which is almost certainly a missing or broken pixel rather than genuine zero traffic. Hashir to verify the GA4 tag is firing on prestigesleeps.com using Tag Assistant or real-time reports. No traffic conclusions should be drawn until confirmed. Re-check 2027-01-04."
+        "monday_item_name": "GHL pipeline sync live check",
+        "monday_update": "GHL data is returning null, making it impossible to confirm whether 12 Google Ads conversions over 28 days translated into booked sleep patients. Ahmed and Ali should confirm the eCW-to-GHL sync status and surface any pipeline count by Jan 4. Success is a non-null pipeline figure that can be compared to ad conversion volume — this is the stated measurement source for the engagement."
       }
     ],
     "next_check": "2027-01-04"
