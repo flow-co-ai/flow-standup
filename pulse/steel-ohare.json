@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:11:59.877Z",
+  "generated_at": "2027-01-02T14:00:44.403Z",
   "date": "2027-01-02",
   "slug": "steel-ohare",
   "name": "O'Hare Precision Metals",
@@ -33,9 +33,9 @@
               "calls": 1,
               "directions": 54,
               "web_clicks": 21,
-              "impressions": 404,
+              "impressions": 410,
               "days_with_impressions": 26,
-              "call_rate": 0.0025
+              "call_rate": 0.0024
             },
             {
               "account_id": "locations/5934730863857931795",
@@ -43,7 +43,7 @@
               "calls": 0,
               "directions": 48,
               "web_clicks": 8,
-              "impressions": 190,
+              "impressions": 195,
               "days_with_impressions": 26,
               "call_rate": 0
             },
@@ -67,8 +67,8 @@
     },
     "top_campaign": null,
     "analytics": {
-      "sessions": 638,
-      "users": 595,
+      "sessions": 641,
+      "users": 598,
       "conversions": 0
     },
     "search": {
@@ -91,7 +91,7 @@
       "ig_reach": 0,
       "sc_clicks": 0,
       "sc_impressions": 0,
-      "ga4_sessions": 6,
+      "ga4_sessions": 9,
       "purchases": 0,
       "revenue": 0,
       "ctc_call_confirm": 0,
@@ -132,7 +132,7 @@
       "google_spend_7d_pct": null,
       "gbp_7d_pct": -57.14,
       "sc_7d_pct": -17.65,
-      "ga4_7d_pct": -45.27,
+      "ga4_7d_pct": -43.24,
       "ig_7d_pct": null,
       "spend_per_day_7d": 0
     },
@@ -409,7 +409,7 @@
         15,
         13,
         14,
-        6
+        9
       ],
       "purchases": [
         0,
@@ -611,61 +611,77 @@
     ]
   },
   "performance": {
-    "generated_at": "2027-01-02T02:35:19.870Z",
+    "generated_at": "2027-01-02T14:28:07.491Z",
     "cadence": "flag_triggered",
     "stale": false,
-    "verdict": "No paid spend active; organic signals weakening into year-end.",
+    "verdict": "No paid spend active; organic signals fading into holiday trough.",
     "findings": [
       {
         "id": "F1",
         "priority": 1,
-        "text": "Zero paid spend across all 28 days — $0 Meta, $0 Google. No leads, no CPL to evaluate. Paid channel is completely dark.",
+        "text": "Zero ad spend across all 28 days — $0 Meta, $0 Google. No paid channel is active for O'Hare Precision Metals.",
         "confidence": "confirmed",
-        "channel": "paid"
+        "channel": "meta+google"
       },
       {
         "id": "F2",
         "priority": 2,
-        "text": "GBP calls critically low: 1 call from 404 impressions (O'Hare), 0 calls from 190 impressions (Precision Ground Bars), 0 from 80 (Precision Ground Metals) over 28 days. Flagged by system.",
+        "text": "Two GBP profiles (Precision Ground Bars, Precision Ground Metals Inc) logged 0 calls over 26 impression days — call_rate is 0.00 on both, flagged by system.",
         "confidence": "confirmed",
-        "channel": "GBP"
+        "channel": "gbp"
       },
       {
         "id": "F3",
         "priority": 2,
-        "text": "GBP actions fell 57% week-over-week to near-zero in last 3 days (Dec 30: 3, Dec 31: 0, Jan 1: 0) vs prior 3 days (Dec 27: 2, Dec 28: 3, Dec 29: 6). Holiday shutoff likely cause.",
-        "confidence": "probable",
-        "channel": "GBP"
+        "text": "GBP actions fell 57% week-on-week; last 3 days (Dec 30–Jan 1) averaged 1 action/day vs prior 3 days (Dec 27–29) averaging 3.7/day — sustained 3-day decline, not noise.",
+        "confidence": "confirmed",
+        "channel": "gbp"
       },
       {
         "id": "F4",
         "priority": 3,
-        "text": "GA4 sessions down 45% week-over-week; last 3 days avg 11 sessions vs prior 3-day avg of 26. Search clicks also -17.6% (last 3 days: 1, 3, 0 vs prior 3: 3, 4, 1). Seasonal traffic trough.",
+        "text": "GA4 sessions dropped 43% week-on-week; last 3 days averaged 12 sessions/day vs prior 3-day average of 12.7 — flat/declining into holiday period, consistent with no paid traffic.",
         "confidence": "probable",
-        "channel": "organic"
+        "channel": "ga4"
+      },
+      {
+        "id": "F5",
+        "priority": 3,
+        "text": "Search clicks down 17.6% week-on-week; last 3 days averaged 1.3 clicks/day vs prior 3-day average of 2.7 — organic search intent weakening, likely seasonal, 42,292 impressions but only 112 clicks (CTR ≈ 0.26%) signals indexation or title relevance gap.",
+        "confidence": "probable",
+        "channel": "search"
       }
     ],
     "suggestions": [
       {
         "id": "S1",
         "type": "fix",
-        "text": "Audit GBP call button and phone number on all 3 profiles — 270 impressions generating 0 calls is a profile configuration problem.",
+        "text": "Audit GBP call-button and phone number on Precision Ground Bars and Precision Ground Metals Inc — 0 calls across 26 impression days is a tracking or listing defect.",
         "cites": [
           "F2"
         ],
-        "monday_item_name": "GBP Call Button Audit",
-        "monday_update": "All three GBP profiles — Precision Ground Bars (190 impressions, 0 calls) and Precision Ground Metals (80 impressions, 0 calls) — are generating directions but no calls over 28 days, which points to a broken or missing call button rather than a demand problem. Check that the primary phone number is populated, verified, and click-to-call enabled on each profile. Success is confirmed when call_rate rises above 0 on at least 2 profiles within 7 days — re-check 2027-01-09."
+        "monday_item_name": "Fix GBP call tracking — 2 profiles",
+        "monday_update": "Both Precision Ground Bars and Precision Ground Metals Inc recorded 0 calls over 26 days with impressions, call_rate = 0.00 on both profiles. Check that the primary phone number is populated, verified, and click-to-call is enabled on each listing. Success is confirmed when at least 1 call event registers in GBP Insights within 7 days of the fix. Re-check 2027-01-09."
       },
       {
         "id": "S2",
         "type": "watch",
-        "text": "Watch GA4 sessions and GBP actions through Jan 6 — current trough is holiday noise, not a structural drop.",
+        "text": "Watch GBP actions recovery after New Year — 3-day signal at 1 action/day; re-check 2027-01-09 to distinguish seasonal trough from structural drop.",
         "cites": [
-          "F3",
-          "F4"
+          "F3"
         ],
-        "monday_item_name": "Watch Organic Recovery Jan 6",
-        "monday_update": "GBP actions hit 0 on Dec 31 and Jan 1, and GA4 sessions averaged 11/day in the last 3 days versus 26/day in the prior 3 — consistent with a holiday business closure pattern. No action is warranted until the first full business week of January clears. Re-check on 2027-01-09; if GBP actions and sessions have not recovered to mid-December levels (7–18 GBP actions/day, 20+ sessions/day), escalate as a structural finding."
+        "monday_item_name": "Watch GBP actions recovery Jan 9",
+        "monday_update": "GBP actions averaged 1 action/day over Dec 30–Jan 1, down from 3.7/day in the prior 3 days, and the 7-day delta is -57%. This is likely a holiday trough but needs confirmation. If the 3-day average has not recovered above 4 actions/day by 2027-01-09, escalate to a listing optimisation task. No spend action is warranted until paid campaigns are active."
+      },
+      {
+        "id": "S3",
+        "type": "watch",
+        "text": "Watch search CTR (currently ~0.26% on 42,292 impressions, 112 clicks) — investigate title/meta relevance before any paid Search budget is committed.",
+        "cites": [
+          "F5"
+        ],
+        "monday_item_name": "Watch organic CTR 0.26% Jan 9",
+        "monday_update": "28-day search data shows 42,292 impressions but only 112 clicks, a CTR of approximately 0.26%. This suggests title tags or meta descriptions are not matching intent despite impression volume. Review top queries in Search Console by 2027-01-09; if CTR remains below 0.5% on high-impression terms, flag for SEO content task within the existing SOW scope."
       }
     ],
     "next_check": "2027-01-09"
